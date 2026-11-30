@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T04:35:16+08:00",
-  "generated_at_human": "2026-11-30 04:35",
+  "generated_at": "2026-11-30T09:47:00+08:00",
+  "generated_at_human": "2026-11-30 09:47",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -17,8 +17,8 @@
     "sources_ok": 6,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 149,
-    "items_added": 1,
+    "items": 150,
+    "items_added": 0,
     "archive_max": 3000
   },
   "sources": [
@@ -31,7 +31,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1126,
+      "ms": 1088,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 262,
+      "ms": 410,
       "http": 200
     },
     {
@@ -55,7 +55,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 451,
+      "ms": 657,
       "http": 200
     },
     {
@@ -67,7 +67,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 411,
+      "ms": 466,
       "http": 200
     },
     {
@@ -79,7 +79,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 371,
+      "ms": 1359,
       "http": 200
     },
     {
@@ -91,7 +91,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 930,
+      "ms": 998,
       "http": 200
     }
   ],
@@ -137,10 +137,60 @@
       "family": "codeforces"
     },
     {
+      "title": "ZhuLinsen/alphasift",
+      "url": "https://github.com/ZhuLinsen/alphasift",
+      "date": "2026-11-30T09:41:14+08:00",
+      "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-11-30T09:40:32+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2026-11-30T04:34:52+08:00",
+      "date": "2026-11-30T09:13:54+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-11-30T08:07:22+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "gnzsnz/ib-gateway-docker",
+      "url": "https://github.com/gnzsnz/ib-gateway-docker",
+      "date": "2026-11-30T07:52:23+08:00",
+      "summary": "Docker image with IB Gateway/TWS and IBC",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "JerBouma/FinanceToolkit",
+      "url": "https://github.com/JerBouma/FinanceToolkit",
+      "date": "2026-11-30T06:19:46+08:00",
+      "summary": "Transparent and Efficient Financial Analysis",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -153,36 +203,6 @@
       "summary": "Open Data Platform for analysts, quants and AI agents.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-11-30T04:18:24+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ZhuLinsen/alphasift",
-      "url": "https://github.com/ZhuLinsen/alphasift",
-      "date": "2026-11-30T03:41:25+08:00",
-      "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-11-30T03:35:38+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -223,16 +243,6 @@
       "summary": "QuantMind（量化大脑）开源版是一款面向个人开发者与投研团队的 AI 原生多市场量化交易平台。深度集成微软 Qlib、RD-Agent 因子演化与 QuantBot全能工作台，提供从 300+ 维因子挖掘、13 种机器学习与深度学习模型工场、Qlib 高性能回测、截面批量推理、7x24 实时舆情情绪分析，到…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "JerBouma/FinanceToolkit",
-      "url": "https://github.com/JerBouma/FinanceToolkit",
-      "date": "2026-11-29T14:52:07+08:00",
-      "summary": "Transparent and Efficient Financial Analysis",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -295,6 +305,17 @@
       "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
+    },
+    {
+      "title": "深度揭秘量化巨头 G-Research：隐形亿万富豪、千人量化工厂与离岸交易帝国",
+      "url": "https://mp.weixin.qq.com/s/zMrQVLy9m6p5PMwfPy-qlg",
+      "date": "2026-11-28T21:11:52+08:00",
+      "summary": "一家拥有约 1,000 名员工的伦敦量化公司，一位几乎没有公开照片的亿万富豪，以及一个规模可能超过百亿美元的神秘交易帝国。 在全球量化投资行业，Renaissance Technologies、D. E. Shaw、Citadel 和 Tw",
+      "source": "wechat-manual",
+      "source_name": "金融时报",
+      "kind": "公众号",
+      "manual": true,
+      "mid": "2247494141"
     },
     {
       "title": "shy3130/tick-stock-panel",
@@ -504,16 +525,6 @@
       "summary": "Open-source AI agent skills and 140+ strategy templates for trading Hyperliquid perps across crypto, stocks, commodities and indices. Every Senpi agent runs …",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "gnzsnz/ib-gateway-docker",
-      "url": "https://github.com/gnzsnz/ib-gateway-docker",
-      "date": "2026-11-25T04:28:52+08:00",
-      "summary": "Docker image with IB Gateway/TWS and IBC",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -1588,5 +1599,5 @@
       "kind": "公众号"
     }
   ],
-  "signature": "e3299bae72d36fbdd3f91df96f487b56"
+  "signature": "911dacfda154f705eadfa3a4fdee4f00"
 }
