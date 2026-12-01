@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
- "generated_at": "2026-11-30T16:28:55+08:00",
- "generated_at_human": "2026-11-30 16:28",
+ "generated_at": "2026-12-01T10:12:53+08:00",
+ "generated_at_human": "2026-12-01 10:12",
  "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
  "families": {
   "wechat-llmquant": "wechat-llmquant",
@@ -18,8 +18,8 @@ window.SITE_FEED = {
   "sources_ok": 6,
   "sources_failed": 0,
   "failed_sources": [],
-  "items": 152,
-  "items_added": 2,
+  "items": 157,
+  "items_added": 5,
   "archive_max": 3000
  },
  "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 1141,
+   "ms": 1037,
    "http": 200
   },
   {
@@ -44,7 +44,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 177,
+   "ms": 476,
    "http": 200
   },
   {
@@ -52,11 +52,11 @@ window.SITE_FEED = {
    "name": "GitHub 量化开源",
    "type": "json",
    "kind": "开源",
-   "url": "https://api.github.com/search/repositories?q=topic%3Aquantitative-finance+stars%3A%3E500+pushed%3A%3E2026-10-31&sort=updated&order=desc&per_page=10",
+   "url": "https://api.github.com/search/repositories?q=topic%3Aquantitative-finance+stars%3A%3E500+pushed%3A%3E2026-11-01&sort=updated&order=desc&per_page=10",
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 592,
+   "ms": 543,
    "http": 200
   },
   {
@@ -64,11 +64,11 @@ window.SITE_FEED = {
    "name": "GitHub 新项目",
    "type": "json",
    "kind": "开源",
-   "url": "https://api.github.com/search/repositories?q=topic%3Aquant+created%3A%3E2025-11-30+stars%3A%3E50&sort=updated&order=desc&per_page=10",
+   "url": "https://api.github.com/search/repositories?q=topic%3Aquant+created%3A%3E2025-12-01+stars%3A%3E50&sort=updated&order=desc&per_page=10",
    "ok": true,
    "count": 4,
    "error": null,
-   "ms": 587,
+   "ms": 512,
    "http": 200
   },
   {
@@ -78,9 +78,9 @@ window.SITE_FEED = {
    "kind": "算法竞赛",
    "url": "https://codeforces.com/api/contest.list",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": null,
-   "ms": 253,
+   "ms": 528,
    "http": 200
   },
   {
@@ -92,7 +92,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 20,
    "error": null,
-   "ms": 1172,
+   "ms": 990,
    "http": 200
   }
  ],
@@ -128,6 +128,16 @@ window.SITE_FEED = {
    "family": "codeforces"
   },
   {
+   "title": "Codeforces Round 1139 (Div. 2)",
+   "url": "https://codeforces.com/contest/2294",
+   "date": "2026-12-05T22:35:00+08:00",
+   "summary": "",
+   "source": "codeforces",
+   "source_name": "Codeforces",
+   "kind": "算法竞赛",
+   "family": "codeforces"
+  },
+  {
    "title": "Kotlin Heroes: Practice 15",
    "url": "https://codeforces.com/contest/2286",
    "date": "2026-12-01T22:30:00+08:00",
@@ -138,14 +148,104 @@ window.SITE_FEED = {
    "family": "codeforces"
   },
   {
+   "title": "questdb/questdb",
+   "url": "https://github.com/questdb/questdb",
+   "date": "2026-12-01T10:06:30+08:00",
+   "summary": "QuestDB is a high performance, open-source, time-series database",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "Lumiwealth/lumibot",
+   "url": "https://github.com/Lumiwealth/lumibot",
+   "date": "2026-12-01T10:03:22+08:00",
+   "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
    "title": "HKUDS/Vibe-Trading",
    "url": "https://github.com/HKUDS/Vibe-Trading",
-   "date": "2026-11-30T16:17:28+08:00",
+   "date": "2026-12-01T09:59:33+08:00",
    "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "source": "github-quant",
    "source_name": "GitHub 量化开源",
    "kind": "开源",
    "family": "github"
+  },
+  {
+   "title": "ZhuLinsen/alphasift",
+   "url": "https://github.com/ZhuLinsen/alphasift",
+   "date": "2026-12-01T09:42:14+08:00",
+   "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "wilsonfreitas/awesome-quant",
+   "url": "https://github.com/wilsonfreitas/awesome-quant",
+   "date": "2026-12-01T09:15:55+08:00",
+   "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "ZhuLinsen/daily_stock_analysis",
+   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+   "date": "2026-12-01T07:57:22+08:00",
+   "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "hazelthepoetry/metaid-file-system",
+   "url": "https://github.com/hazelthepoetry/metaid-file-system",
+   "date": "2026-12-01T07:46:04+08:00",
+   "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "TalyxTerminal/TalyxTerminal",
+   "url": "https://github.com/TalyxTerminal/TalyxTerminal",
+   "date": "2026-12-01T02:44:54+08:00",
+   "summary": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "Two Sigma：AI越强，为什么人的判断越重要？",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzkzOTcwNDA3MQ==&mid=2247494150&idx=1&sn=91d08f1004107e599488d4ec1b5ff4be&chksm=c2ee406ef599c978939d77e32d58b399f08e65365e6d57ce9580b595fe3d9ae01e32a15a690f#rd",
+   "date": "2026-11-30T22:27:53+08:00",
+   "summary": "",
+   "source": "wechat-llmquant",
+   "source_name": "LLMQuant",
+   "kind": "公众号",
+   "family": "wechat-llmquant"
+  },
+  {
+   "title": "ICAIF 最佳论文 | RoleCast：模拟投资者行为，而非预测股价",
+   "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494955&idx=1&sn=952cda5e77ca44f17264e373e8bd38ba&chksm=ce7d8a35f90a032334e3050c92a78baebc680c36c652bdae60b9a713dc091f004404ee4127a5#rd",
+   "date": "2026-11-30T18:45:58+08:00",
+   "summary": "",
+   "source": "wechat-19884288",
+   "source_name": "QuantML · 论文",
+   "kind": "公众号",
+   "family": "wechat-19884288"
   },
   {
    "title": "qusong0627/QuantMind",
@@ -168,52 +268,12 @@ window.SITE_FEED = {
    "family": "github"
   },
   {
-   "title": "questdb/questdb",
-   "url": "https://github.com/questdb/questdb",
-   "date": "2026-11-30T16:05:55+08:00",
-   "summary": "QuestDB is a high performance, open-source, time-series database",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
-   "title": "ZhuLinsen/alphasift",
-   "url": "https://github.com/ZhuLinsen/alphasift",
-   "date": "2026-11-30T15:50:27+08:00",
-   "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "rootSunc/CNEquity",
    "url": "https://github.com/rootSunc/CNEquity",
    "date": "2026-11-30T15:42:57+08:00",
    "summary": "开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market…",
    "source": "github-quant",
    "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
-   "title": "Lumiwealth/lumibot",
-   "url": "https://github.com/Lumiwealth/lumibot",
-   "date": "2026-11-30T15:10:03+08:00",
-   "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
-   "title": "hazelthepoetry/metaid-file-system",
-   "url": "https://github.com/hazelthepoetry/metaid-file-system",
-   "date": "2026-11-30T09:40:32+08:00",
-   "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-   "source": "github-quant-new",
-   "source_name": "GitHub 新项目",
    "kind": "开源",
    "family": "github"
   },
@@ -298,16 +358,6 @@ window.SITE_FEED = {
    "family": "github"
   },
   {
-   "title": "ZhuLinsen/daily_stock_analysis",
-   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-   "date": "2026-11-29T14:29:42+08:00",
-   "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "skfolio/skfolio",
    "url": "https://github.com/skfolio/skfolio",
    "date": "2026-11-29T01:56:30+08:00",
@@ -347,6 +397,16 @@ window.SITE_FEED = {
    "kind": "公众号",
    "manual": true,
    "mid": "2247494141"
+  },
+  {
+   "title": "Unanimously Bullish: Correlated Bias Among Independent LLM Trading Signals, and Why Per-Call and Portfolio Scoring Disagree",
+   "url": "https://arxiv.org/abs/2611.38503v1",
+   "date": "2026-11-28T12:21:20+08:00",
+   "summary": "Trading systems that combine several large language models assume the models err independently. We test this on a live ledger of daily calls from Claude, Gemini and DeepSeek on large US-listed stocks.",
+   "source": "arxiv-qfin",
+   "source_name": "arXiv q-fin",
+   "kind": "研究",
+   "family": "arxiv-qfin"
   },
   {
    "title": "TA-Lib/ta-lib-python",
@@ -760,16 +820,6 @@ window.SITE_FEED = {
    "source_name": "QuantML · 论文",
    "kind": "公众号",
    "family": "wechat-19884288"
-  },
-  {
-   "title": "wilsonfreitas/awesome-quant",
-   "url": "https://github.com/wilsonfreitas/awesome-quant",
-   "date": "2026-11-20T09:01:52+08:00",
-   "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
   },
   {
    "title": "londonstrategicedge/lse-terminal",
@@ -1620,5 +1670,5 @@ window.SITE_FEED = {
    "kind": "公众号"
   }
  ],
- "signature": "089c5223b9e0b8c7911b9ed1a10585f8"
+ "signature": "4e24c62b4ec712d5336469b213ea2640"
 };
