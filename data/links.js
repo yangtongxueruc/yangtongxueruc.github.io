@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
- "generated_at": "2026-12-01T10:12:53+08:00",
- "generated_at_human": "2026-12-01 10:12",
+ "generated_at": "2026-12-01T15:20:20+08:00",
+ "generated_at_human": "2026-12-01 15:20",
  "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
  "families": {
   "wechat-llmquant": "wechat-llmquant",
@@ -18,7 +18,7 @@ window.SITE_FEED = {
   "sources_ok": 6,
   "sources_failed": 0,
   "failed_sources": [],
-  "items": 157,
+  "items": 163,
   "items_added": 5,
   "archive_max": 3000
  },
@@ -32,7 +32,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 1037,
+   "ms": 1045,
    "http": 200
   },
   {
@@ -44,7 +44,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 476,
+   "ms": 240,
    "http": 200
   },
   {
@@ -56,7 +56,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 543,
+   "ms": 658,
    "http": 200
   },
   {
@@ -68,7 +68,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 4,
    "error": null,
-   "ms": 512,
+   "ms": 539,
    "http": 200
   },
   {
@@ -80,7 +80,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 528,
+   "ms": 372,
    "http": 200
   },
   {
@@ -92,7 +92,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 20,
    "error": null,
-   "ms": 990,
+   "ms": 1058,
    "http": 200
   }
  ],
@@ -148,10 +148,101 @@ window.SITE_FEED = {
    "family": "codeforces"
   },
   {
+   "title": "TalyxTerminal/TalyxTerminal",
+   "url": "https://github.com/TalyxTerminal/TalyxTerminal",
+   "date": "2026-12-01T15:16:05+08:00",
+   "summary": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
    "title": "questdb/questdb",
    "url": "https://github.com/questdb/questdb",
-   "date": "2026-12-01T10:06:30+08:00",
+   "date": "2026-12-01T15:00:43+08:00",
    "summary": "QuestDB is a high performance, open-source, time-series database",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "Optiver：做市商如何构建内部 AI 平台",
+   "url": "https://mp.weixin.qq.com/s/r2WpBfs9gSMZtz1ITw7LRQ",
+   "date": "2026-12-01T15:00:00+08:00",
+   "summary": "演讲来源: AI Engineer 演讲者： Noyan Tokgozoglu，Optiver AI 工程负责人 Noyan Tokgozoglu 是 Optiver 的 AI 工程负责人。Optiver 是一家全球性做市商，使用自有资金交",
+   "source": "wechat-manual",
+   "source_name": "狄奥尼索斯之歌",
+   "kind": "公众号",
+   "manual": true,
+   "mid": "2247485061"
+  },
+  {
+   "title": "Blave-TW/blave-agent",
+   "url": "https://github.com/Blave-TW/blave-agent",
+   "date": "2026-12-01T14:58:20+08:00",
+   "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "akfamily/akquant",
+   "url": "https://github.com/akfamily/akquant",
+   "date": "2026-12-01T14:54:42+08:00",
+   "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "facioquo/stock-indicators-dotnet",
+   "url": "https://github.com/facioquo/stock-indicators-dotnet",
+   "date": "2026-12-01T14:44:15+08:00",
+   "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "stefan-jansen/machine-learning-for-trading",
+   "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+   "date": "2026-12-01T14:34:23+08:00",
+   "summary": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "wickra-lib/wickra",
+   "url": "https://github.com/wickra-lib/wickra",
+   "date": "2026-12-01T14:23:16+08:00",
+   "summary": "Streaming-first technical indicators with a Rust core: native Python, Node.js and WebAssembly bindings plus a C ABI hub for C, C++, C#, Go, Java and R. 515 i…",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "Barca0412/Introduction-to-Quantitative-Finance",
+   "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+   "date": "2026-12-01T13:55:57+08:00",
+   "summary": "Open-source quant finance site by Hunan University FinTech Association, Quant Group: FinPaperRadar (daily AI-in-finance papers from arXiv, NBER and conferenc…",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "akfamily/akhub",
+   "url": "https://github.com/akfamily/akhub",
+   "date": "2026-12-01T13:44:01+08:00",
+   "summary": "AKHub：金融与经济数据工具、数据源、量化投研框架和学习资源合集 | A curated hub of financial data tools, data sources, quant research frameworks and learning resources",
    "source": "github-quant",
    "source_name": "GitHub 量化开源",
    "kind": "开源",
@@ -218,14 +309,24 @@ window.SITE_FEED = {
    "family": "github"
   },
   {
-   "title": "TalyxTerminal/TalyxTerminal",
-   "url": "https://github.com/TalyxTerminal/TalyxTerminal",
-   "date": "2026-12-01T02:44:54+08:00",
-   "summary": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
-   "source": "github-quant-new",
-   "source_name": "GitHub 新项目",
-   "kind": "开源",
-   "family": "github"
+   "title": "A Portfolio Underwriting AMM for Tail Liquidity in Rare-Event Prediction Markets",
+   "url": "https://arxiv.org/abs/2611.41626v1",
+   "date": "2026-12-01T00:57:59+08:00",
+   "summary": "Prediction market prices are read as probability forecasts, but for rare events they are expensive to back: selling a claim on a low-probability outcome locks nearly its full payout as collateral, so ",
+   "source": "arxiv-qfin",
+   "source_name": "arXiv q-fin",
+   "kind": "研究",
+   "family": "arxiv-qfin"
+  },
+  {
+   "title": "The Pairing Bias: Pricing and Liquidity Distortions in Graph-Structured Markets",
+   "url": "https://arxiv.org/abs/2611.41622v1",
+   "date": "2026-12-01T00:55:52+08:00",
+   "summary": "Unlike stock markets, where every asset is quoted in the local currency, on-chain AMM markets are graph-structured. A token can be paired with any other token, and its USD price is derived through int",
+   "source": "arxiv-qfin",
+   "source_name": "arXiv q-fin",
+   "kind": "研究",
+   "family": "arxiv-qfin"
   },
   {
    "title": "Two Sigma：AI越强，为什么人的判断越重要？",
@@ -278,6 +379,16 @@ window.SITE_FEED = {
    "family": "github"
   },
   {
+   "title": "Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels",
+   "url": "https://arxiv.org/abs/2611.40394v1",
+   "date": "2026-11-30T12:15:32+08:00",
+   "summary": "Does news sentiment help predict stock returns? This paper tests a simple idea on market data: add a causal headline-sentiment signal to a standard set of price-based features and check, under strict ",
+   "source": "arxiv-qfin",
+   "source_name": "arXiv q-fin",
+   "kind": "研究",
+   "family": "arxiv-qfin"
+  },
+  {
    "title": "man-group/ArcticDB",
    "url": "https://github.com/man-group/ArcticDB",
    "date": "2026-11-30T08:07:22+08:00",
@@ -318,16 +429,6 @@ window.SITE_FEED = {
    "family": "github"
   },
   {
-   "title": "Barca0412/Introduction-to-Quantitative-Finance",
-   "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
-   "date": "2026-11-30T00:48:55+08:00",
-   "summary": "AI+金融（量化）：1.多因子股票量化框架开源教程 2.学界和业界的经典资料收录 3.AI + 金融的相关工作，包括LLM, Agent, benchmark(evaluation), etc.",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "0xethanq/astra-quant-agent",
    "url": "https://github.com/0xethanq/astra-quant-agent",
    "date": "2026-11-30T00:05:42+08:00",
@@ -348,6 +449,16 @@ window.SITE_FEED = {
    "family": "github"
   },
   {
+   "title": "Earnings Price Discovery Outside Regular Hours: Evidence from S&P 1500 Releases, 2016-2026",
+   "url": "https://arxiv.org/abs/2611.39750v1",
+   "date": "2026-11-29T23:13:32+08:00",
+   "summary": "Trading outside regular hours has grown over the past decade. We test whether it now accounts for a larger share of the price response to earnings news. The sample contains 29,907 earnings releases by",
+   "source": "arxiv-qfin",
+   "source_name": "arXiv q-fin",
+   "kind": "研究",
+   "family": "arxiv-qfin"
+  },
+  {
    "title": "OpenByteInc/QuantDinger",
    "url": "https://github.com/OpenByteInc/QuantDinger",
    "date": "2026-11-29T14:41:03+08:00",
@@ -366,6 +477,16 @@ window.SITE_FEED = {
    "source_name": "GitHub 量化开源",
    "kind": "开源",
    "family": "github"
+  },
+  {
+   "title": "High-Frequency Financial Data for Public Randomness",
+   "url": "https://arxiv.org/abs/2611.38999v1",
+   "date": "2026-11-29T01:38:15+08:00",
+   "summary": "A randomness beacon provides cryptographic protocols with a publicly verifiable source of unbiased randomness for tasks such as selection, challenge generation, and auditing. Financial data is an attr",
+   "source": "arxiv-qfin",
+   "source_name": "arXiv q-fin",
+   "kind": "研究",
+   "family": "arxiv-qfin"
   },
   {
    "title": "Yuri-Mizuki/YuriQuant",
@@ -429,16 +550,6 @@ window.SITE_FEED = {
    "family": "github"
   },
   {
-   "title": "wickra-lib/wickra",
-   "url": "https://github.com/wickra-lib/wickra",
-   "date": "2026-11-28T02:20:01+08:00",
-   "summary": "Streaming-first technical indicators with a Rust core: native Python, Node.js and WebAssembly bindings plus a C ABI hub for C, C++, C#, Go, Java and R. 515 i…",
-   "source": "github-quant-new",
-   "source_name": "GitHub 新项目",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "Codeforces Round 1138 (Div. 3)",
    "url": "https://codeforces.com/contest/2292",
    "date": "2026-11-27T22:35:00+08:00",
@@ -457,16 +568,6 @@ window.SITE_FEED = {
    "source_name": "arXiv q-fin",
    "kind": "研究",
    "family": "arxiv-qfin"
-  },
-  {
-   "title": "Blave-TW/blave-agent",
-   "url": "https://github.com/Blave-TW/blave-agent",
-   "date": "2026-11-27T16:14:49+08:00",
-   "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
-   "source": "github-quant-new",
-   "source_name": "GitHub 新项目",
-   "kind": "开源",
-   "family": "github"
   },
   {
    "title": "lballabio/QuantLib",
@@ -509,16 +610,6 @@ window.SITE_FEED = {
    "family": "github"
   },
   {
-   "title": "facioquo/stock-indicators-dotnet",
-   "url": "https://github.com/facioquo/stock-indicators-dotnet",
-   "date": "2026-11-27T03:52:15+08:00",
-   "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "Trading Before a Committed Rebalance",
    "url": "https://arxiv.org/abs/2611.25762v2",
    "date": "2026-11-26T20:09:03+08:00",
@@ -549,16 +640,6 @@ window.SITE_FEED = {
    "family": "github"
   },
   {
-   "title": "akfamily/akquant",
-   "url": "https://github.com/akfamily/akquant",
-   "date": "2026-11-26T15:07:42+08:00",
-   "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
-   "source": "github-quant-new",
-   "source_name": "GitHub 新项目",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "Hithink-Tech-Org/Financial-API",
    "url": "https://github.com/Hithink-Tech-Org/Financial-API",
    "date": "2026-11-26T14:13:20+08:00",
@@ -573,16 +654,6 @@ window.SITE_FEED = {
    "url": "https://github.com/rolling-panda-san/notebooks",
    "date": "2026-11-26T08:42:03+08:00",
    "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
-   "title": "stefan-jansen/machine-learning-for-trading",
-   "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-   "date": "2026-11-26T02:05:23+08:00",
-   "summary": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
    "source": "github-quant",
    "source_name": "GitHub 量化开源",
    "kind": "开源",
@@ -944,16 +1015,6 @@ window.SITE_FEED = {
    "source_name": "arXiv q-fin",
    "kind": "研究",
    "family": "arxiv-qfin"
-  },
-  {
-   "title": "akfamily/akhub",
-   "url": "https://github.com/akfamily/akhub",
-   "date": "2026-11-18T15:01:32+08:00",
-   "summary": "AKHub：金融与经济数据工具、数据源、量化投研框架和学习资源合集 | A curated hub of financial data tools, data sources, quant research frameworks and learning resources",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
   },
   {
    "title": "pseudo-longinus/quant-buddy-skills",
@@ -1670,5 +1731,5 @@ window.SITE_FEED = {
    "kind": "公众号"
   }
  ],
- "signature": "4e24c62b4ec712d5336469b213ea2640"
+ "signature": "0e88fe7aa92b19f39137fcd27f1ef30c"
 };
