@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
- "generated_at": "2026-12-02T10:40:15+08:00",
- "generated_at_human": "2026-12-02 10:40",
+ "generated_at": "2026-12-03T14:27:37+08:00",
+ "generated_at_human": "2026-12-03 14:27",
  "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
  "families": {
   "wechat-llmquant": "wechat-llmquant",
@@ -15,17 +15,11 @@ window.SITE_FEED = {
  },
  "stats": {
   "sources_total": 6,
-  "sources_ok": 5,
-  "sources_failed": 1,
-  "failed_sources": [
-   {
-    "name": "arXiv q-fin",
-    "error": "HTTP 403",
-    "stale": false
-   }
-  ],
-  "items": 165,
-  "items_added": 2,
+  "sources_ok": 6,
+  "sources_failed": 0,
+  "failed_sources": [],
+  "items": 173,
+  "items_added": 7,
   "archive_max": 3000
  },
  "sources": [
@@ -38,7 +32,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 930,
+   "ms": 935,
    "http": 200
   },
   {
@@ -47,21 +41,22 @@ window.SITE_FEED = {
    "type": "rss",
    "kind": "研究",
    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.TR&sortBy=submittedDate&sortOrder=descending&max_results=6",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403",
-   "ms": 267
+   "ok": true,
+   "count": 5,
+   "error": null,
+   "ms": 337,
+   "http": 200
   },
   {
    "id": "github-quant",
    "name": "GitHub 量化开源",
    "type": "json",
    "kind": "开源",
-   "url": "https://api.github.com/search/repositories?q=topic%3Aquantitative-finance+stars%3A%3E500+pushed%3A%3E2026-11-02&sort=updated&order=desc&per_page=10",
+   "url": "https://api.github.com/search/repositories?q=topic%3Aquantitative-finance+stars%3A%3E500+pushed%3A%3E2026-11-03&sort=updated&order=desc&per_page=10",
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 625,
+   "ms": 785,
    "http": 200
   },
   {
@@ -69,11 +64,11 @@ window.SITE_FEED = {
    "name": "GitHub 新项目",
    "type": "json",
    "kind": "开源",
-   "url": "https://api.github.com/search/repositories?q=topic%3Aquant+created%3A%3E2025-12-02+stars%3A%3E50&sort=updated&order=desc&per_page=10",
+   "url": "https://api.github.com/search/repositories?q=topic%3Aquant+created%3A%3E2025-12-03+stars%3A%3E50&sort=updated&order=desc&per_page=10",
    "ok": true,
    "count": 4,
    "error": null,
-   "ms": 694,
+   "ms": 581,
    "http": 200
   },
   {
@@ -85,7 +80,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 4,
    "error": null,
-   "ms": 411,
+   "ms": 231,
    "http": 200
   },
   {
@@ -97,7 +92,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 20,
    "error": null,
-   "ms": 1003,
+   "ms": 1225,
    "http": 200
   }
  ],
@@ -143,14 +138,115 @@ window.SITE_FEED = {
    "family": "codeforces"
   },
   {
+   "title": "jianweiweng05/qsx-strategy-score",
+   "url": "https://github.com/jianweiweng05/qsx-strategy-score",
+   "date": "2026-12-03T14:25:23+08:00",
+   "summary": "Free open-source backtest screener. Compare returns and drawdown with buy and hold, check timing evidence, and measure winning-trade concentration from a CSV.",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "stefan-jansen/machine-learning-for-trading",
+   "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+   "date": "2026-12-03T14:24:45+08:00",
+   "summary": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
    "title": "questdb/questdb",
    "url": "https://github.com/questdb/questdb",
-   "date": "2026-12-02T10:39:10+08:00",
+   "date": "2026-12-03T14:20:30+08:00",
    "summary": "QuestDB is a high performance, open-source, time-series database",
    "source": "github-quant",
    "source_name": "GitHub 量化开源",
    "kind": "开源",
    "family": "github"
+  },
+  {
+   "title": "JerBouma/FinanceToolkit",
+   "url": "https://github.com/JerBouma/FinanceToolkit",
+   "date": "2026-12-03T14:19:28+08:00",
+   "summary": "Transparent and Efficient Financial Analysis",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "Two Sigma：9 亿美元事故背后的 Agent 风控",
+   "url": "https://mp.weixin.qq.com/s/I4H8pTA2hCDKfC8SYBfy0Q",
+   "date": "2026-12-03T14:16:27+08:00",
+   "summary": "演讲来源： AI Engineer 演讲嘉宾：John Feminella，人工智能架构与工程 John Feminella 在 Two Sigma 从事人工智能架构与工程工作。在这场 AI Engineer 演讲中，他从花旗银行向 Rev",
+   "source": "wechat-manual",
+   "source_name": "狄奥尼索斯之歌",
+   "kind": "公众号",
+   "manual": true,
+   "mid": "2247485064"
+  },
+  {
+   "title": "man-group/ArcticDB",
+   "url": "https://github.com/man-group/ArcticDB",
+   "date": "2026-12-03T14:10:53+08:00",
+   "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "AllenPan-Git/SimpleQuant",
+   "url": "https://github.com/AllenPan-Git/SimpleQuant",
+   "date": "2026-12-03T13:52:11+08:00",
+   "summary": "低代码的 A 股量化回测工具 · Low-code quant backtesting for China A-shares",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "Blave-TW/blave-agent",
+   "url": "https://github.com/Blave-TW/blave-agent",
+   "date": "2026-12-03T12:30:28+08:00",
+   "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "Yuri-Mizuki/YuriQuant",
+   "url": "https://github.com/Yuri-Mizuki/YuriQuant",
+   "date": "2026-12-03T08:37:44+08:00",
+   "summary": "个人量化研究系统：数据 → 因子（exhaustive/GP/GFlowNet/RL 挖掘）→ 模型 → 组合优化 → 回测 → 监控全链路，A 股日频+日内，研究导向不做实盘。",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "ZhuLinsen/alphasift",
+   "url": "https://github.com/ZhuLinsen/alphasift",
+   "date": "2026-12-03T06:38:17+08:00",
+   "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "ICAIF 最佳论文 | 推理即延迟：准确率高10个点，交易反而更差",
+   "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494981&idx=1&sn=ca3db48a10f35f52f9708f06afc59106&chksm=ce7d8a5bf90a034daaf0210a577f06d3ee28d34c135173b1f84c72458553da30809f8b65de36#rd",
+   "date": "2026-12-02T17:05:01+08:00",
+   "summary": "",
+   "source": "wechat-19884288",
+   "source_name": "QuantML · 论文",
+   "kind": "公众号",
+   "family": "wechat-19884288"
   },
   {
    "title": "qusong0627/QuantMind",
@@ -223,14 +319,24 @@ window.SITE_FEED = {
    "family": "github"
   },
   {
-   "title": "ZhuLinsen/alphasift",
-   "url": "https://github.com/ZhuLinsen/alphasift",
-   "date": "2026-12-02T06:37:32+08:00",
-   "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
-   "source": "github-quant-new",
-   "source_name": "GitHub 新项目",
-   "kind": "开源",
-   "family": "github"
+   "title": "Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test",
+   "url": "https://arxiv.org/abs/2612.02319v1",
+   "date": "2026-12-02T01:52:04+08:00",
+   "summary": "Spot bitcoin and ether ETFs trade options during US market hours, while the coins they hold trade all weekend. Does Friday's options flow in these ETFs predict the weekend crypto move? We test this wi",
+   "source": "arxiv-qfin",
+   "source_name": "arXiv q-fin",
+   "kind": "研究",
+   "family": "arxiv-qfin"
+  },
+  {
+   "title": "Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration",
+   "url": "https://arxiv.org/abs/2612.02302v1",
+   "date": "2026-12-02T01:45:44+08:00",
+   "summary": "The most popular technical-analysis scripts on retail charting platforms are not textbook indicators but drawn constructs: Fibonacci retracements, regression channels, moving-average ribbons, recency-",
+   "source": "arxiv-qfin",
+   "source_name": "arXiv q-fin",
+   "kind": "研究",
+   "family": "arxiv-qfin"
   },
   {
    "title": "Kotlin Heroes: Practice 15",
@@ -243,6 +349,16 @@ window.SITE_FEED = {
    "family": "codeforces"
   },
   {
+   "title": "Augmenting LSTM performance on financial time series forecasting via architecture search",
+   "url": "https://arxiv.org/abs/2612.01811v1",
+   "date": "2026-12-01T21:43:11+08:00",
+   "summary": "Modern machine learning models for financial time series forecasting, e.g. DeepLOB, leverage ad hoc architectures, characterized by strong inductive biases, to achieve state-of-the-art performance. We",
+   "source": "arxiv-qfin",
+   "source_name": "arXiv q-fin",
+   "kind": "研究",
+   "family": "arxiv-qfin"
+  },
+  {
    "title": "Two Sigma 谈量化研究：AI 降低门槛后，Edge 究竟在哪里？",
    "url": "https://mp.weixin.qq.com/s?__biz=MzkzOTcwNDA3MQ==&mid=2247494159&idx=1&sn=5c09ee1742eaf3ae388a87136ff623bb&chksm=c2ee4067f599c971b1b9093cf1d7dbdc5e2dde6ca9c1489c52f75f4b523a1116a790e5634ec7#rd",
    "date": "2026-12-01T20:53:25+08:00",
@@ -251,6 +367,16 @@ window.SITE_FEED = {
    "source_name": "LLMQuant",
    "kind": "公众号",
    "family": "wechat-llmquant"
+  },
+  {
+   "title": "The critical transaction cost in market impact games: a proof for convex decay kernels, and counterexamples",
+   "url": "https://arxiv.org/abs/2612.01403v1",
+   "date": "2026-12-01T17:42:03+08:00",
+   "summary": "We study critical quadratic transaction costs in discrete-time market impact games with transient price impact. Equilibrium strategies are linear combinations of two basis vectors, one for the common ",
+   "source": "arxiv-qfin",
+   "source_name": "arXiv q-fin",
+   "kind": "研究",
+   "family": "arxiv-qfin"
   },
   {
    "title": "TalyxTerminal/TalyxTerminal",
@@ -274,30 +400,20 @@ window.SITE_FEED = {
    "mid": "2247485061"
   },
   {
-   "title": "Blave-TW/blave-agent",
-   "url": "https://github.com/Blave-TW/blave-agent",
-   "date": "2026-12-01T14:58:20+08:00",
-   "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
-   "source": "github-quant-new",
-   "source_name": "GitHub 新项目",
-   "kind": "开源",
-   "family": "github"
+   "title": "Settlement Observability under CFTC Section 16.03: Part I: What the Disclosure Record Can Identify",
+   "url": "https://arxiv.org/abs/2612.01108v1",
+   "date": "2026-12-01T14:49:25+08:00",
+   "summary": "The Commodity Futures Trading Commission (CFTC) has adopted new reporting requirements for certain event contracts. We audit Section 16.03 against three duration targets: source publication to exchang",
+   "source": "arxiv-qfin",
+   "source_name": "arXiv q-fin",
+   "kind": "研究",
+   "family": "arxiv-qfin"
   },
   {
    "title": "facioquo/stock-indicators-dotnet",
    "url": "https://github.com/facioquo/stock-indicators-dotnet",
    "date": "2026-12-01T14:44:15+08:00",
    "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
-   "title": "stefan-jansen/machine-learning-for-trading",
-   "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-   "date": "2026-12-01T14:34:23+08:00",
-   "summary": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
    "source": "github-quant",
    "source_name": "GitHub 量化开源",
    "kind": "开源",
@@ -414,30 +530,10 @@ window.SITE_FEED = {
    "family": "arxiv-qfin"
   },
   {
-   "title": "man-group/ArcticDB",
-   "url": "https://github.com/man-group/ArcticDB",
-   "date": "2026-11-30T08:07:22+08:00",
-   "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "gnzsnz/ib-gateway-docker",
    "url": "https://github.com/gnzsnz/ib-gateway-docker",
    "date": "2026-11-30T07:52:23+08:00",
    "summary": "Docker image with IB Gateway/TWS and IBC",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
-   "title": "JerBouma/FinanceToolkit",
-   "url": "https://github.com/JerBouma/FinanceToolkit",
-   "date": "2026-11-30T06:19:46+08:00",
-   "summary": "Transparent and Efficient Financial Analysis",
    "source": "github-quant",
    "source_name": "GitHub 量化开源",
    "kind": "开源",
@@ -458,16 +554,6 @@ window.SITE_FEED = {
    "url": "https://github.com/0xethanq/astra-quant-agent",
    "date": "2026-11-30T00:05:42+08:00",
    "summary": "AstraQuant | Autonomous crypto trading system with multi-LLM council, deterministic Python risk gates & OKX execution · 多大模型与确定性代码风控量化交易系统",
-   "source": "github-quant-new",
-   "source_name": "GitHub 新项目",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
-   "title": "AllenPan-Git/SimpleQuant",
-   "url": "https://github.com/AllenPan-Git/SimpleQuant",
-   "date": "2026-11-29T23:36:33+08:00",
-   "summary": "低代码的 A 股量化回测工具 · Low-code quant backtesting for China A-shares",
    "source": "github-quant-new",
    "source_name": "GitHub 新项目",
    "kind": "开源",
@@ -512,16 +598,6 @@ window.SITE_FEED = {
    "source_name": "arXiv q-fin",
    "kind": "研究",
    "family": "arxiv-qfin"
-  },
-  {
-   "title": "Yuri-Mizuki/YuriQuant",
-   "url": "https://github.com/Yuri-Mizuki/YuriQuant",
-   "date": "2026-11-29T01:19:44+08:00",
-   "summary": "个人量化研究系统：数据 → 因子（exhaustive/GP/GFlowNet/RL 挖掘）→ 模型 → 组合优化 → 回测 → 监控全链路，A 股日频+日内，研究导向不做实盘。",
-   "source": "github-quant-new",
-   "source_name": "GitHub 新项目",
-   "kind": "开源",
-   "family": "github"
   },
   {
    "title": "shner-elmo/TradingView-Screener",
@@ -1756,5 +1832,5 @@ window.SITE_FEED = {
    "kind": "公众号"
   }
  ],
- "signature": "3257ea30f63e7e55c6216645c47ac5fd"
+ "signature": "0208f77174fcec937e827787263e8744"
 };
