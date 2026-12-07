@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T16:57:34+08:00",
-  "generated_at_human": "2026-12-07 16:57",
+  "generated_at": "2026-12-07T17:06:34+08:00",
+  "generated_at_human": "2026-12-07 17:06",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -10,15 +10,16 @@
     "codeforces": "codeforces",
     "tianchi": "tianchi",
     "rsshub-example": "rsshub-example",
-    "wechat-19884288": "wechat-19884288"
+    "wechat-19884288": "wechat-19884288",
+    "wechat-quantml-deep": "wechat-19884288"
   },
   "stats": {
-    "sources_total": 6,
-    "sources_ok": 6,
+    "sources_total": 7,
+    "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 183,
-    "items_added": 0,
+    "items": 200,
+    "items_added": 17,
     "archive_max": 3000
   },
   "sources": [
@@ -31,7 +32,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1073,
+      "ms": 1098,
       "http": 200
     },
     {
@@ -43,7 +44,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 76,
+      "ms": 90,
       "http": 200
     },
     {
@@ -55,7 +56,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 609,
+      "ms": 712,
       "http": 200
     },
     {
@@ -67,7 +68,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 540,
+      "ms": 751,
       "http": 200
     },
     {
@@ -79,7 +80,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 230,
+      "ms": 348,
       "http": 200
     },
     {
@@ -91,7 +92,19 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1285,
+      "ms": 1025,
+      "http": 200
+    },
+    {
+      "id": "wechat-quantml-deep",
+      "name": "QuantML · 深度研究",
+      "type": "album",
+      "kind": "公众号",
+      "url": "https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&__biz=Mzg2MzAwNzM0NQ%3D%3D&album_id=3740278194243207172&count=20&is_reverse=0&f=json",
+      "ok": true,
+      "count": 20,
+      "error": null,
+      "ms": 1064,
       "http": 200
     }
   ],
@@ -158,14 +171,15 @@
     },
     {
       "title": "NeurIPS 2026 量化论文汇总：Alpha 挖掘、高频表征与预测市场博弈",
-      "url": "https://mp.weixin.qq.com/s/xXlW3N7r0D-sMAGIFmztYg",
-      "date": "2026-12-07T16:48:10+08:00",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247495021&idx=1&sn=bbff424bf6eec9cac491d76b96a35bfd&chksm=ce7d8a73f90a03656e27ee28a4e4760917c3b0c47702549267ebbc07367ddbe074773f43ae10#rd",
+      "date": "2026-12-07T16:46:47+08:00",
       "summary": "NeurIPS 2026 主会共录用 9,275 篇论文，其中 Oral 133 篇、Poster 9,142 篇。 与量化相关的主会论文共 17 篇。其余相关研究分布在 Workshop 与竞赛单元，悉尼会场还安排了 4 场量化机构的 E",
-      "source": "wechat-manual",
-      "source_name": "QuantML",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
       "kind": "公众号",
       "manual": true,
-      "mid": "2247495021"
+      "mid": "2247495021",
+      "family": "wechat-19884288"
     },
     {
       "title": "HKUDS/Vibe-Trading",
@@ -429,14 +443,15 @@
     },
     {
       "title": "Optiver | 神经网络中的 Batch 不变性",
-      "url": "https://mp.weixin.qq.com/s/s-8qfg8fV3vtZ7yYdI1tZA",
-      "date": "2026-12-05T11:03:34+08:00",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247495016&idx=1&sn=550d4497a1177d1311f87528b495e68e&chksm=ce7d8a76f90a03607745c15c8451f2192b91d50ca5e964d53ea9bfe8ec665da8394f78df638d#rd",
+      "date": "2026-12-05T11:01:13+08:00",
       "summary": "本文来自 John Zhu（Optiver AI Lab 负责人, 于 2010 年加入 Optiver，随后成为 Optiver 美国区的交易负责人。他目前领导着Optiver AI Lab，团队探索机器学习如何应用于交易中的复杂问题）O",
-      "source": "wechat-manual",
-      "source_name": "QuantML",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
       "kind": "公众号",
       "manual": true,
-      "mid": "2247495016"
+      "mid": "2247495016",
+      "family": "wechat-19884288"
     },
     {
       "title": "0xethanq/astra-quant-agent",
@@ -528,6 +543,16 @@
       "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
+    },
+    {
+      "title": "DRW起诉量化博主Thanos Chad，揭开做市商暗战",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494996&idx=1&sn=783cf659848ef9861a36a0b5eaa48cb5&chksm=ce7d8a4af90a035c1a9a670636e05e964a6fb41d468895e96d62d6ac51d641ca1f716cd1f395#rd",
+      "date": "2026-12-03T11:56:55+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
     },
     {
       "title": "ICAIF 最佳论文 | 推理即延迟：准确率高10个点，交易反而更差",
@@ -934,14 +959,15 @@
     },
     {
       "title": "华尔街量化巨头的 AI 之路：Infra > 数据 > 模型",
-      "url": "https://mp.weixin.qq.com/s/Ixg1gOeGuFJhxzZTakO49Q?scene=1&click_id=2112313818",
-      "date": "2026-11-24T18:46:25+08:00",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494944&idx=1&sn=d7fc1706f23adb49b57ac10961487359&chksm=ce7d8a3ef90a0328cd43eea63f63935708ac4dd76adba597fa571c5ebff13b811936a4ec97bd#rd",
+      "date": "2026-11-24T18:44:54+08:00",
       "summary": "伦敦量化做市商 XTX Markets 只有 200 多名员工，比体量相近的同行少至少一个数量级。可它名下握有大约 25,000 张 GPU。2025 年，这家公司在英国的三家营业主体净收入达到 39.3 亿英镑，约合 52 亿美元。按公开",
-      "source": "wechat-manual",
-      "source_name": "QuantML",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
       "kind": "公众号",
       "manual": true,
-      "mid": "2247494944"
+      "mid": "2247494944",
+      "family": "wechat-19884288"
     },
     {
       "title": "TNT-Likely/PanWatch",
@@ -1269,6 +1295,16 @@
       "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
+    },
+    {
+      "title": "OpenAI和Google都在买单：39 人撑起数据独角兽",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494898&idx=1&sn=143e5a7b771aab3cc191dd5b569710b4&chksm=ce7d8becf90a02fae3f91d1c2ef369331f55d9f2857feb4428d50b841abd06d16e0003c230b0#rd",
+      "date": "2026-11-16T16:59:00+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
     },
     {
       "title": "leoncuhk/awesome-quant-ai",
@@ -1714,6 +1750,16 @@
       "manual": true
     },
     {
+      "title": "Jane Street｜AI 接入核心交易系统工程的 3 年探索",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494750&idx=1&sn=80bc925f3ed7522e4804690ac999f9db&chksm=ce7d8b40f90a0256c5a45e16be4a35a617a2df52e9c5effe73932ae2875befa1ae3e0098d9c3#rd",
+      "date": "2026-10-25T17:44:29+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
       "title": "BlackRock PM：AI 如何重塑债券市场",
       "url": "https://mp.weixin.qq.com/s/HeIMU0ZJMyzbxC2UddlwrA",
       "date": "2026-10-25T15:30:00+08:00",
@@ -1744,6 +1790,16 @@
       "manual": true
     },
     {
+      "title": "对话DRW创始人 ｜ 比原油更大的万亿市场：算力商品化终局",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494718&idx=1&sn=2b81eabf4c4241cc1ca12323285febad&chksm=ce7d8b20f90a0236a66de7178fa92a8fb862fc41e81ce0d04edcbf5e2d7ea8ff6f5cd6be7d7e#rd",
+      "date": "2026-10-21T07:30:00+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
       "title": "Two Sigma：从高频价格预测到强化学习订单执行",
       "url": "https://mp.weixin.qq.com/s/dVanFLrHLJawfuF7Kwed-Q",
       "date": "2026-10-20T10:30:00+08:00",
@@ -1762,6 +1818,16 @@
       "source_name": "LLMQuant",
       "kind": "公众号",
       "family": "wechat-llmquant"
+    },
+    {
+      "title": "深度学习如何落地高频？详解 Jane Street内部框架Flex Model",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494704&idx=1&sn=46e094afc323b310f406c86ea7c1424b&chksm=ce7d8b2ef90a02384c8dec2a53d3cb7f51c2500cb06614da343cabd77c7a3eada51d792eff70#rd",
+      "date": "2026-10-17T17:39:42+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
     },
     {
       "title": "把策略公开，也没人会照做：40 年 Trend Following 的几个教训",
@@ -1814,6 +1880,16 @@
       "manual": true
     },
     {
+      "title": "前 Point72 投研负责人：模型同质化下的 Alpha 来源",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494670&idx=1&sn=6908d697e61ed0c812c62681e58aea3d&chksm=ce7d8b10f90a0206df8ca7c756887ab75b77206f44dd8a3f38f3c46f4a0c6467a9bccbf4109e#rd",
+      "date": "2026-10-10T19:43:44+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
       "title": "AI 因子挖掘，为什么依然跑不赢十年前的 Alpha101？",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494650&idx=1&sn=eb5a584ef8bc8f139cd9f64a83352627&chksm=ce7d8ce4f90a05f2977a6d755814938517199c61d596fb73e48b321f5153b2e342a68c6a418d#rd",
       "date": "2026-10-08T07:30:00+08:00",
@@ -1830,6 +1906,16 @@
       "summary": "",
       "source": "wechat-19884288",
       "source_name": "QuantML · 论文",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
+      "title": "Two Sigma ｜机器学习的护城河，永远在模型之外",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494638&idx=1&sn=d1174533fed108c454295e19b885e353&chksm=ce7d8cf0f90a05e6ff0293ae887fddf7a408aa6c7e6495cf57358ad06f154e24ed44d67747b1#rd",
+      "date": "2026-10-04T18:30:05+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
       "kind": "公众号",
       "family": "wechat-19884288"
     },
@@ -1854,12 +1940,42 @@
       "family": "wechat-19884288"
     },
     {
+      "title": "Jane Street｜让 GPU 真正变快",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494616&idx=1&sn=6433b9e6d8970499064530b0ac43ef34&chksm=ce7d8cc6f90a05d020be4e16ae9a61de21e4c39f51e314b222a6c824f8f408df9114cf070eb7#rd",
+      "date": "2026-09-27T10:00:00+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
       "title": "黑翼资产｜告别固定窗口：自适应时序架构 RAVEN",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494608&idx=1&sn=b7b597629812f2a7579d048d55ddcd7f&chksm=ce7d8ccef90a05d8538d0b47d9e9c428442362241d167b1e4f5d857de28fff40fddebf9f3f65#rd",
       "date": "2026-09-22T16:00:00+08:00",
       "summary": "",
       "source": "wechat-19884288",
       "source_name": "QuantML · 论文",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
+      "title": "收盘前两分钟，Jane Street 机房冷却水意外排空",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494597&idx=1&sn=321accb7618bbe89eedf551f73d4962a&chksm=ce7d8cdbf90a05cd32f866abbf833888f1fd0f9bd2ce2cb488536511ee55a1db5921d1c29e7a#rd",
+      "date": "2026-09-20T18:48:10+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
+      "title": "金融 Agent 爆发前夜，闯入陆家嘴得先过这3关",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494591&idx=1&sn=ed1d16ca8aff833157ab4f9bdc5cf80a&chksm=ce7d8ca1f90a05b7dc41ad12a4a609da7dce6ea984dd604af2eae86dd59895ad383c76471f5a#rd",
+      "date": "2026-09-18T15:07:45+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
       "kind": "公众号",
       "family": "wechat-19884288"
     },
@@ -1904,6 +2020,16 @@
       "family": "wechat-19884288"
     },
     {
+      "title": "数据：量化真正的竞争壁垒",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494518&idx=1&sn=61b531ac4b2f67300c9d9928a48664a2&chksm=ce7d8c68f90a057ee132a4b7a6fb10870c7f7daaa2ea6ac000a5afb5902f3795b7dcfaaececd#rd",
+      "date": "2026-09-06T18:19:04+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
       "title": "市场状态识别下的多轴交易信号",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494492&idx=1&sn=857ecd9ccae0fc5f9538f39a93e38051&chksm=ce7d8c42f90a05548731192928b2c646cd8631abc53a4b4b6ee9aec8b400f91c349ce28aa5ac#rd",
       "date": "2026-09-04T13:23:53+08:00",
@@ -1931,7 +2057,67 @@
       "source": "wechat-19884288",
       "source_name": "QuantML · 论文",
       "kind": "公众号"
+    },
+    {
+      "title": "保德信： 如何将基本面投资转化为量化因子",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494431&idx=1&sn=08393e85b3ad1670142e12100c4ad34a&chksm=ce7d8c01f90a051711df115e63eb938ff81523b050d607adee47bd87d4ac95978d3bc2b5c6d3#rd",
+      "date": "2026-08-28T16:10:43+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
+      "title": "Two Sigma：复杂特征工程技术",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494410&idx=1&sn=726395719ce4c67f6a74b0a29782207b&chksm=ce7d8c14f90a050242d41ba3d60f67245866e151447be4bd9b2bef5b20a63aaec3eab442391f#rd",
+      "date": "2026-08-21T17:07:22+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
+      "title": "让特征相关性自己设计网络：HNN稀疏架构与A股复现",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494404&idx=1&sn=4496b39b668ad2610f7a49b3a1e0c8de&chksm=ce7d8c1af90a050cd268e241a9779f6c03c970efde05843fc48bdab8562bac3d80759ac4fd9d#rd",
+      "date": "2026-08-19T18:02:52+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
+      "title": "Kimi K3最被低估的能力，是价值十几万的金融数据",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494318&idx=1&sn=2ed5eb83ad05d157a4da01385c7753cf&chksm=ce7d8db0f90a04a662e798c9e0ce14b34aab8a01d3d237bb9e47c95151ab8b681cb1b5177fe3#rd",
+      "date": "2026-07-21T20:23:54+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
+      "title": "动量崩塌、科技巨震：量化基金正经历三年来最严峻考验",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494287&idx=1&sn=fd8197025fedc440a31b4384038c4b21&chksm=ce7d8d91f90a04873a2f8195c896a04f78518d85f4ccbde33ab66cf9732c895ef135ea417116#rd",
+      "date": "2026-07-16T18:00:38+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
+      "title": "MCP 已死",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494260&idx=1&sn=e5ade6487d69b1a2ef226e8e6291be2b&chksm=ce7d8d6af90a047c0c4e16aada78f90c6f1755c82500ce72865d477b2431bc21ff6c2e086ab6#rd",
+      "date": "2026-07-11T20:13:13+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
     }
   ],
-  "signature": "66ad4181ae8c08b97779e8c0e3739b18"
+  "signature": "fc01e7fd1c91e65a5a2a256177734f65"
 }
