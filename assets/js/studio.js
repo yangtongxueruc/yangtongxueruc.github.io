@@ -3375,6 +3375,136 @@
       return wrap;
     }
 
+    /* 合集链接：订阅请求只认这个形态（inbox.py 的 parse_album_link 从中抠
+       __biz 与 album_id）。biz 是 base64，含 '+' 和 '='，所以按组件编码，
+       让 '+' 变成 %2B 而不是原样丢进去 —— 服务端做的是 unquote 而不是
+       unquote_plus，%2B 解回来仍是 '+'，不会被当成空格。 */
+    function albumLink(a) {
+      return "https://mp.weixin.qq.com/mp/appmsgalbum?__biz="
+        + encodeURIComponent(a.biz || "")
+        + "&album_id=" + encodeURIComponent(a.album_id || "");
+    }
+
+    /* 云端「加一篇」跑完之后，如果这篇文章属于某本**还没订阅**的合集，
+       就在这里给一颗「订阅这本合集」的按钮。
+
+       为什么必须有它：抓取的单位是合集而不是公众号，一个号下面有几本合集
+       就要订几条源。而粘贴的往往是文章链接 —— 文章链接里只有 album_id，
+       没有订阅入口，控制台「订阅合集」那个输入框又只认合集链接。于是
+       「我明明贴过这个号的文章，别的目录怎么不抓」成了必然的疑问。
+       现在点一下就补齐，不用让人再去找合集链接。
+
+       订阅走的是已有的 album 待办（与贴合集链接完全同一条路径）：
+       inbox.py 把它写进 data/sources.json，那一次 Actions 运行里紧接着就会
+       抓一遍，之后每 6 小时自动检查。 */
+    function cloudAlbumOffer(got, token) {
+      var a = got && got.album;
+      if (!a || a.subscribed || !a.album_id) return;
+      dropCard();
+
+      var card = document.createElement("div");
+      card.className = "wx-card";
+      card.style.cssText =
+        "margin-top:14px;padding:12px 14px;border:1px solid var(--border);" +
+        "border-radius:10px;background:var(--surface-1)";
+
+      var wrap = document.createElement("div");
+      wrap.className = "wx-album";
+      card.appendChild(wrap);
+
+      var head = document.createElement("b");
+      head.textContent = "这一篇属于合集「" + (a.name || "未命名") + "」";
+      wrap.appendChild(head);
+
+      var sub = document.createElement("span");
+      sub.className = "wx-album__sub";
+      sub.textContent = (a.account ? a.account + " · " : "")
+        + (a.count ? "共 " + a.count + " 篇" : "篇数待确认")
+        + (a.updating ? " · 还在更新" : "");
+      wrap.appendChild(sub);
+
+      var row = document.createElement("div");
+      row.className = "wx-album__row";
+
+      var lab = document.createElement("span");
+      lab.textContent = "一次补录最近";
+      row.appendChild(lab);
+
+      var inp = document.createElement("input");
+      inp.type = "number";
+      inp.min = "1";
+      inp.max = String(a.count || 200);
+      inp.value = String(Math.min(20, a.count || 20));
+      row.appendChild(inp);
+
+      var unit = document.createElement("span");
+      unit.textContent = "篇";
+      row.appendChild(unit);
+
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "tbtn tbtn--primary";
+      btn.textContent = "订阅这本合集";
+      row.appendChild(btn);
+      wrap.appendChild(row);
+
+      var hint = document.createElement("span");
+      hint.className = "wx-album__hint";
+      hint.textContent = "订阅会写进 data/sources.json：这次运行里先抓一遍，"
+        + "之后每 6 小时自动检查。已经收进来的这篇文章不受影响。";
+      wrap.appendChild(hint);
+
+      btn.addEventListener("click", async function () {
+        var n = parseInt(inp.value, 10) || 20;
+        btn.disabled = true;
+        btn.textContent = "订阅中 …";
+        hint.className = "wx-album__hint";
+        hint.textContent = "正在提交订阅 …";
+
+        var task = inboxTask("album", albumLink(a), { limit: n });
+        try {
+          await submitInbox(token, task);
+        } catch (e) {
+          btn.disabled = false;
+          btn.textContent = "重试";
+          hint.className = "wx-album__hint is-err";
+          hint.textContent = "提交失败：" + ((e && e.message) || e);
+          return;
+        }
+
+        hint.textContent = "已提交，等后台处理（通常 1 分钟内）…";
+        var done = await waitInbox(token, task.id, function (i) {
+          hint.textContent = "已提交，等待后台处理 …（" + (i + 1) + "）";
+        });
+        if (!done) {
+          /* 已经提交成功了，只是这次没等到结果。别把按钮恢复成可点的样子，
+             否则用户会再点一次，队列里就多一条重复订阅。 */
+          btn.textContent = "已提交";
+          hint.textContent = "后台还在处理：这条订阅已经提交，不用重复点。"
+            + "稍后重开这个面板能看到结果。";
+          return;
+        }
+        if (done.status === "error") {
+          btn.disabled = false;
+          btn.textContent = "重试";
+          hint.className = "wx-album__hint is-err";
+          hint.textContent = "订阅失败：" + (done.error || "未知原因");
+          return;
+        }
+        btn.textContent = "已订阅";
+        hint.className = "wx-album__hint is-ok";
+        hint.textContent = (done.result || "已订阅")
+          + " 之后每 6 小时自动检查新文章；已收进来的条目都保留。";
+        toast("已订阅合集 · 新文章会自动跟进");
+        renderAlbums();
+      });
+
+      /* 落点和 preview() 一致：已订阅列表之前，避免卡片被列表压到下面。 */
+      var anchor = box.querySelector(".wx-albums") || box.querySelector(".pub__actions");
+      if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(card, anchor);
+      else box.appendChild(card);
+    }
+
     /* 已订阅的合集列表。放在同一个弹层底部：取消订阅没有别的地方可去，
        不在这里给它留位置，用户就只能去手改 sources.json。 */
     function renderAlbums() {
@@ -3649,6 +3779,9 @@
       step.textContent = (got.result || "已完成。")
         + " 线上页面大约 2-3 分钟后生效。";
       toast(got.result || "已完成");
+      /* 这一篇落在某本还没订阅的合集里时，把「订阅这本合集」摆在结果下面：
+         一次点击就把这个目录接上，以后自动跟进。已订阅则什么也不加。 */
+      if (kind === "article") cloudAlbumOffer(got, token);
       if (kind === "album") renderAlbums();
     }
 

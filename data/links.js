@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
- "generated_at": "2026-12-07T17:11:57+08:00",
- "generated_at_human": "2026-12-07 17:11",
+ "generated_at": "2026-12-07T17:35:05+08:00",
+ "generated_at_human": "2026-12-07 17:35",
  "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
  "families": {
   "wechat-llmquant": "wechat-llmquant",
@@ -33,7 +33,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 986,
+   "ms": 891,
    "http": 200
   },
   {
@@ -45,7 +45,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 79,
+   "ms": 211,
    "http": 200
   },
   {
@@ -57,7 +57,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 581,
+   "ms": 631,
    "http": 200
   },
   {
@@ -69,7 +69,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 4,
    "error": null,
-   "ms": 583,
+   "ms": 705,
    "http": 200
   },
   {
@@ -81,7 +81,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 317,
+   "ms": 385,
    "http": 200
   },
   {
@@ -93,7 +93,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 20,
    "error": null,
-   "ms": 1094,
+   "ms": 973,
    "http": 200
   },
   {
@@ -105,7 +105,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 20,
    "error": null,
-   "ms": 952,
+   "ms": 1074,
    "http": 200
   }
  ],
@@ -161,9 +161,29 @@ window.SITE_FEED = {
    "family": "codeforces"
   },
   {
+   "title": "man-group/ArcticDB",
+   "url": "https://github.com/man-group/ArcticDB",
+   "date": "2026-12-07T17:29:57+08:00",
+   "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "date": "2026-12-07T17:26:13+08:00",
+   "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
    "title": "chengzuopeng/stock-sdk",
    "url": "https://github.com/chengzuopeng/stock-sdk",
-   "date": "2026-12-07T17:08:34+08:00",
+   "date": "2026-12-07T17:16:10+08:00",
    "summary": "为前端设计的无需 Python、无需后端服务、零依赖的获取股票数据 JavaScript SDK。",
    "source": "github-quant",
    "source_name": "GitHub 量化开源",
@@ -183,26 +203,6 @@ window.SITE_FEED = {
    "family": "wechat-19884288"
   },
   {
-   "title": "HKUDS/Vibe-Trading",
-   "url": "https://github.com/HKUDS/Vibe-Trading",
-   "date": "2026-12-07T16:46:21+08:00",
-   "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
-   "title": "man-group/ArcticDB",
-   "url": "https://github.com/man-group/ArcticDB",
-   "date": "2026-12-07T16:43:15+08:00",
-   "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "questdb/questdb",
    "url": "https://github.com/questdb/questdb",
    "date": "2026-12-07T16:19:10+08:00",
@@ -217,6 +217,16 @@ window.SITE_FEED = {
    "url": "https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent",
    "date": "2026-12-07T16:00:27+08:00",
    "summary": "Oracle3: open-source trading engine and MCP server for prediction markets. Finds fee-adjusted no-arbitrage violations across related event contracts and trad…",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "JerBouma/FinanceToolkit",
+   "url": "https://github.com/JerBouma/FinanceToolkit",
+   "date": "2026-12-07T15:41:29+08:00",
+   "summary": "Transparent and Efficient Financial Analysis",
    "source": "github-quant",
    "source_name": "GitHub 量化开源",
    "kind": "开源",
@@ -269,16 +279,6 @@ window.SITE_FEED = {
    "summary": "A股 AI 投研",
    "source": "github-quant-new",
    "source_name": "GitHub 新项目",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
-   "title": "JerBouma/FinanceToolkit",
-   "url": "https://github.com/JerBouma/FinanceToolkit",
-   "date": "2026-12-07T04:34:28+08:00",
-   "summary": "Transparent and Efficient Financial Analysis",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
    "kind": "开源",
    "family": "github"
   },
@@ -2120,5 +2120,5 @@ window.SITE_FEED = {
    "family": "wechat-19884288"
   }
  ],
- "signature": "d88c717a8e5cab451b7fad694129878b"
+ "signature": "527e9d45864aa2115f843a69bbbb5f83"
 };
