@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
- "generated_at": "2026-12-07T16:19:59+08:00",
- "generated_at_human": "2026-12-07 16:19",
+ "generated_at": "2026-12-07T16:57:34+08:00",
+ "generated_at_human": "2026-12-07 16:57",
  "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
  "families": {
   "wechat-llmquant": "wechat-llmquant",
@@ -18,7 +18,7 @@ window.SITE_FEED = {
   "sources_ok": 6,
   "sources_failed": 0,
   "failed_sources": [],
-  "items": 181,
+  "items": 183,
   "items_added": 0,
   "archive_max": 3000
  },
@@ -32,7 +32,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 1034,
+   "ms": 1073,
    "http": 200
   },
   {
@@ -44,7 +44,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 402,
+   "ms": 76,
    "http": 200
   },
   {
@@ -56,7 +56,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 800,
+   "ms": 609,
    "http": 200
   },
   {
@@ -68,7 +68,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 4,
    "error": null,
-   "ms": 823,
+   "ms": 540,
    "http": 200
   },
   {
@@ -80,7 +80,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 275,
+   "ms": 230,
    "http": 200
   },
   {
@@ -92,7 +92,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 20,
    "error": null,
-   "ms": 1046,
+   "ms": 1285,
    "http": 200
   }
  ],
@@ -148,6 +148,47 @@ window.SITE_FEED = {
    "family": "codeforces"
   },
   {
+   "title": "chengzuopeng/stock-sdk",
+   "url": "https://github.com/chengzuopeng/stock-sdk",
+   "date": "2026-12-07T16:50:09+08:00",
+   "summary": "为前端设计的无需 Python、无需后端服务、零依赖的获取股票数据 JavaScript SDK。",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "NeurIPS 2026 量化论文汇总：Alpha 挖掘、高频表征与预测市场博弈",
+   "url": "https://mp.weixin.qq.com/s/xXlW3N7r0D-sMAGIFmztYg",
+   "date": "2026-12-07T16:48:10+08:00",
+   "summary": "NeurIPS 2026 主会共录用 9,275 篇论文，其中 Oral 133 篇、Poster 9,142 篇。 与量化相关的主会论文共 17 篇。其余相关研究分布在 Workshop 与竞赛单元，悉尼会场还安排了 4 场量化机构的 E",
+   "source": "wechat-manual",
+   "source_name": "QuantML",
+   "kind": "公众号",
+   "manual": true,
+   "mid": "2247495021"
+  },
+  {
+   "title": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "date": "2026-12-07T16:46:21+08:00",
+   "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "man-group/ArcticDB",
+   "url": "https://github.com/man-group/ArcticDB",
+   "date": "2026-12-07T16:43:15+08:00",
+   "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
    "title": "questdb/questdb",
    "url": "https://github.com/questdb/questdb",
    "date": "2026-12-07T16:19:10+08:00",
@@ -162,16 +203,6 @@ window.SITE_FEED = {
    "url": "https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent",
    "date": "2026-12-07T16:00:27+08:00",
    "summary": "Oracle3: open-source trading engine and MCP server for prediction markets. Finds fee-adjusted no-arbitrage violations across related event contracts and trad…",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
-   "title": "HKUDS/Vibe-Trading",
-   "url": "https://github.com/HKUDS/Vibe-Trading",
-   "date": "2026-12-07T15:40:47+08:00",
-   "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "source": "github-quant",
    "source_name": "GitHub 量化开源",
    "kind": "开源",
@@ -202,8 +233,8 @@ window.SITE_FEED = {
    "url": "https://github.com/rootSunc/CNEquity",
    "date": "2026-12-07T14:14:46+08:00",
    "summary": "开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market…",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
    "kind": "开源",
    "family": "github"
   },
@@ -388,16 +419,6 @@ window.SITE_FEED = {
    "family": "codeforces"
   },
   {
-   "title": "chengzuopeng/stock-sdk",
-   "url": "https://github.com/chengzuopeng/stock-sdk",
-   "date": "2026-12-05T15:44:44+08:00",
-   "summary": "为前端设计的无需 Python、无需后端服务、零依赖的获取股票数据 JavaScript SDK。",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "ZhuLinsen/alphasift",
    "url": "https://github.com/ZhuLinsen/alphasift",
    "date": "2026-12-05T12:11:38+08:00",
@@ -406,6 +427,17 @@ window.SITE_FEED = {
    "source_name": "GitHub 新项目",
    "kind": "开源",
    "family": "github"
+  },
+  {
+   "title": "Optiver | 神经网络中的 Batch 不变性",
+   "url": "https://mp.weixin.qq.com/s/s-8qfg8fV3vtZ7yYdI1tZA",
+   "date": "2026-12-05T11:03:34+08:00",
+   "summary": "本文来自 John Zhu（Optiver AI Lab 负责人, 于 2010 年加入 Optiver，随后成为 Optiver 美国区的交易负责人。他目前领导着Optiver AI Lab，团队探索机器学习如何应用于交易中的复杂问题）O",
+   "source": "wechat-manual",
+   "source_name": "QuantML",
+   "kind": "公众号",
+   "manual": true,
+   "mid": "2247495016"
   },
   {
    "title": "0xethanq/astra-quant-agent",
@@ -487,16 +519,6 @@ window.SITE_FEED = {
    "kind": "公众号",
    "manual": true,
    "mid": "2247485064"
-  },
-  {
-   "title": "man-group/ArcticDB",
-   "url": "https://github.com/man-group/ArcticDB",
-   "date": "2026-12-03T14:10:53+08:00",
-   "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
   },
   {
    "title": "AllenPan-Git/SimpleQuant",
@@ -1912,5 +1934,5 @@ window.SITE_FEED = {
    "kind": "公众号"
   }
  ],
- "signature": "079a6f9339efd816d0122043191637b6"
+ "signature": "66ad4181ae8c08b97779e8c0e3739b18"
 };
