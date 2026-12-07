@@ -3410,6 +3410,12 @@
 
       var wrap = document.createElement("div");
       wrap.className = "wx-album";
+      /* .wx-album 自带一条 border-top，是给「卡片里接在标题/摘要下面」用的
+         （本地模式那张 preview 卡就是那样）。这里卡片里只有这一块，
+         留着就变成顶部一条空分隔线，像没渲染完 —— 去掉。 */
+      wrap.style.borderTop = "none";
+      wrap.style.marginTop = "0";
+      wrap.style.paddingTop = "0";
       card.appendChild(wrap);
 
       var head = document.createElement("b");
