@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
- "generated_at": "2026-12-07T17:06:34+08:00",
- "generated_at_human": "2026-12-07 17:06",
+ "generated_at": "2026-12-07T17:11:57+08:00",
+ "generated_at_human": "2026-12-07 17:11",
  "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
  "families": {
   "wechat-llmquant": "wechat-llmquant",
@@ -20,7 +20,7 @@ window.SITE_FEED = {
   "sources_failed": 0,
   "failed_sources": [],
   "items": 200,
-  "items_added": 17,
+  "items_added": 0,
   "archive_max": 3000
  },
  "sources": [
@@ -33,7 +33,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 1098,
+   "ms": 986,
    "http": 200
   },
   {
@@ -45,7 +45,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 90,
+   "ms": 79,
    "http": 200
   },
   {
@@ -57,7 +57,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 712,
+   "ms": 581,
    "http": 200
   },
   {
@@ -69,7 +69,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 4,
    "error": null,
-   "ms": 751,
+   "ms": 583,
    "http": 200
   },
   {
@@ -81,7 +81,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 348,
+   "ms": 317,
    "http": 200
   },
   {
@@ -93,7 +93,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 20,
    "error": null,
-   "ms": 1025,
+   "ms": 1094,
    "http": 200
   },
   {
@@ -105,7 +105,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 20,
    "error": null,
-   "ms": 1064,
+   "ms": 952,
    "http": 200
   }
  ],
@@ -163,7 +163,7 @@ window.SITE_FEED = {
   {
    "title": "chengzuopeng/stock-sdk",
    "url": "https://github.com/chengzuopeng/stock-sdk",
-   "date": "2026-12-07T16:50:09+08:00",
+   "date": "2026-12-07T17:08:34+08:00",
    "summary": "为前端设计的无需 Python、无需后端服务、零依赖的获取股票数据 JavaScript SDK。",
    "source": "github-quant",
    "source_name": "GitHub 量化开源",
@@ -2120,5 +2120,5 @@ window.SITE_FEED = {
    "family": "wechat-19884288"
   }
  ],
- "signature": "fc01e7fd1c91e65a5a2a256177734f65"
+ "signature": "d88c717a8e5cab451b7fad694129878b"
 };
