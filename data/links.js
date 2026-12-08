@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
- "generated_at": "2026-12-07T17:35:05+08:00",
- "generated_at_human": "2026-12-07 17:35",
+ "generated_at": "2026-12-08T09:44:54+08:00",
+ "generated_at_human": "2026-12-08 09:44",
  "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
  "families": {
   "wechat-llmquant": "wechat-llmquant",
@@ -19,7 +19,7 @@ window.SITE_FEED = {
   "sources_ok": 7,
   "sources_failed": 0,
   "failed_sources": [],
-  "items": 200,
+  "items": 204,
   "items_added": 0,
   "archive_max": 3000
  },
@@ -33,7 +33,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 891,
+   "ms": 866,
    "http": 200
   },
   {
@@ -45,7 +45,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 211,
+   "ms": 130,
    "http": 200
   },
   {
@@ -53,11 +53,11 @@ window.SITE_FEED = {
    "name": "GitHub 量化开源",
    "type": "json",
    "kind": "开源",
-   "url": "https://api.github.com/search/repositories?q=topic%3Aquantitative-finance+stars%3A%3E500+pushed%3A%3E2026-11-07&sort=updated&order=desc&per_page=10",
+   "url": "https://api.github.com/search/repositories?q=topic%3Aquantitative-finance+stars%3A%3E500+pushed%3A%3E2026-11-08&sort=updated&order=desc&per_page=10",
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 631,
+   "ms": 610,
    "http": 200
   },
   {
@@ -65,11 +65,11 @@ window.SITE_FEED = {
    "name": "GitHub 新项目",
    "type": "json",
    "kind": "开源",
-   "url": "https://api.github.com/search/repositories?q=topic%3Aquant+created%3A%3E2025-12-07+stars%3A%3E50&sort=updated&order=desc&per_page=10",
+   "url": "https://api.github.com/search/repositories?q=topic%3Aquant+created%3A%3E2025-12-08+stars%3A%3E50&sort=updated&order=desc&per_page=10",
    "ok": true,
    "count": 4,
    "error": null,
-   "ms": 705,
+   "ms": 638,
    "http": 200
   },
   {
@@ -81,7 +81,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 5,
    "error": null,
-   "ms": 385,
+   "ms": 283,
    "http": 200
   },
   {
@@ -93,7 +93,7 @@ window.SITE_FEED = {
    "ok": true,
    "count": 20,
    "error": null,
-   "ms": 973,
+   "ms": 1044,
    "http": 200
   },
   {
@@ -105,11 +105,21 @@ window.SITE_FEED = {
    "ok": true,
    "count": 20,
    "error": null,
-   "ms": 1074,
+   "ms": 936,
    "http": 200
   }
  ],
  "items": [
+  {
+   "title": "Codeforces Round (Div. 2)",
+   "url": "https://codeforces.com/contest/2297",
+   "date": "2026-12-15T22:35:00+08:00",
+   "summary": "",
+   "source": "codeforces",
+   "source_name": "Codeforces",
+   "kind": "算法竞赛",
+   "family": "codeforces"
+  },
   {
    "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
    "url": "https://codeforces.com/contest/2293",
@@ -131,7 +141,7 @@ window.SITE_FEED = {
    "family": "codeforces"
   },
   {
-   "title": "Codeforces Round (Div. 3)",
+   "title": "Codeforces Round 1140 (Div. 3)",
    "url": "https://codeforces.com/contest/2295",
    "date": "2026-12-11T22:35:00+08:00",
    "summary": "",
@@ -159,6 +169,108 @@ window.SITE_FEED = {
    "source_name": "Codeforces",
    "kind": "算法竞赛",
    "family": "codeforces"
+  },
+  {
+   "title": "facioquo/stock-indicators-dotnet",
+   "url": "https://github.com/facioquo/stock-indicators-dotnet",
+   "date": "2026-12-08T09:34:34+08:00",
+   "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "questdb/questdb",
+   "url": "https://github.com/questdb/questdb",
+   "date": "2026-12-08T09:08:31+08:00",
+   "summary": "QuestDB is a high performance, open-source, time-series database",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "Senpi-ai/senpi-skills",
+   "url": "https://github.com/Senpi-ai/senpi-skills",
+   "date": "2026-12-08T09:06:52+08:00",
+   "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "wilsonfreitas/awesome-quant",
+   "url": "https://github.com/wilsonfreitas/awesome-quant",
+   "date": "2026-12-08T09:02:50+08:00",
+   "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "Lumiwealth/lumibot",
+   "url": "https://github.com/Lumiwealth/lumibot",
+   "date": "2026-12-08T08:50:16+08:00",
+   "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "rolling-panda-san/notebooks",
+   "url": "https://github.com/rolling-panda-san/notebooks",
+   "date": "2026-12-08T08:36:07+08:00",
+   "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
+   "source": "github-quant",
+   "source_name": "GitHub 量化开源",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "TNT-Likely/PanWatch",
+   "url": "https://github.com/TNT-Likely/PanWatch",
+   "date": "2026-12-08T08:14:52+08:00",
+   "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "ZhuLinsen/alphasift",
+   "url": "https://github.com/ZhuLinsen/alphasift",
+   "date": "2026-12-08T06:35:04+08:00",
+   "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "0xArchiveIO/0xarchive-quant",
+   "url": "https://github.com/0xArchiveIO/0xarchive-quant",
+   "date": "2026-12-08T06:20:18+08:00",
+   "summary": "Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed …",
+   "source": "github-quant-new",
+   "source_name": "GitHub 新项目",
+   "kind": "开源",
+   "family": "github"
+  },
+  {
+   "title": "两三个人就能撑起一家对冲基金了？AI 降低了哪些门槛",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzkzOTcwNDA3MQ==&mid=2247494182&idx=1&sn=ce0bea181e4e8e2d71fa5cdf1ec175e1&chksm=c2ee404ef599c958f8db31fb0b578e62ae2df4b3c4e216afcf6399c926b8546224ad723eae67#rd",
+   "date": "2026-12-07T21:30:16+08:00",
+   "summary": "两三个人就能撑起一家对冲基金了？ 曾在 Brevan Howard、Millennium 和 Point72 从事量化工作的 Jon Freedman 认为，如果创始团队已有能说服出资人的投资业绩，今天的小团队更有机会独立起步。 在《Odd",
+   "source": "wechat-llmquant",
+   "source_name": "LLMQuant",
+   "kind": "公众号",
+   "manual": true,
+   "mid": "2247494182",
+   "family": "wechat-llmquant"
   },
   {
    "title": "man-group/ArcticDB",
@@ -203,16 +315,6 @@ window.SITE_FEED = {
    "family": "wechat-19884288"
   },
   {
-   "title": "questdb/questdb",
-   "url": "https://github.com/questdb/questdb",
-   "date": "2026-12-07T16:19:10+08:00",
-   "summary": "QuestDB is a high performance, open-source, time-series database",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "YichengYang-Ethan/oracle3-prediction-market-agent",
    "url": "https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent",
    "date": "2026-12-07T16:00:27+08:00",
@@ -243,16 +345,6 @@ window.SITE_FEED = {
    "family": "github"
   },
   {
-   "title": "facioquo/stock-indicators-dotnet",
-   "url": "https://github.com/facioquo/stock-indicators-dotnet",
-   "date": "2026-12-07T14:38:53+08:00",
-   "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "rootSunc/CNEquity",
    "url": "https://github.com/rootSunc/CNEquity",
    "date": "2026-12-07T14:14:46+08:00",
@@ -277,16 +369,6 @@ window.SITE_FEED = {
    "url": "https://github.com/jundizhou/easy-stock",
    "date": "2026-12-07T11:49:51+08:00",
    "summary": "A股 AI 投研",
-   "source": "github-quant-new",
-   "source_name": "GitHub 新项目",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
-   "title": "Senpi-ai/senpi-skills",
-   "url": "https://github.com/Senpi-ai/senpi-skills",
-   "date": "2026-12-07T04:16:28+08:00",
-   "summary": "Open-source AI agent skills and 140+ strategy templates for trading Hyperliquid perps across crypto, stocks, commodities and indices. Every Senpi agent runs …",
    "source": "github-quant-new",
    "source_name": "GitHub 新项目",
    "kind": "开源",
@@ -353,16 +435,6 @@ window.SITE_FEED = {
    "family": "github"
   },
   {
-   "title": "Lumiwealth/lumibot",
-   "url": "https://github.com/Lumiwealth/lumibot",
-   "date": "2026-12-06T14:55:25+08:00",
-   "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "BijectiveLabs/bitra",
    "url": "https://github.com/BijectiveLabs/bitra",
    "date": "2026-12-06T14:25:19+08:00",
@@ -371,6 +443,17 @@ window.SITE_FEED = {
    "source_name": "GitHub 新项目",
    "kind": "开源",
    "family": "github"
+  },
+  {
+   "title": "NeurIPS 2026：没有未来信息，LLM 如何预测股票收益？",
+   "url": "https://mp.weixin.qq.com/s/eDkuEEJVq5b8g2dsjlQDPA",
+   "date": "2026-12-06T11:19:06+08:00",
+   "summary": "论文来源：NeurIPS 2026 版本：arXiv:2607.11889v3，2026 年 10 月修订 当我们让今天的 LLM 阅读十年前的新闻，并预测当时的股票收益时，模型可能早已知道这家公司后来的业绩、股价表现，甚至是否破产。即使新",
+   "source": "wechat-manual",
+   "source_name": "狄奥尼索斯之歌",
+   "kind": "公众号",
+   "manual": true,
+   "mid": "2247485195"
   },
   {
    "title": "kadoa-org/quant-jobs",
@@ -433,16 +516,6 @@ window.SITE_FEED = {
    "family": "codeforces"
   },
   {
-   "title": "ZhuLinsen/alphasift",
-   "url": "https://github.com/ZhuLinsen/alphasift",
-   "date": "2026-12-05T12:11:38+08:00",
-   "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
-   "source": "github-quant-new",
-   "source_name": "GitHub 新项目",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "Optiver | 神经网络中的 Batch 不变性",
    "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247495016&idx=1&sn=550d4497a1177d1311f87528b495e68e&chksm=ce7d8a76f90a03607745c15c8451f2192b91d50ca5e964d53ea9bfe8ec665da8394f78df638d#rd",
    "date": "2026-12-05T11:01:13+08:00",
@@ -493,6 +566,17 @@ window.SITE_FEED = {
    "source_name": "GitHub 量化开源",
    "kind": "开源",
    "family": "github"
+  },
+  {
+   "title": "GIM：如何评估金融 Agent 的预测能力？",
+   "url": "https://mp.weixin.qq.com/s/i57Evgzu0T_XA_MDSJV-6w",
+   "date": "2026-12-04T11:36:10+08:00",
+   "summary": "论文：FinForesight: A Diagnostic Backtesting Benchmark for Deep Research Systems in Financial Forecasting 研究团队：GIM、香港大学、香港理",
+   "source": "wechat-manual",
+   "source_name": "狄奥尼索斯之歌",
+   "kind": "公众号",
+   "manual": true,
+   "mid": "2247485112"
   },
   {
    "title": "Augmenting LSTM performance on financial time series forecasting via architecture search",
@@ -570,16 +654,6 @@ window.SITE_FEED = {
    "url": "https://github.com/TreborNamor/TradingView-Machine-Learning-GUI",
    "date": "2026-12-02T10:36:00+08:00",
    "summary": "HyperView is an offline command-line toolkit for backtesting Python strategies and optimizing parameters with local candle CSVs.",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
-   "title": "wilsonfreitas/awesome-quant",
-   "url": "https://github.com/wilsonfreitas/awesome-quant",
-   "date": "2026-12-02T09:13:15+08:00",
-   "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
    "source": "github-quant",
    "source_name": "GitHub 量化开源",
    "kind": "开源",
@@ -928,16 +1002,6 @@ window.SITE_FEED = {
    "family": "github"
   },
   {
-   "title": "rolling-panda-san/notebooks",
-   "url": "https://github.com/rolling-panda-san/notebooks",
-   "date": "2026-11-26T08:42:03+08:00",
-   "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
-   "source": "github-quant",
-   "source_name": "GitHub 量化开源",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
    "title": "前 xAI 创始成员再创业：让 AI 重返过去，训练超人级预测能力",
    "url": "https://mp.weixin.qq.com/s?__biz=MzkzOTcwNDA3MQ==&mid=2247494119&idx=1&sn=a2170575908499595c10af74523fcb8c&chksm=c2ee438ff599ca9900a631ee22185551ef77b38b0717baad6fed5c366d2f8d1580c14b688fa3#rd",
    "date": "2026-11-25T20:44:02+08:00",
@@ -969,16 +1033,6 @@ window.SITE_FEED = {
    "manual": true,
    "mid": "2247494944",
    "family": "wechat-19884288"
-  },
-  {
-   "title": "TNT-Likely/PanWatch",
-   "url": "https://github.com/TNT-Likely/PanWatch",
-   "date": "2026-11-24T07:23:28+08:00",
-   "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
-   "source": "github-quant-new",
-   "source_name": "GitHub 新项目",
-   "kind": "开源",
-   "family": "github"
   },
   {
    "title": "byttrade/free-crypto-trading-bot",
@@ -1126,16 +1180,6 @@ window.SITE_FEED = {
    "url": "https://github.com/londonstrategicedge/lse-terminal",
    "date": "2026-11-20T00:59:23+08:00",
    "summary": "Free, open source trading terminal. Agentic IDE for Python strategies and backtests. LSE market data integrated; connects to other data providers and brokers.",
-   "source": "github-quant-new",
-   "source_name": "GitHub 新项目",
-   "kind": "开源",
-   "family": "github"
-  },
-  {
-   "title": "0xArchiveIO/0xarchive-quant",
-   "url": "https://github.com/0xArchiveIO/0xarchive-quant",
-   "date": "2026-11-20T00:26:54+08:00",
-   "summary": "Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed …",
    "source": "github-quant-new",
    "source_name": "GitHub 新项目",
    "kind": "开源",
@@ -2120,5 +2164,5 @@ window.SITE_FEED = {
    "family": "wechat-19884288"
   }
  ],
- "signature": "527e9d45864aa2115f843a69bbbb5f83"
+ "signature": "b4f09f85276929176b0815136a96b10b"
 };
