@@ -605,7 +605,7 @@
     if (d.note) {
       var note = el("p", "muted");
       note.style.fontSize = "var(--text-sm)";
-      note.style.maxWidth = "26ch";
+      note.style.maxWidth = "44ch";
       setText(note, d.note);
       tools.appendChild(note);
     }
