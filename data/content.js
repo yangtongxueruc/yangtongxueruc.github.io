@@ -3,7 +3,7 @@
    导出时间：2026/12/3 14:38:58
    ============================================================ */
 window.V2_CONTENT = {
-  "version": 147,
+  "version": 148,
   "updatedAt": "2026-12-08",
   "styles": {
     "blocks": {
@@ -830,7 +830,7 @@ window.V2_CONTENT = {
     "role": "校招HR",
     "company": "明汯投资",
     "email": "zyang@mhfunds.com",
-    "siteTitle": "Zhijie Yang | Campus Recruiter",
+    "siteTitle": "Zhijie Yang | 明汯投资校招 HR · 量化招聘 (Minghong)",
     "favicon": "🐑",
     "description": "",
     "lang": "zh-CN",
@@ -926,7 +926,7 @@ window.V2_CONTENT = {
             "在人群里找你"
           ],
           "highlight": "",
-          "lead": "我是🐑， 明汯投资的校招HR。",
+          "lead": "我是🐑，明汯投资（Minghong）的校招 HR。",
           "meta": [],
           "primary": {
             "label": "查看在招岗位",
@@ -1102,7 +1102,7 @@ window.V2_CONTENT = {
           "label": "Company",
           "title": "我所在的团队，",
           "titleDim": "把「不确定」当成原材料。",
-          "lead": "明汯是一家数据驱动的私募量化投资机构。我们把市场的每一次波动，当成一个可以被建模、被验证、被反复推翻的假设。我们以数据、模型和极致的工程化追求，为市场提供流动性，并创造价值。",
+          "lead": "明汯投资（Minghong）是一家数据驱动的私募量化投资机构。我们把市场的每一次波动，当成一个可以被建模、被验证、被反复推翻的假设。我们以数据、模型和极致的工程化追求，为市场提供流动性，并创造价值。",
           "cards": [
             {
               "idx": "01 / 我们做什么",
@@ -1130,7 +1130,7 @@ window.V2_CONTENT = {
           "no": "04",
           "label": "Open Roles",
           "title": "我在找的岗位",
-          "note": "日常实习和假期实习长期开放\n绝大部分校招都需要实习转正",
+          "note": "明汯日常实习与假期实习长期开放\n绝大部分校招需实习转正，同步开放社招直投",
           "items": [
             {
               "no": "R-01",
