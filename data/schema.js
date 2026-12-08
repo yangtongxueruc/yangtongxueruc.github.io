@@ -728,6 +728,30 @@ window.V2_SCHEMA = {
       ]
     },
     {
+      id: "faq",
+      label: "常见问题（05）",
+      page: "home",
+      section: "faq",
+      icon: "05",
+      hint: "默认折叠的校招与投递常见问题，同时自动生成 FAQPage 结构化数据辅助搜索收录。",
+      fields: [
+        { path: "pages.home.sections.faq.no", label: "序号", type: "text" },
+        { path: "pages.home.sections.faq.label", label: "栏目标签", type: "text" },
+        { path: "pages.home.sections.faq.title", label: "区块标题", type: "text" },
+        { path: "pages.home.sections.faq.titleDim", label: "标题后半（淡色）", type: "text" },
+        {
+          path: "pages.home.sections.faq.items",
+          label: "问答列表",
+          type: "repeater",
+          itemLabel: "问题",
+          fields: [
+            { path: "q", label: "问题", type: "text" },
+            { path: "a", label: "回答", type: "textarea", rows: 3 }
+          ]
+        }
+      ]
+    },
+    {
       id: "cta",
       label: "结尾行动区",
       page: "home",

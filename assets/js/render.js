@@ -723,6 +723,48 @@
     return s;
   };
 
+  /* 常见问题（05）：默认折叠的校招与投递 FAQ */
+  renderers.faq = function (d) {
+    var s = el("section", "section faq", { id: "faq" });
+    var row = el("div", "wrap row");
+    row.appendChild(rail(d.no, d.label));
+    var body = el("div");
+
+    var h2 = el("h2", "h2", { "data-reveal": true });
+    h2.style.marginBottom = "var(--space-24)";
+    if (d.title) h2.appendChild(document.createTextNode(d.title));
+    if (d.titleDim) {
+      h2.appendChild(el("br", "only-wide"));
+      var dim = el("span", "muted");
+      setText(dim, d.titleDim);
+      h2.appendChild(dim);
+    }
+    body.appendChild(h2);
+
+    var list = el("div", "faq-list");
+    (d.items || []).forEach(function (it, i) {
+      if (!it || !it.q) return;
+      var item = el("details", "faq-item", { "data-reveal": true });
+      item.style.setProperty("--d", Math.min(300, 60 + i * 45) + "ms");
+      var sum = el("summary", "faq-q");
+      var qtxt = el("span", "faq-q__txt");
+      setText(qtxt, it.q);
+      sum.appendChild(qtxt);
+      sum.appendChild(el("span", "faq-q__icon", { "aria-hidden": "true" }));
+      item.appendChild(sum);
+      var ans = el("div", "faq-a");
+      var p = el("p");
+      setText(p, it.a || "");
+      ans.appendChild(p);
+      item.appendChild(ans);
+      list.appendChild(item);
+    });
+    body.appendChild(list);
+    row.appendChild(body);
+    s.appendChild(row);
+    return s;
+  };
+
   /* 结尾 CTA（居中） */
   renderers.cta = function (d) {
     var s = el("section", "section cta", { id: "contact" });

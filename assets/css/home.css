@@ -1213,3 +1213,74 @@ body[data-page="home"] .cta__copy.is-copied {
   border-color: var(--accent);
   background: color-mix(in srgb, var(--accent) 10%, transparent);
 }
+
+/* ---------- 常见问题（05）：折叠式 FAQ ---------- */
+.faq-list {
+  border-top: 1px solid var(--border);
+  max-width: 780px;
+}
+.faq-item {
+  border-bottom: 1px solid var(--border);
+}
+.faq-q {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.25rem 0;
+  cursor: pointer;
+  font-size: var(--text-base);
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--text-1);
+  transition: color var(--dur-color) var(--ease);
+}
+.faq-q::-webkit-details-marker { display: none; }
+.faq-q::marker { content: ""; }
+.faq-q:hover,
+.faq-item[open] > .faq-q {
+  color: var(--accent);
+}
+.faq-q__txt { flex: 1 1 auto; }
+.faq-q__icon {
+  position: relative;
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--text-3);
+  transition: color var(--dur-color) var(--ease);
+}
+.faq-q__icon::before,
+.faq-q__icon::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 12px;
+  height: 1.5px;
+  background: currentColor;
+  border-radius: 1px;
+  transform: translate(-50%, -50%);
+  transition: transform 220ms var(--ease), opacity 220ms var(--ease);
+}
+.faq-q__icon::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+.faq-q:hover .faq-q__icon,
+.faq-item[open] > .faq-q .faq-q__icon {
+  color: var(--accent);
+}
+.faq-item[open] > .faq-q .faq-q__icon::after {
+  transform: translate(-50%, -50%) rotate(0deg);
+  opacity: 0;
+}
+.faq-a {
+  padding: 0 2rem 1.35rem 0;
+}
+.faq-a p {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: 1.85;
+  color: var(--text-2);
+}

@@ -984,4 +984,27 @@
     background: none;
     font-weight: 600;
   }
+
+  /* ---------- 常见问题（05）：手机端折叠列表 ---------- */
+  .faq-list {
+    max-width: none;
+    border-top-color: var(--m-hair);
+  }
+  .faq-item {
+    border-bottom-color: var(--m-hair);
+  }
+  .faq-q {
+    min-height: 52px;
+    padding: 15px 0;
+    gap: 14px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .faq-a {
+    padding: 0 0 18px;
+  }
+  .faq-a p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
 }
