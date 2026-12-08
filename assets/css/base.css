@@ -1186,3 +1186,15 @@ html[data-theme="light"] .panel {
   color: var(--text-2);
   text-align: center;
 }
+
+/* 静态预渲染兜底区：仅服务爬虫与无脚本访问；启用 JS 时由页头同步隐藏，避免首屏闪现 */
+html.js .ssr-fallback { display: none !important; }
+.ssr-fallback {
+  max-width: 780px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+  line-height: 1.8;
+  color: var(--text-2);
+}
+.ssr-fallback h1, .ssr-fallback h2, .ssr-fallback h3 { color: var(--text-1); }
+.ssr-fallback a { color: var(--accent); text-decoration: underline; }

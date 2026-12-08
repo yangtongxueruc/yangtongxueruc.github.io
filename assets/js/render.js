@@ -20,6 +20,56 @@
     "assets/img/portrait-scratch.jpg": "assets/img/portrait-scratch-500.jpg"
   };
 
+  /* 影像 WebP 缩略图 / 大图映射表（由 build_public.py 构建期生成 data/gallery-opt.js）。
+     本地源仓预览无此表时直接退回原图路径，零依赖不报错。 */
+  function galleryImg(src, kind) {
+    var opt = window.V2_GALLERY_OPT && window.V2_GALLERY_OPT[src];
+    if (!opt) return src;
+    return (kind === "thumb" ? opt.thumb : opt.full) || src;
+  }
+  function galleryDims(src) {
+    return (window.V2_GALLERY_OPT && window.V2_GALLERY_OPT[src]) || null;
+  }
+
+  /* 岗位按「校招/实习 vs 社招」自动归类，无需修改控制台 schema */
+  function roleTrack(it) {
+    var blob = [it && it.title, it && it.sub, it && it.place]
+      .concat((it && it.tags) || []).join(" ");
+    if (/社招|全职|\d+\s*年\+?\s*经验/.test(blob) && !/实习|校招/.test(blob)) return "social";
+    if (/实习|校招/.test(blob)) return "campus";
+    return "other";
+  }
+
+  /* 剪贴板复制：优先 Clipboard API，受限环境（如内置 WebView）退回 execCommand */
+  function copyText(str) {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      return navigator.clipboard.writeText(str).catch(function () {
+        return copyFallback(str);
+      });
+    }
+    return copyFallback(str);
+  }
+  function copyFallback(str) {
+    return new Promise(function (resolve, reject) {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = str;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        ta.style.pointerEvents = "none";
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, str.length);
+        var ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        if (ok) resolve(); else reject(new Error("copy failed"));
+      } catch (err) {
+        reject(err);
+      }
+    });
+  }
+
   /* 联系邮箱只有一个真源：content.js 的 meta.email。
      以前 CTA 写一份、页脚链接写一份，控制台里的「联系邮箱」改了谁都不跟着变。
      这里统一取值；旧数据里没有 meta.email 时退回各分节自己带的值，不至于空白。*/
@@ -524,6 +574,31 @@
     h2.style.marginTop = "var(--space-16)";
     setText(h2, d.title || "");
     hl.appendChild(h2);
+
+    var roleItems = d.items || [];
+    var campusCnt = 0, socialCnt = 0;
+    roleItems.forEach(function (it) {
+      var tr = roleTrack(it);
+      if (tr === "campus") campusCnt++;
+      else if (tr === "social") socialCnt++;
+    });
+    if (campusCnt > 0 && socialCnt > 0) {
+      var flt = el("div", "roles-filter", { role: "group", "aria-label": "岗位类型筛选" });
+      [
+        ["all", "全部", roleItems.length],
+        ["campus", "实习 · 校招", campusCnt],
+        ["social", "社招", socialCnt]
+      ].forEach(function (pair, idx) {
+        var fb = el("button", "roles-filter__btn" + (idx === 0 ? " is-on" : ""), {
+          type: "button",
+          "data-role-filter": pair[0],
+          "aria-pressed": idx === 0 ? "true" : "false"
+        });
+        fb.textContent = pair[1] + " (" + pair[2] + ")";
+        flt.appendChild(fb);
+      });
+      hl.appendChild(flt);
+    }
     head.appendChild(hl);
 
     var tools = el("div", "pin__tools");
@@ -554,8 +629,8 @@
 
     var viewport = el("div", "pin__viewport");
     var track = el("div", "pin__track", { "data-pin-track": true });
-    (d.items || []).forEach(function (it) {
-      var card = el("article", "role");
+    roleItems.forEach(function (it) {
+      var card = el("article", "role", { "data-role-track": roleTrack(it) });
       var top = el("div", "role__top");
       var no = el("span", "role__no");
       setText(no, it.no);
@@ -692,10 +767,35 @@
 
     var mailAddr = siteEmail() || d.mail;
     if (mailAddr) {
-      var mail = el("a", "cta__mail", { href: "mailto:" + mailAddr, "data-reveal": true });
-      mail.style.setProperty("--d", "240ms");
+      var mailRow = el("div", "cta__mail-row", { "data-reveal": true });
+      mailRow.style.setProperty("--d", "240ms");
+      var mail = el("a", "cta__mail", { href: "mailto:" + mailAddr });
       mail.textContent = mailAddr;
-      wrap.appendChild(mail);
+      var copyBtn = el("button", "cta__copy", {
+        type: "button",
+        "data-copy-mail": mailAddr,
+        "aria-label": "复制邮箱地址"
+      });
+      copyBtn.textContent = "复制邮箱";
+      var copyTimer = 0;
+      copyBtn.addEventListener("click", function () {
+        copyText(mailAddr).then(function () {
+          copyBtn.textContent = "已复制 ✓";
+          copyBtn.classList.add("is-copied");
+          clearTimeout(copyTimer);
+          copyTimer = setTimeout(function () {
+            copyBtn.textContent = "复制邮箱";
+            copyBtn.classList.remove("is-copied");
+          }, 1800);
+        }).catch(function () {
+          copyBtn.textContent = "请手动复制";
+          clearTimeout(copyTimer);
+          copyTimer = setTimeout(function () { copyBtn.textContent = "复制邮箱"; }, 1800);
+        });
+      });
+      mailRow.appendChild(mail);
+      mailRow.appendChild(copyBtn);
+      wrap.appendChild(mailRow);
     }
 
     s.appendChild(wrap);
@@ -1026,7 +1126,10 @@
           "aria-label": "查看：" + photoLabel(f, i),
           "data-i": i
         });
-        var img = el("img", null, { src: f.src, alt: photoLabel(f, i), loading: i < 3 ? "eager" : "lazy" });
+        var pDims = galleryDims(f.src);
+        var pAttrs = { src: galleryImg(f.src, "thumb"), alt: photoLabel(f, i), loading: i < 3 ? "eager" : "lazy", decoding: "async" };
+        if (pDims && pDims.w && pDims.h) { pAttrs.width = pDims.w; pAttrs.height = pDims.h; }
+        var img = el("img", null, pAttrs);
         p.appendChild(img);
         var no = el("span", "panel__no");
         no.textContent = pad2(i + 1);
@@ -1054,7 +1157,10 @@
     var grid = el("div", "grid-mode", { "data-grid": true });
     (d.items || []).forEach(function (f, i) {
       var t = el("button", "tile", { type: "button", "data-i": i, "aria-label": "查看：" + photoLabel(f, i) });
-      var img = el("img", null, { src: f.src, alt: photoLabel(f, i), loading: "lazy" });
+      var gDims = galleryDims(f.src);
+      var gAttrs = { src: galleryImg(f.src, "thumb"), alt: photoLabel(f, i), loading: "lazy", decoding: "async" };
+      if (gDims && gDims.w && gDims.h) { gAttrs.width = gDims.w; gAttrs.height = gDims.h; }
+      var img = el("img", null, gAttrs);
       t.appendChild(img);
       var sp = el("span");
       sp.textContent = f.title;
@@ -1066,7 +1172,10 @@
     var mc = el("div", "mcards");
     (d.items || []).forEach(function (f, i) {
       var t = el("button", "mcard", { type: "button", "data-i": i, "aria-label": "查看：" + photoLabel(f, i) });
-      var img = el("img", null, { src: f.src, alt: photoLabel(f, i), loading: "lazy" });
+      var mDims = galleryDims(f.src);
+      var mAttrs = { src: galleryImg(f.src, "thumb"), alt: photoLabel(f, i), loading: "lazy", decoding: "async" };
+      if (mDims && mDims.w && mDims.h) { mAttrs.width = mDims.w; mAttrs.height = mDims.h; }
+      var img = el("img", null, mAttrs);
       t.appendChild(img);
       var cap = el("span", "mcard__cap");
       var h3 = el("h3");
@@ -2068,7 +2177,9 @@
     var pin = document.querySelector(".pin");
     if (!pin) return null;
     var track = pin.querySelector("[data-pin-track]");
-    var cards = track ? Array.prototype.slice.call(track.querySelectorAll(".role")) : [];
+    var cards = track
+      ? Array.prototype.slice.call(track.querySelectorAll(".role")).filter(function (c) { return !c.hidden; })
+      : [];
     if (!cards.length) return null;
     return { pin: pin, track: track, cards: cards };
   }
@@ -2111,6 +2222,7 @@
     var cnt = parts.pin.querySelector("[data-roles-count]");
     if (cnt) cnt.textContent = pad(i + 1) + " / " + pad(n);
     parts.pin.querySelectorAll("[data-roles-i]").forEach(function (d) {
+      if (d.hidden) return;
       var on = Number(d.dataset.rolesI) === i;
       d.classList.toggle("is-on", on);
       d.setAttribute("aria-current", on ? "true" : "false");
@@ -2128,28 +2240,62 @@
     if (pin.dataset.rolesBound) { updateRolesNav(); return; }
     pin.dataset.rolesBound = "1";
 
-    var parts = {
-      pin: pin,
-      track: pin.querySelector("[data-pin-track]"),
-      cards: Array.prototype.slice.call(pin.querySelectorAll(".role"))
-    };
-    if (!parts.track || !parts.cards.length) return;
+    var track = pin.querySelector("[data-pin-track]");
+    if (!track || !pin.querySelector(".role")) return;
+
+    function applyRoleFilter(key) {
+      var allCards = Array.prototype.slice.call(track.querySelectorAll(".role"));
+      var vis = 0;
+      allCards.forEach(function (card) {
+        var show = key === "all" || card.dataset.roleTrack === key;
+        card.hidden = !show;
+        if (show) vis++;
+      });
+      pin.querySelectorAll("[data-role-filter]").forEach(function (btn) {
+        var on = btn.dataset.roleFilter === key;
+        btn.classList.toggle("is-on", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      var dots = Array.prototype.slice.call(pin.querySelectorAll("[data-roles-i]"));
+      dots.forEach(function (d, idx) {
+        d.hidden = idx >= vis;
+        if (!d.hidden) {
+          d.dataset.rolesI = String(idx);
+          d.setAttribute("aria-label", "浏览位置 " + (idx + 1));
+        }
+      });
+      if (rolesNative()) {
+        track.scrollTo({ left: 0, behavior: "smooth" });
+      } else {
+        var pinTop = pin.getBoundingClientRect().top + window.scrollY;
+        updatePin(true);
+        if (window.scrollY > pinTop) {
+          window.scrollTo({ top: pinTop, behavior: "instant" });
+        }
+      }
+      updatePin(true);
+      updateRolesNav(rolesParts(), 0);
+    }
 
     /* 窄屏 / 触屏是原生横向滚动，需要监听轨道本身才能同步进度点 */
     var trackRaf = 0;
-    parts.track.addEventListener("scroll", function () {
+    track.addEventListener("scroll", function () {
       if (trackRaf) return;
       trackRaf = requestAnimationFrame(function () {
         trackRaf = 0;
-        updateRolesNav(parts);
+        updateRolesNav(rolesParts());
       });
     }, { passive: true });
 
     pin.addEventListener("click", function (e) {
-      if (e.target.closest("[data-roles-prev]")) { rolesGo(parts, rolesIndex(parts) - 1); return; }
-      if (e.target.closest("[data-roles-next]")) { rolesGo(parts, rolesIndex(parts) + 1); return; }
+      var fbtn = e.target.closest("[data-role-filter]");
+      if (fbtn) { applyRoleFilter(fbtn.dataset.roleFilter); return; }
+      var cur = rolesParts();
+      if (!cur) return;
+      if (e.target.closest("[data-roles-prev]")) { rolesGo(cur, rolesIndex(cur) - 1); return; }
+      if (e.target.closest("[data-roles-next]")) { rolesGo(cur, rolesIndex(cur) + 1); return; }
       var dot = e.target.closest("[data-roles-i]");
-      if (dot) rolesGo(parts, Number(dot.dataset.rolesI));
+      if (dot && !dot.hidden) rolesGo(cur, Number(dot.dataset.rolesI));
     });
 
     /* 鼠标拖拽：横向位移 1:1 换算成页面滚动，松手吸附到最近一张 */
@@ -2160,7 +2306,7 @@
       vp.addEventListener("pointerdown", function (e) {
         if (e.pointerType !== "mouse" || e.button !== 0) return;
         drag = {
-          x: e.clientX, y: window.scrollY, left: parts.track.scrollLeft,
+          x: e.clientX, y: window.scrollY, left: track.scrollLeft,
           id: e.pointerId, moved: false
         };
       });
@@ -2173,7 +2319,7 @@
           vp.classList.add("is-dragging");
           try { vp.setPointerCapture(drag.id); } catch (err) {}
         }
-        if (rolesNative()) parts.track.scrollLeft = drag.left - dx;
+        if (rolesNative()) track.scrollLeft = drag.left - dx;
         /* 拖拽必须瞬时跟随，否则 html 的 scroll-behavior:smooth 会让滚动一直滞后 */
         else window.scrollTo({ top: drag.y - dx, behavior: "instant" });
       });
@@ -2182,13 +2328,14 @@
         var moved = drag.moved;
         drag = null;
         vp.classList.remove("is-dragging");
-        if (moved) rolesGo(parts, rolesIndex(parts));
+        var cur = rolesParts();
+        if (moved && cur) rolesGo(cur, rolesIndex(cur));
       };
       vp.addEventListener("pointerup", endDrag);
       vp.addEventListener("pointercancel", endDrag);
       vp.addEventListener("lostpointercapture", endDrag);
     }
-    updateRolesNav(parts);
+    updateRolesNav(rolesParts());
   }
 
   /* 时间线填充 */
@@ -2232,8 +2379,10 @@
       var d = items[i];
       if (!d) return;
       lb.dataset.i = i;
-      lb.querySelector("img").src = d.src;
-      lb.querySelector("img").alt = photoLabel(d, i);
+      var lbImg = lb.querySelector("img");
+      lbImg.decoding = "async";
+      lbImg.src = galleryImg(d.src, "full");
+      lbImg.alt = photoLabel(d, i);
       /* 标题/说明是作者有意留空的，不要拿「第 N 张照片」去填这段可见文案；
          兜底只用在 alt / aria-label 这类读屏属性上。*/
       lb.querySelector("[data-lb-cap]").textContent = d.caption || d.title || "";

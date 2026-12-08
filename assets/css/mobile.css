@@ -693,21 +693,47 @@
     border-radius: 12px;
     justify-content: center;
   }
-  /* 邮箱做成一行「可点的长条」，比一串孤零零的等宽字好按 */
-  body[data-page="home"] .cta__mail {
+  /* 岗位筛选胶囊：手机端左对齐、易点击 */
+  .roles-filter {
+    margin-top: 14px;
+    gap: 8px;
+  }
+  .roles-filter__btn {
+    min-height: 36px;
+    padding: 0 14px;
+    font-size: 13px;
+  }
+
+  /* 邮箱做成一行「可点的长条」，右侧配一键复制按钮 */
+  body[data-page="home"] .cta__mail-row {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: nowrap;
     gap: 12px;
+    width: 100%;
     margin-top: 24px;
-    padding: 16px 0 15px;
+    padding: 12px 0;
     border: 0;
     border-top: 1px solid var(--m-hair);
     border-bottom: 1px solid var(--m-hair);
+  }
+  body[data-page="home"] .cta__mail-row .cta__mail {
+    margin-top: 0;
+    padding: 4px 0;
+    border: 0;
     font-family: var(--font-mono);
     font-size: 14px;
     letter-spacing: 0.01em;
     color: var(--text-1);
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  body[data-page="home"] .cta__copy {
+    flex: 0 0 auto;
+    min-height: 36px;
+    padding: 0 14px;
+    font-size: 13px;
   }
 
   /* ---------- 页脚：收到一屏之内 ---------- */

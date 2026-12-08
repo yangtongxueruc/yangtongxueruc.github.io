@@ -1145,3 +1145,71 @@ html[data-theme="light"] .portrait__mono { color: var(--text-3); opacity: 0.38; 
 html[data-theme="light"] .info-card::after {
   background: radial-gradient(circle, rgba(27, 76, 134, 0.10), transparent 70%);
 }
+
+/* ---------- 岗位筛选胶囊（实习·校招 / 社招） ---------- */
+.roles-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.1rem;
+}
+.roles-filter__btn {
+  appearance: none;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.36rem 0.9rem;
+  font-family: var(--font-sans);
+  font-size: var(--text-xs, 12px);
+  letter-spacing: 0.02em;
+  color: var(--text-2);
+  cursor: pointer;
+  transition: color var(--dur-color) var(--ease),
+              border-color var(--dur-color) var(--ease),
+              background-color var(--dur-color) var(--ease);
+}
+.roles-filter__btn:hover {
+  color: var(--text-1);
+  border-color: var(--text-3);
+}
+.roles-filter__btn.is-on {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+.role[hidden],
+.roles-dot[hidden] { display: none !important; }
+
+/* ---------- CTA 邮箱行 + 一键复制 ---------- */
+body[data-page="home"] .cta__mail-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: var(--sp-4, 2.4rem);
+}
+body[data-page="home"] .cta__mail-row .cta__mail {
+  margin-top: 0;
+}
+body[data-page="home"] .cta__copy {
+  appearance: none;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.28rem 0.78rem;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--text-2);
+  cursor: pointer;
+  transition: color var(--dur-color) var(--ease),
+              border-color var(--dur-color) var(--ease),
+              background-color var(--dur-color) var(--ease);
+}
+body[data-page="home"] .cta__copy:hover,
+body[data-page="home"] .cta__copy.is-copied {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}

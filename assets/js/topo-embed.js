@@ -2,8 +2,9 @@
    TOPO-EMBED.JS — 把地形动效挂进「量化信息库」页头右侧
 
    三条硬约束：
-   1. 只影响桌面端。手机 / 平板下面这段一行都不执行，DOM 里也不会
-      多出任何节点 —— 走 matchMedia 判断，不是仅靠 CSS 藏起来。
+   1. 只影响桌面端且尊重 prefers-reduced-motion。手机 / 平板 / 减弱动态效果
+      下面这段一行都不执行，DOM 里也不会多出任何节点 —— 走 matchMedia 判断，
+      不是仅靠 CSS 藏起来。
    2. 不碰 render.js。页头由 render 渲染完后再插一个容器进去，
       改动面只有一个新文件，回滚就是删掉这个文件。
    3. 不抢首屏。iframe 用 IntersectionObserver 懒加载：滚动到附近才
@@ -14,7 +15,9 @@
 
   var PAGE = "links";
   var MQ = "(min-width: 1080px)";
+  var REDUCE_MQ = "(prefers-reduced-motion: reduce)";
   var SRC = "topo-scene.html";
+  var TARGET_ORIGIN = (location.origin && location.origin !== "null") ? location.origin : "*";
   /* 参数存哪儿、该拿哪一份，统一交给 topo-store.js：
      顶层页面 = 已发布值；控制台预览里 = 草稿。这里只负责"要参数"和"传给引擎"。 */
   var STORE = window.TopoStore || null;
@@ -40,7 +43,7 @@
       }
     }
     try {
-      frame.contentWindow.postMessage(msg, "*");
+      frame.contentWindow.postMessage(msg, TARGET_ORIGIN);
     } catch (e) {}
   }
 
@@ -117,7 +120,7 @@
     // 回来告诉控制台"实际生效值"——滑杆拉过头时面板上显示的是被夹过的数
     if (window.parent && window.parent !== window) {
       try {
-        window.parent.postMessage({ type: "topo:box", box: { w: w, h: h, dx: dx, dy: dy } }, "*");
+        window.parent.postMessage({ type: "topo:box", box: { w: w, h: h, dx: dx, dy: dy } }, TARGET_ORIGIN);
       } catch (e) {}
     }
   }
@@ -206,14 +209,15 @@
   }
 
   function sync() {
-    var desktop = window.matchMedia(MQ).matches;
+    var reduced = window.matchMedia && window.matchMedia(REDUCE_MQ).matches;
+    var desktop = window.matchMedia(MQ).matches && !reduced;
     if (desktop) {
       if (!booted) {
         create();
         if (booted) watch();
       }
     } else if (booted) {
-      // 缩到手机宽度：整块撤掉，让页头回到原来的排版
+      // 缩到手机宽度或开启减弱动态效果：整块撤掉，让页头回到原来的排版
       destroy();
     }
   }
@@ -257,9 +261,10 @@
   });
 
   if (window.matchMedia) {
-    var mql = window.matchMedia(MQ);
-    if (mql.addEventListener) mql.addEventListener("change", sync);
-    else if (mql.addListener) mql.addListener(sync);
+    [window.matchMedia(MQ), window.matchMedia(REDUCE_MQ)].forEach(function (mql) {
+      if (mql.addEventListener) mql.addEventListener("change", sync);
+      else if (mql.addListener) mql.addListener(sync);
+    });
   }
 
   // render.js 可能在 DOMContentLoaded 之后才把 main 渲染完，等页头真的在

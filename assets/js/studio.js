@@ -516,6 +516,8 @@
       notify("local");
       return;
     }
+    var opt = window.V2_GALLERY_OPT && window.V2_GALLERY_OPT[s];
+    if (opt && opt.thumb) s = opt.thumb;
     var i = 0;
     function attempt() {
       img.onload = function () { notify("ok"); };
