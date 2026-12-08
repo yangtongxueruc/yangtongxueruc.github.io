@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-08T09:44:54+08:00",
-  "generated_at_human": "2026-12-08 09:44",
+  "generated_at": "2026-12-09T02:33:22+08:00",
+  "generated_at_human": "2026-12-09 02:33",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 204,
-    "items_added": 0,
+    "items": 209,
+    "items_added": 5,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 866,
+      "ms": 1245,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 130,
+      "ms": 342,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 610,
+      "ms": 578,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 638,
+      "ms": 532,
       "http": 200
     },
     {
@@ -74,9 +74,9 @@ window.SITE_FEED = {
       "type": "json",
       "kind": "算法竞赛",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null,
-      "ms": 283,
+      "ms": 201,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1044,
+      "ms": 1483,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 936,
+      "ms": 1357,
       "http": 200
     }
   ],
@@ -144,6 +144,86 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-09T02:31:44+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-12-09T01:34:53+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "date": "2026-12-09T00:46:53+08:00",
+      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "0xethanq/astra-quant-agent",
+      "url": "https://github.com/0xethanq/astra-quant-agent",
+      "date": "2026-12-09T00:45:18+08:00",
+      "summary": "AstraQuant | Autonomous crypto trading system with multi-LLM council, deterministic Python risk gates & OKX execution · 多大模型与确定性代码风控量化交易系统",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "TalyxTerminal/TalyxTerminal",
+      "url": "https://github.com/TalyxTerminal/TalyxTerminal",
+      "date": "2026-12-09T00:37:39+08:00",
+      "summary": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "stefan-jansen/machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "date": "2026-12-09T00:14:15+08:00",
+      "summary": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Yuri-Mizuki/YuriQuant",
+      "url": "https://github.com/Yuri-Mizuki/YuriQuant",
+      "date": "2026-12-09T00:09:52+08:00",
+      "summary": "个人量化研究系统：数据 → 因子（exhaustive/GP/GFlowNet/RL 挖掘）→ 模型 → 组合优化 → 回测 → 监控全链路，A 股日频+日内，研究导向不做实盘。",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "date": "2026-12-08T23:52:37+08:00",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "Kotlin Heroes: Episode 15",
       "url": "https://codeforces.com/contest/2282",
       "date": "2026-12-08T22:35:00+08:00",
@@ -168,16 +248,6 @@ window.SITE_FEED = {
       "url": "https://github.com/facioquo/stock-indicators-dotnet",
       "date": "2026-12-08T09:34:34+08:00",
       "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-08T09:08:31+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -254,6 +324,26 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
+      "title": "Common shock multivariate Hawkes processes and multiscale statistical calibration",
+      "url": "https://arxiv.org/abs/2612.11615v1",
+      "date": "2026-12-08T02:18:59+08:00",
+      "summary": "We introduce a multivariate point process model with random jump sizes that combines two sources of dependence: an exogenous one, generated by Poisson-like common shocks whose effects reach the differ",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
+    },
+    {
+      "title": "Forecasting Index Rebalancing with Private Inventories",
+      "url": "https://arxiv.org/abs/2612.11507v1",
+      "date": "2026-12-08T01:08:08+08:00",
+      "summary": "Index rebalancing changes the stocks in an index or their weights. In turn, funds that track it trade after the change announcement. These changes give traders a chance to profit by getting ahead of t",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
+    },
+    {
       "title": "两三个人就能撑起一家对冲基金了？AI 降低了哪些门槛",
       "url": "https://mp.weixin.qq.com/s?__biz=MzkzOTcwNDA3MQ==&mid=2247494182&idx=1&sn=ce0bea181e4e8e2d71fa5cdf1ec175e1&chksm=c2ee404ef599c958f8db31fb0b578e62ae2df4b3c4e216afcf6399c926b8546224ad723eae67#rd",
       "date": "2026-12-07T21:30:16+08:00",
@@ -264,26 +354,6 @@ window.SITE_FEED = {
       "manual": true,
       "mid": "2247494182",
       "family": "wechat-llmquant"
-    },
-    {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-07T17:29:57+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "date": "2026-12-07T17:26:13+08:00",
-      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "chengzuopeng/stock-sdk",
@@ -348,6 +418,26 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
+      "title": "Cost-aware inventory control in RFQ markets",
+      "url": "https://arxiv.org/abs/2612.10372v1",
+      "date": "2026-12-07T13:31:26+08:00",
+      "summary": "Inventory intervention links a dealer's current exposure to future quoting opportunities and trading costs. We develop a self-financing framework that treats inventory as a controlled walker and evalu",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
+    },
+    {
+      "title": "Bounds on Trading Exposure in Event Contracts: Position Limits, Accountability Levels, and Incentives to Influence Outcomes",
+      "url": "https://arxiv.org/abs/2612.10349v1",
+      "date": "2026-12-07T13:04:00+08:00",
+      "summary": "A trader's expected settlement gain from influencing the outcome of a binary event contract depends on the number of contracts held. An exchange may instead express its position controls in dollars at",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
+    },
+    {
       "title": "hazelthepoetry/metaid-file-system",
       "url": "https://github.com/hazelthepoetry/metaid-file-system",
       "date": "2026-12-07T11:51:00+08:00",
@@ -376,6 +466,16 @@ window.SITE_FEED = {
       "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
+    },
+    {
+      "title": "One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly",
+      "url": "https://arxiv.org/abs/2612.09851v1",
+      "date": "2026-12-07T00:20:07+08:00",
+      "summary": "Reinforcement learning is widely used in quantitative finance, from execution and market making to hedging and LLM agents. Group Relative Policy Optimization (GRPO) standardizes rewards within each tr",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
     },
     {
       "title": "shy3130/tick-stock-panel",
@@ -479,16 +579,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "Yuri-Mizuki/YuriQuant",
-      "url": "https://github.com/Yuri-Mizuki/YuriQuant",
-      "date": "2026-12-06T01:38:34+08:00",
-      "summary": "个人量化研究系统：数据 → 因子（exhaustive/GP/GFlowNet/RL 挖掘）→ 模型 → 组合优化 → 回测 → 监控全链路，A 股日频+日内，研究导向不做实盘。",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "qusong0627/QuantMind",
       "url": "https://github.com/qusong0627/QuantMind",
       "date": "2026-12-06T01:26:02+08:00",
@@ -521,16 +611,6 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     },
     {
-      "title": "0xethanq/astra-quant-agent",
-      "url": "https://github.com/0xethanq/astra-quant-agent",
-      "date": "2026-12-05T10:17:53+08:00",
-      "summary": "AstraQuant | Autonomous crypto trading system with multi-LLM council, deterministic Python risk gates & OKX execution · 多大模型与确定性代码风控量化交易系统",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "gnzsnz/ib-gateway-docker",
       "url": "https://github.com/gnzsnz/ib-gateway-docker",
       "date": "2026-12-05T00:59:58+08:00",
@@ -545,16 +625,6 @@ window.SITE_FEED = {
       "url": "https://github.com/jianweiweng05/qsx-strategy-score",
       "date": "2026-12-04T15:07:24+08:00",
       "summary": "Free open-source backtest screener. Compare returns and drawdown with buy and hold, check timing evidence, and measure winning-trade concentration from a CSV.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "OpenByteInc/QuantDinger",
-      "url": "https://github.com/OpenByteInc/QuantDinger",
-      "date": "2026-12-04T14:09:29+08:00",
-      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -590,16 +660,6 @@ window.SITE_FEED = {
       "source_name": "arXiv q-fin",
       "kind": "研究",
       "family": "arxiv-qfin"
-    },
-    {
-      "title": "stefan-jansen/machine-learning-for-trading",
-      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-      "date": "2026-12-03T15:18:20+08:00",
-      "summary": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "Two Sigma：9 亿美元事故背后的 Agent 风控",
@@ -711,16 +771,6 @@ window.SITE_FEED = {
       "source_name": "arXiv q-fin",
       "kind": "研究",
       "family": "arxiv-qfin"
-    },
-    {
-      "title": "TalyxTerminal/TalyxTerminal",
-      "url": "https://github.com/TalyxTerminal/TalyxTerminal",
-      "date": "2026-12-01T15:16:05+08:00",
-      "summary": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "Optiver：做市商如何构建内部 AI 平台",
@@ -2157,5 +2207,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "b4f09f85276929176b0815136a96b10b"
+  "signature": "55f17723cd360b4980846c1453173777"
 };
