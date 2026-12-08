@@ -3,8 +3,8 @@
    导出时间：2026/12/3 14:38:58
    ============================================================ */
 window.V2_CONTENT = {
-  "version": 145,
-  "updatedAt": "2026-12-07",
+  "version": 146,
+  "updatedAt": "2026-12-08",
   "styles": {
     "blocks": {
       "exp-title-0": {
@@ -887,8 +887,8 @@ window.V2_CONTENT = {
             "href": "index.html#roles"
           },
           {
-            "label": "Gallery",
-            "href": "gallery.html"
+            "label": "最新动态",
+            "href": "feed.html"
           }
         ]
       }
@@ -1039,7 +1039,7 @@ window.V2_CONTENT = {
           "lead": "我不是仅为了招聘，",
           "leadDim": "而是一起探索未来3-5年值得投入的事情。",
           "paragraphs": [
-            "我的工作不仅是「理解业务」，为团队找到合适的人。我更希望一起找到值得投入未来3-5年时间的事情。在AI 似乎可以改变一切的当下，量化或许是一个很好的避风港。 ",
+            "我的工作不仅是「理解业务」，为团队找到合适的人。我更希望一起找到值得投入未来3-5年时间的事情。在 AI 似乎可以改变一切的当下，量化或许是一个很好的避风港。",
             "我们的研究团队缺的可能不是一个会写代码的人，而是能把一个模糊的市场直觉拆成可验证假设的人；工程团队缺的也不只是熟练度，而是对低延迟、对一致性、对「这条链路怎么进一步优化」的偏执。",
             "因此，我更愿意听你分享一个失败的课题，一个有意思的经历。或者我们也可以一起看看，未来有什么是值得尝试的。"
           ],
@@ -1087,7 +1087,7 @@ window.V2_CONTENT = {
               "desc": "从新人开始的校招负责人"
             },
             {
-              "period": "2011 — 2015",
+              "period": "2011 - 2015",
               "role": "人力资源管理",
               "org": "中国人民大学",
               "logo": "assets/img/logos/ruc.png",
@@ -1117,7 +1117,7 @@ window.V2_CONTENT = {
             {
               "idx": "03 / 技术栈",
               "title": "C++ / Python / 分布式 / ML / DL",
-              "body": "低延迟撮合、Tick 级行情、大规模并行回测、万卡集群。日常和Pb级数据量、微秒级延迟打交道。"
+              "body": "低延迟撮合、Tick 级行情、大规模并行回测、万卡集群。日常和 PB 级数据量、微秒级延迟打交道。"
             }
           ],
           "sector": {
@@ -1150,7 +1150,7 @@ window.V2_CONTENT = {
               "no": "R-02",
               "title": "量化开发工程师",
               "sub": "C++ / 低延迟 / Python / 数据处理",
-              "desc": "交易系统、行情接入、撮合与风控。优秀的策略能否真正带来收益，需要足够稳定和高效的系统来支撑和实现。\n\n",
+              "desc": "交易系统、行情接入、撮合与风控。优秀的策略能否真正带来收益，需要足够稳定和高效的系统来支撑和实现。",
               "tags": [
                 "计算机 / 软件 / EE",
                 "本 / 硕 / 博"
@@ -1180,10 +1180,10 @@ window.V2_CONTENT = {
               "sub": "训推加速与优化 / CUDA / Infra",
               "desc": "我们致力于打造一流的高性能计算平台，不断优化AI基础设施、模型训练和推理服务，探索金融市场的未来。工程与研究从不是分离的两端。",
               "tags": [
-                "AI / 计算机 ",
+                "AI / 计算机",
                 "本 / 硕 / 博"
               ],
-              "place": "上海 / 香港· 实习/ 实习转正",
+              "place": "上海 / 香港 · 实习 / 实习转正",
               "count": "若干",
               "badge": "Research Engineer",
               "applyHref": "https://join.mhfunds.com/index/position/7684215367647971627/detail"
@@ -1206,7 +1206,7 @@ window.V2_CONTENT = {
               "no": "R-06",
               "title": "交易后数据工程师（社招）",
               "sub": "Data",
-              "desc": "负责设计、实施和维护交易后数据处理管线（Pipeline），确保所有历史交易、市场和账户数据的高完整性、高准确性和高可用性。您的工作直接支撑公司的财务核算、风险管理和量化研究。\n",
+              "desc": "负责设计、实施和维护交易后数据处理管线（Pipeline），确保所有历史交易、市场和账户数据的高完整性、高准确性和高可用性。您的工作直接支撑公司的财务核算、风险管理和量化研究。",
               "tags": [
                 "计算机 / 数据科学 / 金融工程",
                 "2年+经验"
@@ -1220,9 +1220,9 @@ window.V2_CONTENT = {
               "no": "R-07",
               "title": "量化开发工程师 - Data（社招）",
               "sub": "Data",
-              "desc": "各类市场行情数据整理与维护。数据回测及校验工具的开发与持续优化，不断提升数据服务质量与效率。\n\n\n",
+              "desc": "各类市场行情数据整理与维护。数据回测及校验工具的开发与持续优化，不断提升数据服务质量与效率。",
               "tags": [
-                "计算机 / 软件工程 ",
+                "计算机 / 软件工程",
                 "3年+经验"
               ],
               "place": "上海 · 全职",
@@ -1233,7 +1233,7 @@ window.V2_CONTENT = {
               "no": "R-08",
               "title": "Trading Support Engineer",
               "sub": "Trading Support",
-              "desc": "Ensure reliability, availability, and performance of production trading and research systems through proactive monitoring and incident management.\n\n",
+              "desc": "Ensure reliability, availability, and performance of production trading and research systems through proactive monitoring and incident management.",
               "tags": [
                 "计算机 / 软件",
                 "3年+经验"
@@ -1317,7 +1317,7 @@ window.V2_CONTENT = {
                 {
                   "name": "Kaggle · 金融与量化赛道",
                   "url": "https://www.kaggle.com/competitions",
-                  "desc": "许多头部量化公司都会在 Kaggle 上发布相关比赛，非常好的了解和时间机会。",
+                  "desc": "许多头部量化公司都会在 Kaggle 上发布相关比赛，非常好的了解和实践机会。",
                   "tag": "推荐",
                   "badge": "数据科学"
                 },
@@ -1409,7 +1409,7 @@ window.V2_CONTENT = {
                 {
                   "name": "QuantConnect",
                   "url": "https://www.quantconnect.com/",
-                  "desc": "以开源 LEAN 引擎为核心、支持 Python/C#，集多资产回测、策略研究与实盘交易于一体的社区化云量化平台cdn.quantc...",
+                  "desc": "以开源 LEAN 引擎为核心、支持 Python/C#，集多资产回测、策略研究与实盘交易于一体的社区化云量化平台。",
                   "tag": "进阶",
                   "badge": "开源引擎"
                 },
@@ -1509,7 +1509,7 @@ window.V2_CONTENT = {
                 {
                   "name": "Quant Wiki",
                   "url": "https://quant-wiki.com/",
-                  "desc": "Quant Wiki 致力于打造一个免费开放、持续更新的量化金融 知识分享平台。",
+                  "desc": "Quant Wiki 致力于打造一个免费开放、持续更新的量化金融知识分享平台。",
                   "tag": "社区",
                   "badge": "中文百科"
                 },

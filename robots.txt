@@ -1,4 +1,5 @@
-# 产物仓只包含公开页面；以下为防御性规则，这些路径本来就不在产物里。
+# 产物仓只包含公开页面与控制台入口（manage.html 另带 noindex）；
+# 其余 Disallow 路径为防御性规则，本身不在产物里。
 # 项目站的站点前缀是 /<repo>/，两种写法都列上以覆盖自定义域名。
 User-agent: *
 Allow: /
@@ -12,3 +13,5 @@ Disallow: /scripts/
 Disallow: /*/scripts/
 Disallow: /data/sources.json
 Disallow: /*/data/sources.json
+
+Sitemap: https://yangtongxueruc.github.io/sitemap.xml

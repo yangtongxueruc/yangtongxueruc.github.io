@@ -2576,8 +2576,16 @@
       var tabText = String(metaNow.siteTitle).trim();
       if (tabText === "auto") {
         /* 保留 HTML 里的原生标题，什么都不做 */
+      } else if (!tabText) {
+        document.title = "\u200b";
       } else {
-        document.title = tabText || "\u200b";
+        var pagePrefix = IS_ARCHIVE ? "全部动态" : ({
+          links: "量化信息库",
+          gallery: "Gallery",
+          legal: "隐私与使用条款",
+          notfound: "页面不存在"
+        }[PAGE] || "");
+        document.title = pagePrefix ? (pagePrefix + " · " + tabText) : tabText;
       }
     }
 

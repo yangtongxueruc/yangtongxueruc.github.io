@@ -2013,14 +2013,26 @@
     if (raw === "auto") return "\x00auto";
     return raw;
   }
+  var PAGE_TITLE_PREFIXES = {
+    "v2/index.html": "",
+    "v2/links.html": "量化信息库",
+    "v2/gallery.html": "Gallery",
+    "v2/legal.html": "隐私与使用条款",
+    "v2/404.html": "页面不存在",
+    "v2/feed.html": "全部动态"
+  };
+  function formatSiteTitle(tab, page) {
+    var prefix = PAGE_TITLE_PREFIXES[page] || "";
+    return prefix ? (prefix + " · " + tab) : tab;
+  }
   function resolveTitle(tab, page, fallback) {
     if (tab === "\x00auto") return PAGE_TITLES[page] || fallback;
-    return tab || ZWSP;
+    return tab ? formatSiteTitle(tab, page) : ZWSP;
   }
   /* 标签留空用零宽空格，分享卡片却必须有一句能读的标题 —— 留空时回退到页面主题。 */
   function resolveOgTitle(tab, page, fallback) {
     if (tab === "\x00auto") return PAGE_TITLES[page] || fallback;
-    return tab || PAGE_TITLES[page] || fallback;
+    return tab ? formatSiteTitle(tab, page) : (PAGE_TITLES[page] || fallback);
   }
   function ogTitleOf(text) {
     var m = String(text).match(OG_TITLE_RE);

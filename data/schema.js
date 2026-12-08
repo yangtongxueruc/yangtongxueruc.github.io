@@ -82,7 +82,7 @@ window.V2_SCHEMA = {
       hint: "浏览器最上面那个小标签上显示的图标和文字。改完刷新页面生效。",
       fields: [
         { path: "meta.favicon", label: "图标", type: "text", hint: "一个 emoji 或一个字符就够，只取第一个；留空则跟「导航方块里的字」用同一个" },
-        { path: "meta.siteTitle", label: "文字", type: "text", hint: "留空 = 标签上不显示文字，只留图标；填 auto = 用各页面自己的标题（如「资源库 | 陈屿」）；填别的就整站统一用它" }
+        { path: "meta.siteTitle", label: "文字", type: "text", hint: "留空 = 标签上不显示文字，只留图标；填 auto = 用各页默认主题；填站点名则首页用它、子页自动拼成「子页 · 站点名」" }
       ]
     },
     {
