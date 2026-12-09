@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-09T02:33:22+08:00",
-  "generated_at_human": "2026-12-09 02:33",
+  "generated_at": "2026-12-09T19:29:49+08:00",
+  "generated_at_human": "2026-12-09 19:29",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 209,
-    "items_added": 5,
+    "items": 212,
+    "items_added": 3,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1245,
+      "ms": 1182,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 342,
+      "ms": 313,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 578,
+      "ms": 656,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 532,
+      "ms": 530,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 201,
+      "ms": 234,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1483,
+      "ms": 1066,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1357,
+      "ms": 1196,
       "http": 200
     }
   ],
@@ -144,9 +144,19 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "0xethanq/astra-quant-agent",
+      "url": "https://github.com/0xethanq/astra-quant-agent",
+      "date": "2026-12-09T19:17:10+08:00",
+      "summary": "AstraQuant | Autonomous crypto trading system with multi-LLM council, deterministic Python risk gates & OKX execution · 多大模型与确定性代码风控量化交易系统",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-09T02:31:44+08:00",
+      "date": "2026-12-09T19:04:19+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
@@ -154,12 +164,72 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
+      "title": "ZhuLinsen/alphasift",
+      "url": "https://github.com/ZhuLinsen/alphasift",
+      "date": "2026-12-09T18:44:37+08:00",
+      "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "stefan-jansen/machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "date": "2026-12-09T18:39:06+08:00",
+      "summary": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "billpwchan/futu_algo",
+      "url": "https://github.com/billpwchan/futu_algo",
+      "date": "2026-12-09T18:25:21+08:00",
+      "summary": "在港股上用真钱之前，先看策略扣完印花税、佣金和滑点还剩多少。See what a strategy keeps on Hong Kong stocks after stamp duty, fees and slippage, beside just holding: TDX formulas, the Hang …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "BlackRock | 主动权重强化学习框架",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247495032&idx=1&sn=6d051d099613515e1d0410202a0a918d&chksm=ce7d8a66f90a0370e5c39f7e9888097b4141c385b6174964032e6053750d607524d7a838843b#rd",
+      "date": "2026-12-09T18:01:14+08:00",
+      "summary": "",
+      "source": "wechat-19884288",
+      "source_name": "QuantML · 论文",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
       "title": "man-group/ArcticDB",
       "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-09T01:34:53+08:00",
+      "date": "2026-12-09T17:50:22+08:00",
       "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-09T17:41:30+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "pseudo-longinus/quant-buddy-skills",
+      "url": "https://github.com/pseudo-longinus/quant-buddy-skills",
+      "date": "2026-12-09T17:13:48+08:00",
+      "summary": "宽宝 QuantBuddy： 一整套面向Agent Invesment投资研究与决策的底层设施与能力的调用skill， 覆盖A股/港股/美股/期货/宏观/ETF的量化分析与计算。支持行情、估值、财务查询、选股筛选、因子计算、策略回测。A complete infrastructure for Agent base…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -174,32 +244,12 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "0xethanq/astra-quant-agent",
-      "url": "https://github.com/0xethanq/astra-quant-agent",
-      "date": "2026-12-09T00:45:18+08:00",
-      "summary": "AstraQuant | Autonomous crypto trading system with multi-LLM council, deterministic Python risk gates & OKX execution · 多大模型与确定性代码风控量化交易系统",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "TalyxTerminal/TalyxTerminal",
       "url": "https://github.com/TalyxTerminal/TalyxTerminal",
       "date": "2026-12-09T00:37:39+08:00",
       "summary": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "stefan-jansen/machine-learning-for-trading",
-      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-      "date": "2026-12-09T00:14:15+08:00",
-      "summary": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -304,16 +354,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "ZhuLinsen/alphasift",
-      "url": "https://github.com/ZhuLinsen/alphasift",
-      "date": "2026-12-08T06:35:04+08:00",
-      "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "0xArchiveIO/0xarchive-quant",
       "url": "https://github.com/0xArchiveIO/0xarchive-quant",
       "date": "2026-12-08T06:20:18+08:00",
@@ -322,6 +362,16 @@ window.SITE_FEED = {
       "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
+    },
+    {
+      "title": "Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework",
+      "url": "https://arxiv.org/abs/2612.12087v1",
+      "date": "2026-12-08T05:09:43+08:00",
+      "summary": "Passive limit order execution exposes traders to adverse selection: informed counterparties fill orders just before unfavorable price moves. Prior work models fill timing or toxicity separately, and d",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
     },
     {
       "title": "Common shock multivariate Hawkes processes and multiscale statistical calibration",
@@ -436,16 +486,6 @@ window.SITE_FEED = {
       "source_name": "arXiv q-fin",
       "kind": "研究",
       "family": "arxiv-qfin"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-07T11:51:00+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "jundizhou/easy-stock",
@@ -1333,16 +1373,6 @@ window.SITE_FEED = {
       "family": "arxiv-qfin"
     },
     {
-      "title": "pseudo-longinus/quant-buddy-skills",
-      "url": "https://github.com/pseudo-longinus/quant-buddy-skills",
-      "date": "2026-11-18T14:06:14+08:00",
-      "summary": "宽宝 QuantBuddy： 一整套面向Agent Invesment投资研究与决策的底层设施与能力的调用skill， 覆盖A股/港股/美股/期货/宏观/ETF的量化分析与计算。支持行情、估值、财务查询、选股筛选、因子计算、策略回测。A complete infrastructure for Agent base…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "前Citadel数据骨干加入SIG，出任另类数据负责人",
       "url": "https://mp.weixin.qq.com/s/fpiAdP4dIoCgoRJ6TXxflQ",
       "date": "2026-11-17T22:23:25+08:00",
@@ -2207,5 +2237,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "55f17723cd360b4980846c1453173777"
+  "signature": "b3a0deb21c4ca314390d78600c906663"
 };
