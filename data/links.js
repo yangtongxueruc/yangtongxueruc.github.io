@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-11T13:13:48+08:00",
-  "generated_at_human": "2026-12-11 13:13",
+  "generated_at": "2026-12-11T13:37:54+08:00",
+  "generated_at_human": "2026-12-11 13:37",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -20,7 +20,7 @@ window.SITE_FEED = {
     "sources_failed": 0,
     "failed_sources": [],
     "items": 216,
-    "items_added": 3,
+    "items_added": 0,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1041,
+      "ms": 1659,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 173,
+      "ms": 73,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 535,
+      "ms": 545,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 558,
+      "ms": 491,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 214,
+      "ms": 246,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1073,
+      "ms": 1083,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1195,
+      "ms": 998,
       "http": 200
     }
   ],
@@ -144,6 +144,16 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-11T13:24:35+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "Blave-TW/blave-agent",
       "url": "https://github.com/Blave-TW/blave-agent",
       "date": "2026-12-11T13:10:35+08:00",
@@ -154,10 +164,10 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-11T12:55:10+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "title": "facioquo/stock-indicators-dotnet",
+      "url": "https://github.com/facioquo/stock-indicators-dotnet",
+      "date": "2026-12-11T13:07:59+08:00",
+      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -228,8 +238,8 @@ window.SITE_FEED = {
       "url": "https://github.com/ZhuLinsen/alphasift",
       "date": "2026-12-11T06:35:54+08:00",
       "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -422,16 +432,6 @@ window.SITE_FEED = {
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
-    },
-    {
-      "title": "facioquo/stock-indicators-dotnet",
-      "url": "https://github.com/facioquo/stock-indicators-dotnet",
-      "date": "2026-12-08T09:34:34+08:00",
-      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "Lumiwealth/lumibot",
@@ -2277,5 +2277,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "0ff25f623000df8fde22b987c4e90d91"
+  "signature": "e80bd9c41a4fecfad09ead302f986697"
 };
