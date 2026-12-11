@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-12T06:09:16+08:00",
-  "generated_at_human": "2026-12-12 06:09",
+  "generated_at": "2026-12-12T06:28:46+08:00",
+  "generated_at_human": "2026-12-12 06:28",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -20,7 +20,7 @@ window.SITE_FEED = {
     "sources_failed": 0,
     "failed_sources": [],
     "items": 218,
-    "items_added": 1,
+    "items_added": 0,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1190,
+      "ms": 1553,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 446,
+      "ms": 169,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 584,
+      "ms": 498,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 530,
+      "ms": 479,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 365,
+      "ms": 240,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1193,
+      "ms": 1164,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1180,
+      "ms": 1178,
       "http": 200
     }
   ],
@@ -134,9 +134,19 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "skfolio/skfolio",
+      "url": "https://github.com/skfolio/skfolio",
+      "date": "2026-12-12T06:25:00+08:00",
+      "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "Senpi-ai/senpi-skills",
       "url": "https://github.com/Senpi-ai/senpi-skills",
-      "date": "2026-12-12T06:08:45+08:00",
+      "date": "2026-12-12T06:13:36+08:00",
       "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
@@ -298,16 +308,6 @@ window.SITE_FEED = {
       "url": "https://github.com/wilsonfreitas/awesome-quant",
       "date": "2026-12-11T09:07:01+08:00",
       "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "skfolio/skfolio",
-      "url": "https://github.com/skfolio/skfolio",
-      "date": "2026-12-11T09:03:42+08:00",
-      "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -2298,5 +2298,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "fefc8685f46b76ea3cc8af2abb6114a2"
+  "signature": "ccf5784caba2964f0e3e3a1aef47c3d5"
 };
