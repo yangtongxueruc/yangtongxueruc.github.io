@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-11T16:03:07+08:00",
-  "generated_at_human": "2026-12-11 16:03",
+  "generated_at": "2026-12-12T06:09:16+08:00",
+  "generated_at_human": "2026-12-12 06:09",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 217,
-    "items_added": 0,
+    "items": 218,
+    "items_added": 1,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1106,
+      "ms": 1190,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 99,
+      "ms": 446,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 536,
+      "ms": 584,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 516,
+      "ms": 530,
       "http": 200
     },
     {
@@ -74,9 +74,9 @@ window.SITE_FEED = {
       "type": "json",
       "kind": "算法竞赛",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null,
-      "ms": 531,
+      "ms": 365,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1130,
+      "ms": 1193,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1312,
+      "ms": 1180,
       "http": 200
     }
   ],
@@ -134,6 +134,96 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "Senpi-ai/senpi-skills",
+      "url": "https://github.com/Senpi-ai/senpi-skills",
+      "date": "2026-12-12T06:08:45+08:00",
+      "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-12T05:37:04+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "coding-kitties/investing-algorithm-framework",
+      "url": "https://github.com/coding-kitties/investing-algorithm-framework",
+      "date": "2026-12-12T03:31:50+08:00",
+      "summary": "Framework for quantitative trading. Complete framework for development, backtesting, and deploying automated trading algorithms and trading bots.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "StockSharp/StockSharp",
+      "url": "https://github.com/StockSharp/StockSharp",
+      "date": "2026-12-12T02:11:41+08:00",
+      "summary": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-12-12T01:26:28+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "kadoa-org/quant-jobs",
+      "url": "https://github.com/kadoa-org/quant-jobs",
+      "date": "2026-12-12T00:57:34+08:00",
+      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "alpacahq/alpaca-py",
+      "url": "https://github.com/alpacahq/alpaca-py",
+      "date": "2026-12-12T00:49:51+08:00",
+      "summary": "The Official Python SDK for Alpaca API",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "date": "2026-12-11T23:35:08+08:00",
+      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "qusong0627/QuantMind",
+      "url": "https://github.com/qusong0627/QuantMind",
+      "date": "2026-12-11T23:22:14+08:00",
+      "summary": "QuantMind（量化大脑）开源版是一款面向个人开发者与投研团队的 AI 原生多市场量化交易平台。深度集成微软 Qlib、RD-Agent 因子演化与 QuantBot全能工作台，提供从 300+ 维因子挖掘、13 种机器学习与深度学习模型工场、Qlib 高性能回测、截面批量推理、7x24 实时舆情情绪分析，到…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "Codeforces Round 1140 (Div. 3)",
       "url": "https://codeforces.com/contest/2295",
       "date": "2026-12-11T22:35:00+08:00",
@@ -144,14 +234,14 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "OpenByteInc/QuantDinger",
-      "url": "https://github.com/OpenByteInc/QuantDinger",
-      "date": "2026-12-11T16:02:45+08:00",
-      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
+      "title": "AI 降低了量化行业的门槛，却没有降低获取 Alpha 的难度",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzOTcwNDA3MQ==&mid=2247494207&idx=1&sn=d5ebba38f1f91b6738ac5ac31ba7ed80&chksm=c2ee4057f599c941ca27799c4c108f8f47a59f4e76cfa0ef237766e9f943bdff9e4a31dad53a#rd",
+      "date": "2026-12-11T20:41:07+08:00",
+      "summary": "",
+      "source": "wechat-llmquant",
+      "source_name": "LLMQuant",
+      "kind": "公众号",
+      "family": "wechat-llmquant"
     },
     {
       "title": "Blave-TW/blave-agent",
@@ -160,16 +250,6 @@ window.SITE_FEED = {
       "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-11T15:50:46+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -230,16 +310,6 @@ window.SITE_FEED = {
       "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Senpi-ai/senpi-skills",
-      "url": "https://github.com/Senpi-ai/senpi-skills",
-      "date": "2026-12-11T08:40:38+08:00",
-      "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -382,16 +452,6 @@ window.SITE_FEED = {
       "source_name": "QuantML · 论文",
       "kind": "公众号",
       "family": "wechat-19884288"
-    },
-    {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-09T17:50:22+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "pseudo-longinus/quant-buddy-skills",
@@ -669,42 +729,12 @@ window.SITE_FEED = {
       "mid": "2247485195"
     },
     {
-      "title": "kadoa-org/quant-jobs",
-      "url": "https://github.com/kadoa-org/quant-jobs",
-      "date": "2026-12-06T02:34:20+08:00",
-      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "underloam/xbbg",
       "url": "https://github.com/underloam/xbbg",
       "date": "2026-12-06T02:21:53+08:00",
       "summary": "Intuitive Data Workflows",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "StockSharp/StockSharp",
-      "url": "https://github.com/StockSharp/StockSharp",
-      "date": "2026-12-06T01:53:45+08:00",
-      "summary": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "qusong0627/QuantMind",
-      "url": "https://github.com/qusong0627/QuantMind",
-      "date": "2026-12-06T01:26:02+08:00",
-      "summary": "QuantMind（量化大脑）开源版是一款面向个人开发者与投研团队的 AI 原生多市场量化交易平台。深度集成微软 Qlib、RD-Agent 因子演化与 QuantBot全能工作台，提供从 300+ 维因子挖掘、13 种机器学习与深度学习模型工场、Qlib 高性能回测、截面批量推理、7x24 实时舆情情绪分析，到…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -1465,16 +1495,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "coding-kitties/investing-algorithm-framework",
-      "url": "https://github.com/coding-kitties/investing-algorithm-framework",
-      "date": "2026-11-17T05:07:04+08:00",
-      "summary": "Framework for quantitative trading. Complete framework for development, backtesting, and deploying automated trading algorithms and trading bots.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "OpenAI和Google都在买单：39 人撑起数据独角兽",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494898&idx=1&sn=143e5a7b771aab3cc191dd5b569710b4&chksm=ce7d8becf90a02fae3f91d1c2ef369331f55d9f2857feb4428d50b841abd06d16e0003c230b0#rd",
       "date": "2026-11-16T16:59:00+08:00",
@@ -1671,15 +1691,6 @@ window.SITE_FEED = {
       "url": "https://github.com/HiThink-Tech/Financial-API",
       "date": "2026-11-11T21:41:41+08:00",
       "summary": "同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service pr…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源"
-    },
-    {
-      "title": "alpacahq/alpaca-py",
-      "url": "https://github.com/alpacahq/alpaca-py",
-      "date": "2026-11-11T21:07:58+08:00",
-      "summary": "The Official Python SDK for Alpaca API",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源"
@@ -2287,5 +2298,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "2d8072526342edcbef1b36f5a38fc750"
+  "signature": "fefc8685f46b76ea3cc8af2abb6114a2"
 };
