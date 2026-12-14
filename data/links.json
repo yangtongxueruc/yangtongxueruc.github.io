@@ -18,7 +18,7 @@
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 224,
+    "items": 225,
     "items_added": 0,
     "archive_max": 3000
   },
@@ -301,6 +301,17 @@
       "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
+    },
+    {
+      "title": "Optiver × Anthropic：如何将 Claude Code 引入交易系统开发？",
+      "url": "https://mp.weixin.qq.com/s/aURPU0D8KCaxtXZTZsbWZA",
+      "date": "2026-12-13T11:00:00+08:00",
+      "summary": "文章来源：Anthropic 在量化交易系统的开发过程中，代码的准确性、稳定性与可靠性直接关系到实际交易表现。随着 Coding Agent 逐渐进入核心工程流程，如何在保持原有安全与验证标准的前提下，利用 AI 提升开发效率？ 在 Ant",
+      "source": "wechat-manual",
+      "source_name": "狄奥尼索斯之歌",
+      "kind": "公众号",
+      "manual": true,
+      "mid": "2247485387"
     },
     {
       "title": "gnzsnz/ib-gateway-docker",
@@ -2359,5 +2370,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "932666d81b0f061f25048ced2a6d3aa6"
+  "signature": "bc28de2da0710ee236cdaf5359538e70"
 }
