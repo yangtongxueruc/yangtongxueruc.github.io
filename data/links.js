@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-14T04:26:12+08:00",
-  "generated_at_human": "2026-12-14 04:26",
+  "generated_at": "2026-12-14T10:42:20+08:00",
+  "generated_at_human": "2026-12-14 10:42",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,7 +19,7 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 222,
+    "items": 223,
     "items_added": 0,
     "archive_max": 3000
   },
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1404,
+      "ms": 935,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 211,
+      "ms": 13119,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 480,
+      "ms": 477,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 439,
+      "ms": 466,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 222,
+      "ms": 430,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1206,
+      "ms": 1066,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 967,
+      "ms": 1142,
       "http": 200
     }
   ],
@@ -134,12 +134,82 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "Blave-TW/blave-agent",
+      "url": "https://github.com/Blave-TW/blave-agent",
+      "date": "2026-12-14T10:33:52+08:00",
+      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-14T10:21:14+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "wilsonfreitas/awesome-quant",
+      "url": "https://github.com/wilsonfreitas/awesome-quant",
+      "date": "2026-12-14T09:09:50+08:00",
+      "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "rolling-panda-san/notebooks",
+      "url": "https://github.com/rolling-panda-san/notebooks",
+      "date": "2026-12-14T08:47:12+08:00",
+      "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-14T08:14:04+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-12-14T08:08:29+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "Lumiwealth/lumibot",
       "url": "https://github.com/Lumiwealth/lumibot",
-      "date": "2026-12-14T04:05:15+08:00",
+      "date": "2026-12-14T08:07:43+08:00",
       "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "rootSunc/CNEquity",
+      "url": "https://github.com/rootSunc/CNEquity",
+      "date": "2026-12-14T06:15:44+08:00",
+      "summary": "开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -148,26 +218,6 @@ window.SITE_FEED = {
       "url": "https://github.com/skfolio/skfolio",
       "date": "2026-12-14T03:43:45+08:00",
       "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-14T03:20:57+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-14T02:15:03+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -254,36 +304,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "Blave-TW/blave-agent",
-      "url": "https://github.com/Blave-TW/blave-agent",
-      "date": "2026-12-13T10:47:18+08:00",
-      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "wilsonfreitas/awesome-quant",
-      "url": "https://github.com/wilsonfreitas/awesome-quant",
-      "date": "2026-12-13T09:08:54+08:00",
-      "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "rolling-panda-san/notebooks",
-      "url": "https://github.com/rolling-panda-san/notebooks",
-      "date": "2026-12-13T08:49:34+08:00",
-      "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "gnzsnz/ib-gateway-docker",
       "url": "https://github.com/gnzsnz/ib-gateway-docker",
       "date": "2026-12-13T07:33:13+08:00",
@@ -298,16 +318,6 @@ window.SITE_FEED = {
       "url": "https://github.com/Senpi-ai/senpi-skills",
       "date": "2026-12-13T04:31:20+08:00",
       "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-13T03:00:43+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -352,6 +362,17 @@ window.SITE_FEED = {
       "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
+    },
+    {
+      "title": "Jane Street 最新技术布局，组建ML Compilers新团队",
+      "url": "https://mp.weixin.qq.com/s/MeloZo-dgP0yvUR0H1nbEw",
+      "date": "2026-12-12T14:25:05+08:00",
+      "summary": "全球量化交易公司 Jane Street 在其官方技术博客发布文章，宣布正在组建全新的机器学习编译器ML Compilers团队，并启动招聘。 与传统的量化研究、交易系统开发或低延迟工程岗位不同，此次新团队的技术方向涉及机器学习编译器、GP",
+      "source": "wechat-manual",
+      "source_name": "公众号",
+      "kind": "公众号",
+      "manual": true,
+      "mid": "2247484819"
     },
     {
       "title": "ZhuLinsen/alphaevo",
@@ -540,16 +561,6 @@ window.SITE_FEED = {
       "summary": "Open source software that helps you create and deploy high-frequency crypto trading bots",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "rootSunc/CNEquity",
-      "url": "https://github.com/rootSunc/CNEquity",
-      "date": "2026-12-10T06:59:38+08:00",
-      "summary": "开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -2338,5 +2349,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "be54c5676a61167a005a9a7a8af829f8"
+  "signature": "b6ff8f8d977b71856e6f1de403ebf372"
 };
