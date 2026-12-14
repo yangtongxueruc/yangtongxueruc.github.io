@@ -19,7 +19,7 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 225,
+    "items": 226,
     "items_added": 0,
     "archive_max": 3000
   },
@@ -565,6 +565,17 @@ window.SITE_FEED = {
       "source_name": "arXiv q-fin",
       "kind": "研究",
       "family": "arxiv-qfin"
+    },
+    {
+      "title": "Morgan Stanley：如何让 AI 自主开展量化研究？",
+      "url": "https://mp.weixin.qq.com/s/nZmmAZ7pjUt8e2LZnNrArg",
+      "date": "2026-12-10T11:15:27+08:00",
+      "summary": "演讲来源：AI Engineer 演讲嘉宾：Brendan Rappazzo，时任 Morgan Stanley 机器学习研究科学家 量化研究中的数据分析、回测构建、模型训练与实验迭代，有多少可以交给 AI 自主完成？如果 Agent 能够",
+      "source": "wechat-manual",
+      "source_name": "狄奥尼索斯之歌",
+      "kind": "公众号",
+      "manual": true,
+      "mid": "2247485321"
     },
     {
       "title": "fidetolabs/qanat",
@@ -2371,5 +2382,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "bc28de2da0710ee236cdaf5359538e70"
+  "signature": "1e3e01b3ce70476c1a3a8514e8605109"
 };
