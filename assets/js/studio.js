@@ -3177,7 +3177,17 @@
         setTimeout(function () { pubStep(""); }, 2600);
       });
     });
-    $("#pub").addEventListener("click", function (e) { if (e.target.id === "pub") closePub(); });
+    /* 同「加动态」面板：Token 那一栏是一长串字符，拖选/复制时松手很容易落到
+       遮罩上，只看 click 的 target 会把「选字」当成「点了遮罩」而关掉设置面板。 */
+    var pubDownOnMask = false;
+    $("#pub").addEventListener("pointerdown", function (e) {
+      pubDownOnMask = e.target.id === "pub";
+    });
+    $("#pub").addEventListener("click", function (e) {
+      var hitMask = e.target.id === "pub" && pubDownOnMask;
+      pubDownOnMask = false;
+      if (hitMask) closePub();
+    });
     $("#pub-forget").addEventListener("click", function () {
       try {
         sessionStorage.removeItem(GH.tokenKey);
@@ -3241,6 +3251,11 @@
     var go = $("#wx-go");
     var cancel = $("#wx-cancel");
     var parsed = null;
+    /* 按钮此刻是不是「再提交一条」的状态。
+       云端一次点击就是提交，提交过之后按钮要变成「再提交一条」——但那只是
+       换了个字，点击处理器还是同一个（读输入框、再提交一遍）。之前没跟状态，
+       于是点「再提交一条」等于把同一条链接又提交了一次。 */
+    var more = false;
 
     function dropCard() {
       var old = box.querySelector(".wx-card");
@@ -3249,12 +3264,26 @@
 
     function reset() {
       parsed = null;
+      more = false;
       step.textContent = "";
       err.textContent = "";
       // 云端没有「解析 → 写入」两步，一次点击就是提交，按钮文字要对得上
       go.textContent = CLOUD ? "提交" : "解析";
       go.disabled = false;
       dropCard();
+    }
+
+    /* 「再提交一条」真正该做的事：把输入框腾空、光标放回去，让人直接贴下一条。
+       只改按钮文字不清空，等于给同一个链接留了一个再提交一次的入口。
+       注意这里不 dropCard() —— 刚提交出来的结果卡片（尤其「订阅这本合集」）
+       还要留着让人看见；下一次提交开始时 cloudGo() 会自己清掉。 */
+    function nextOne() {
+      more = true;
+      go.textContent = "再提交一条";
+      go.disabled = false;
+      input.value = "";
+      err.textContent = "";
+      try { input.focus(); } catch (e) {}
     }
 
     function close() {
@@ -3768,6 +3797,9 @@
 
       go.disabled = true;
       err.textContent = "";
+      /* 上一次提交留下的结果卡片（预览 / 「订阅这本合集」）不能压在新的一次
+         提交下面 —— 那会让人以为这一条也属于那本合集。 */
+      dropCard();
       step.textContent = kind === "album" ? "正在提交订阅 …" : "正在提交 …";
       var task = inboxTask(kind, url);
       try {
@@ -3780,18 +3812,22 @@
       }
 
       step.textContent = "已提交，后台（GitHub Actions）正在处理，通常 1 分钟内完成 …";
-      go.textContent = "再提交一条";
       var got = await waitInbox(token, task.id, function (i) {
         step.textContent = "已提交，等待后台处理 …（" + (i + 1) + "）";
       });
       go.disabled = false;
 
       if (!got) {
+        /* 结果没等到，但待办已经提交了：照样清空，别留一个能再点一次的入口 */
+        nextOne();
         step.textContent = "后台还在处理。结果会写回待办队列，稍后重新打开这个面板就能看到"
           + "（保留最近 " + INBOX_KEEP + " 条）；线上页面大约 2-3 分钟后生效。";
         return;
       }
       if (got.status === "error") {
+        /* 失败要能原样重试：链接留在输入框里，按钮退回「提交」 */
+        more = false;
+        go.textContent = CLOUD ? "提交" : "解析";
         step.textContent = "";
         err.textContent = "后台处理失败：" + (got.error || "未知原因");
         return;
@@ -3803,6 +3839,7 @@
          一次点击就把这个目录接上，以后自动跟进。已订阅则什么也不加。 */
       if (kind === "article") cloudAlbumOffer(got, token);
       if (kind === "album") renderAlbums();
+      nextOne();
     }
 
     function open() {
@@ -3824,11 +3861,29 @@
     if (openBtn) openBtn.addEventListener("click", open);
 
     cancel.addEventListener("click", close);
+    /* 关闭面板只能由「按下并松开都落在遮罩空白处」触发。
+       之前只看 click 的 target：在链接框里按住鼠标拖选、松手落到对话框外的
+       遮罩上时，click 的 target 正是最外层 #wx（mousedown/mouseup 的最近公共
+       祖先），于是「选一段字」被当成「点了遮罩」，面板当场关掉。
+       解决办法不是禁用选择（那是正常操作），而是把按下时的落点也纳入判断。 */
+    var downOnMask = false;
+    box.addEventListener("pointerdown", function (e) {
+      downOnMask = e.target === box;
+    });
     box.addEventListener("click", function (e) {
-      if (e.target === box) close();
+      var hitMask = e.target === box && downOnMask;
+      downOnMask = false;
+      if (hitMask) close();
     });
     go.addEventListener("click", function () {
       var url = (input.value || "").trim();
+      /* 刚提交完、输入框是空的，说明目标就是「再贴一条」：清场 + 聚焦，
+         不要当成一次空提交去报「先贴一个文章链接」。 */
+      if (more) {
+        if (!url) { nextOne(); return; }
+        more = false;                 // 已经贴了新的，就当一次全新的提交
+        go.textContent = CLOUD ? "提交" : "解析";
+      }
       if (!url) {
         err.textContent = "先贴一个文章链接";
         return;
