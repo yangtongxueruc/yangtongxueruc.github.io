@@ -18,7 +18,7 @@
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 226,
+    "items": 227,
     "items_added": 0,
     "archive_max": 3000
   },
@@ -655,6 +655,17 @@
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
+    },
+    {
+      "title": "NeurIPS 2026：迈向金融市场的世界模型",
+      "url": "https://mp.weixin.qq.com/s/da6eh4BHDRNsSYws1mNnnw",
+      "date": "2026-12-08T11:30:00+08:00",
+      "summary": "论文来源：NeurIPS 2026 版本：arXiv:2610.09048v2 金融机器学习通常以收益率、波动率或流动性等特定目标训练模型，并根据预测表现评估其有效性。但一个擅长预测短期收益的模型，是否也能有效刻画股票之间的关联与共同风险暴",
+      "source": "wechat-manual",
+      "source_name": "狄奥尼索斯之歌",
+      "kind": "公众号",
+      "manual": true,
+      "mid": "2247485246"
     },
     {
       "title": "TNT-Likely/PanWatch",
@@ -2381,5 +2392,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "1e3e01b3ce70476c1a3a8514e8605109"
+  "signature": "edb1f70a1c06ae789cf06921c9792a60"
 }
