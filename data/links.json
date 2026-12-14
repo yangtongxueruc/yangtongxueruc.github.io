@@ -18,7 +18,7 @@
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 223,
+    "items": 224,
     "items_added": 0,
     "archive_max": 3000
   },
@@ -351,6 +351,17 @@
       "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
+    },
+    {
+      "title": "Optiver Al Lab: 神经网络回测与实盘一致性的技术挑战",
+      "url": "https://mp.weixin.qq.com/s/aWNBkZvcSjw2MvNpDfLCZg",
+      "date": "2026-12-12T17:30:39+08:00",
+      "summary": "随着机器学习和深度学习在量化交易中的应用不断深入，量化研究面临的挑战已经不再局限于如何寻找有效信号、训练更好的模型，也包括如何确保模型在研究、回测和实盘交易环境中保持一致。 Optiver AI Lab 负责人 John Zhu 分享了团队",
+      "source": "wechat-manual",
+      "source_name": "公众号",
+      "kind": "公众号",
+      "manual": true,
+      "mid": "2247484823"
     },
     {
       "title": "0xethanq/astra-quant-agent",
@@ -2348,5 +2359,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "b6ff8f8d977b71856e6f1de403ebf372"
+  "signature": "932666d81b0f061f25048ced2a6d3aa6"
 }
