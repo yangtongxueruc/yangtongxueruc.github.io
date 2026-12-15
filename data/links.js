@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-15T10:11:18+08:00",
-  "generated_at_human": "2026-12-15 10:11",
+  "generated_at": "2026-12-15T10:30:55+08:00",
+  "generated_at_human": "2026-12-15 10:30",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 233,
-    "items_added": 4,
+    "items": 235,
+    "items_added": 1,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1012,
+      "ms": 910,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 13358,
+      "ms": 255,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 585,
+      "ms": 632,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 618,
+      "ms": 626,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 639,
+      "ms": 505,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 984,
+      "ms": 1001,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1165,
+      "ms": 1011,
       "http": 200
     }
   ],
@@ -164,6 +164,16 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
+      "title": "Blave-TW/blave-agent",
+      "url": "https://github.com/Blave-TW/blave-agent",
+      "date": "2026-12-15T09:27:03+08:00",
+      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "wilsonfreitas/awesome-quant",
       "url": "https://github.com/wilsonfreitas/awesome-quant",
       "date": "2026-12-15T09:06:20+08:00",
@@ -188,6 +198,16 @@ window.SITE_FEED = {
       "url": "https://github.com/Senpi-ai/senpi-skills",
       "date": "2026-12-15T08:19:52+08:00",
       "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "bharinosha/portfolio-analysis",
+      "url": "https://github.com/bharinosha/portfolio-analysis",
+      "date": "2026-12-15T08:02:21+08:00",
+      "summary": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, M…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -222,6 +242,17 @@ window.SITE_FEED = {
       "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
+    },
+    {
+      "title": "Optiver：Marbles员工利润分享机制与高绩效文化",
+      "url": "https://mp.weixin.qq.com/s/CqU2_9HD8Q32ClNwarsm_A",
+      "date": "2026-12-14T23:51:08+08:00",
+      "summary": "在全球电子做市行业持续发展的背景下，除了 Jane Street、Hudson River Trading 和 Citadel Securities 等近年来快速扩张的交易公司，荷兰老牌做市商 Optiver 也在进一步拓展其业务版图。 e",
+      "source": "wechat-manual",
+      "source_name": "公众号",
+      "kind": "公众号",
+      "manual": true,
+      "mid": "2247484844"
     },
     {
       "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
@@ -260,16 +291,6 @@ window.SITE_FEED = {
       "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Blave-TW/blave-agent",
-      "url": "https://github.com/Blave-TW/blave-agent",
-      "date": "2026-12-14T16:08:21+08:00",
-      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -2453,5 +2474,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "92e501bf33f75e277eb8cd297a58da85"
+  "signature": "8878a5d7d51c16fc65ec007ea97f7a94"
 };
