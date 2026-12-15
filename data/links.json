@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T13:37:02+08:00",
-  "generated_at_human": "2026-12-15 13:37",
+  "generated_at": "2026-12-15T14:51:01+08:00",
+  "generated_at_human": "2026-12-15 14:51",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -18,8 +18,8 @@
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 237,
-    "items_added": 1,
+    "items": 239,
+    "items_added": 2,
     "archive_max": 3000
   },
   "sources": [
@@ -31,7 +31,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 889,
+      "ms": 1268,
       "http": 200
     },
     {
@@ -42,7 +42,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 253,
+      "ms": 391,
       "http": 200
     },
     {
@@ -53,7 +53,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 706,
+      "ms": 446,
       "http": 200
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 544,
+      "ms": 493,
       "http": 200
     },
     {
@@ -75,7 +75,7 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 383,
+      "ms": 202,
       "http": 200
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 951,
+      "ms": 1101,
       "http": 200
     },
     {
@@ -97,7 +97,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1093,
+      "ms": 1327,
       "http": 200
     }
   ],
@@ -133,10 +133,40 @@
       "family": "codeforces"
     },
     {
+      "title": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "date": "2026-12-15T14:49:00+08:00",
+      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "jackson-cmd/risk-aware-trading-agents",
+      "url": "https://github.com/jackson-cmd/risk-aware-trading-agents",
+      "date": "2026-12-15T14:36:44+08:00",
+      "summary": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "facioquo/stock-indicators-dotnet",
       "url": "https://github.com/facioquo/stock-indicators-dotnet",
       "date": "2026-12-15T13:36:16+08:00",
       "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ArturSepp/QuantInvestStrats",
+      "url": "https://github.com/ArturSepp/QuantInvestStrats",
+      "date": "2026-12-15T13:24:59+08:00",
+      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -345,14 +375,14 @@
       "family": "github"
     },
     {
-      "title": "ArturSepp/QuantInvestStrats",
-      "url": "https://github.com/ArturSepp/QuantInvestStrats",
-      "date": "2026-12-14T14:38:20+08:00",
-      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
+      "title": "Probabilistic mid-price forecasting with relative order book representations",
+      "url": "https://arxiv.org/abs/2612.21695v1",
+      "date": "2026-12-14T15:55:08+08:00",
+      "summary": "Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks. Existing workflows either leak unit mism",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
     },
     {
       "title": "komako-workshop/digital-oracle",
@@ -472,16 +502,6 @@
       "summary": "Docker image with IB Gateway/TWS and IBC",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "OpenByteInc/QuantDinger",
-      "url": "https://github.com/OpenByteInc/QuantDinger",
-      "date": "2026-12-12T19:47:38+08:00",
-      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -2494,5 +2514,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "44ee3025437a457cc63ada032e6a32fe"
+  "signature": "c35deba5ba21011f1c46ccdac73b41e9"
 }
