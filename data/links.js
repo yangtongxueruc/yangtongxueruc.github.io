@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-15T10:30:55+08:00",
-  "generated_at_human": "2026-12-15 10:30",
+  "generated_at": "2026-12-15T13:37:02+08:00",
+  "generated_at_human": "2026-12-15 13:37",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,7 +19,7 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 235,
+    "items": 237,
     "items_added": 1,
     "archive_max": 3000
   },
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 910,
+      "ms": 889,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 255,
+      "ms": 253,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 632,
+      "ms": 706,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 626,
+      "ms": 544,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 505,
+      "ms": 383,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1001,
+      "ms": 951,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1011,
+      "ms": 1093,
       "http": 200
     }
   ],
@@ -134,10 +134,20 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "Barca0412/Introduction-to-Quantitative-Finance",
-      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
-      "date": "2026-12-15T09:57:57+08:00",
-      "summary": "Open-source quant finance site by Hunan University FinTech Association, Quant Group: FinPaperRadar (daily AI-in-finance papers from arXiv, NBER and conferenc…",
+      "title": "facioquo/stock-indicators-dotnet",
+      "url": "https://github.com/facioquo/stock-indicators-dotnet",
+      "date": "2026-12-15T13:36:16+08:00",
+      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-15T13:22:30+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -146,12 +156,53 @@ window.SITE_FEED = {
     {
       "title": "Lumiwealth/lumibot",
       "url": "https://github.com/Lumiwealth/lumibot",
-      "date": "2026-12-15T09:39:41+08:00",
+      "date": "2026-12-15T12:55:07+08:00",
       "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
+    },
+    {
+      "title": "shy3130/tick-stock-panel",
+      "url": "https://github.com/shy3130/tick-stock-panel",
+      "date": "2026-12-15T12:54:23+08:00",
+      "summary": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Barca0412/Introduction-to-Quantitative-Finance",
+      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+      "date": "2026-12-15T11:37:35+08:00",
+      "summary": "Open-source quant finance site by Hunan University FinTech Association, Quant Group: FinPaperRadar (daily AI-in-finance papers from arXiv, NBER and conferenc…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "varsity-tech-product/quandora-plugins",
+      "url": "https://github.com/varsity-tech-product/quandora-plugins",
+      "date": "2026-12-15T11:02:45+08:00",
+      "summary": "Quandora plugin for AI agents: research global asset Factors, Strategies and Portfolios, run backtests, manage Simulations and analyze Live trading over MCP.…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "NeurIPS 2026：如何从有限数据中模拟未来市场走势？",
+      "url": "https://mp.weixin.qq.com/s/eBX1kHmr8IeJDWnaTzKrug",
+      "date": "2026-12-15T11:00:00+08:00",
+      "summary": "论文来源：NeurIPS 2026 版本：arXiv:2606.05138v2，2026 年 11 月修订 对于任一历史时点，金融市场只实现了一种后续走势；即使拥有八年的日频行情，也仅有约 2,000 个交易日的观测数据。如何从有限的历史样",
+      "source": "wechat-manual",
+      "source_name": "狄奥尼索斯之歌",
+      "kind": "公众号",
+      "manual": true,
+      "mid": "2247485484"
     },
     {
       "title": "FinHackCN/finhack",
@@ -335,16 +386,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-14T10:21:14+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "hazelthepoetry/metaid-file-system",
       "url": "https://github.com/hazelthepoetry/metaid-file-system",
       "date": "2026-12-14T08:14:04+08:00",
@@ -389,16 +430,6 @@ window.SITE_FEED = {
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "date": "2026-12-13T23:44:59+08:00",
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "shy3130/tick-stock-panel",
-      "url": "https://github.com/shy3130/tick-stock-panel",
-      "date": "2026-12-13T23:02:00+08:00",
-      "summary": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -586,16 +617,6 @@ window.SITE_FEED = {
       "source_name": "arXiv q-fin",
       "kind": "研究",
       "family": "arxiv-qfin"
-    },
-    {
-      "title": "facioquo/stock-indicators-dotnet",
-      "url": "https://github.com/facioquo/stock-indicators-dotnet",
-      "date": "2026-12-11T15:49:10+08:00",
-      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "现金流策略的进化之路",
@@ -2474,5 +2495,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "8878a5d7d51c16fc65ec007ea97f7a94"
+  "signature": "44ee3025437a457cc63ada032e6a32fe"
 };
