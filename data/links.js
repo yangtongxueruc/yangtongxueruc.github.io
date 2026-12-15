@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-14T17:00:43+08:00",
-  "generated_at_human": "2026-12-14 17:00",
+  "generated_at": "2026-12-15T10:11:18+08:00",
+  "generated_at_human": "2026-12-15 10:11",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 229,
-    "items_added": 2,
+    "items": 233,
+    "items_added": 4,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1123,
+      "ms": 1012,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 2387,
+      "ms": 13358,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 587,
+      "ms": 585,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 602,
+      "ms": 618,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 314,
+      "ms": 639,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1004,
+      "ms": 984,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1410,
+      "ms": 1165,
       "http": 200
     }
   ],
@@ -107,6 +107,16 @@ window.SITE_FEED = {
       "title": "Codeforces Round 1142 (Div. 3)",
       "url": "https://codeforces.com/contest/2298",
       "date": "2026-12-22T22:35:00+08:00",
+      "summary": "",
+      "source": "codeforces",
+      "source_name": "Codeforces",
+      "kind": "算法竞赛",
+      "family": "codeforces"
+    },
+    {
+      "title": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contest/2299",
+      "date": "2026-12-20T17:05:00+08:00",
       "summary": "",
       "source": "codeforces",
       "source_name": "Codeforces",
@@ -124,6 +134,96 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "Barca0412/Introduction-to-Quantitative-Finance",
+      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+      "date": "2026-12-15T09:57:57+08:00",
+      "summary": "Open-source quant finance site by Hunan University FinTech Association, Quant Group: FinPaperRadar (daily AI-in-finance papers from arXiv, NBER and conferenc…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Lumiwealth/lumibot",
+      "url": "https://github.com/Lumiwealth/lumibot",
+      "date": "2026-12-15T09:39:41+08:00",
+      "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "FinHackCN/finhack",
+      "url": "https://github.com/FinHackCN/finhack",
+      "date": "2026-12-15T09:29:46+08:00",
+      "summary": "FinHack®，一个易于拓展的量化金融框架，它在当前版本中集成了数据采集、因子计算、因子挖掘、因子分析、机器学习、策略编写、量化回测、实盘接入等全流程的量化投研工作。",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "wilsonfreitas/awesome-quant",
+      "url": "https://github.com/wilsonfreitas/awesome-quant",
+      "date": "2026-12-15T09:06:20+08:00",
+      "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "rolling-panda-san/notebooks",
+      "url": "https://github.com/rolling-panda-san/notebooks",
+      "date": "2026-12-15T08:38:58+08:00",
+      "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Senpi-ai/senpi-skills",
+      "url": "https://github.com/Senpi-ai/senpi-skills",
+      "date": "2026-12-15T08:19:52+08:00",
+      "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "rootSunc/CNEquity",
+      "url": "https://github.com/rootSunc/CNEquity",
+      "date": "2026-12-15T06:40:27+08:00",
+      "summary": "开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "londonstrategicedge/lse-terminal",
+      "url": "https://github.com/londonstrategicedge/lse-terminal",
+      "date": "2026-12-15T03:28:13+08:00",
+      "summary": "Free, open source trading terminal. Agentic IDE for Python strategies and backtests. LSE market data integrated; connects to other data providers and brokers.",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "kadoa-org/quant-jobs",
+      "url": "https://github.com/kadoa-org/quant-jobs",
+      "date": "2026-12-15T02:04:41+08:00",
+      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
       "url": "https://codeforces.com/contest/2293",
       "date": "2026-12-14T22:35:00+08:00",
@@ -132,6 +232,16 @@ window.SITE_FEED = {
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
+    },
+    {
+      "title": "Bryan Kelly  & Dacheng Xiu 新作 | 预期收益与大语言模型",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247495065&idx=1&sn=17da712745ec11900ce0b12eca007127&chksm=ce7d8a87f90a0391ec292ca970158989167161d08a08f0dd17ddd2df28c8511e3d5e20073c81#rd",
+      "date": "2026-12-14T17:56:46+08:00",
+      "summary": "",
+      "source": "wechat-19884288",
+      "source_name": "QuantML · 论文",
+      "kind": "公众号",
+      "family": "wechat-19884288"
     },
     {
       "title": "man-group/ArcticDB",
@@ -194,16 +304,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "FinHackCN/finhack",
-      "url": "https://github.com/FinHackCN/finhack",
-      "date": "2026-12-14T13:53:43+08:00",
-      "summary": "FinHack®，一个易于拓展的量化金融框架，它在当前版本中集成了数据采集、因子计算、因子挖掘、因子分析、机器学习、策略编写、量化回测、实盘接入等全流程的量化投研工作。",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "qusong0627/QuantMind",
       "url": "https://github.com/qusong0627/QuantMind",
       "date": "2026-12-14T13:46:52+08:00",
@@ -224,50 +324,10 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "wilsonfreitas/awesome-quant",
-      "url": "https://github.com/wilsonfreitas/awesome-quant",
-      "date": "2026-12-14T09:09:50+08:00",
-      "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "rolling-panda-san/notebooks",
-      "url": "https://github.com/rolling-panda-san/notebooks",
-      "date": "2026-12-14T08:47:12+08:00",
-      "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "hazelthepoetry/metaid-file-system",
       "url": "https://github.com/hazelthepoetry/metaid-file-system",
       "date": "2026-12-14T08:14:04+08:00",
       "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Lumiwealth/lumibot",
-      "url": "https://github.com/Lumiwealth/lumibot",
-      "date": "2026-12-14T08:07:43+08:00",
-      "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "rootSunc/CNEquity",
-      "url": "https://github.com/rootSunc/CNEquity",
-      "date": "2026-12-14T06:15:44+08:00",
-      "summary": "开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -334,16 +394,6 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "Barca0412/Introduction-to-Quantitative-Finance",
-      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
-      "date": "2026-12-13T12:47:34+08:00",
-      "summary": "Open-source quant finance site by Hunan University FinTech Association, Quant Group: FinPaperRadar (daily AI-in-finance papers from arXiv, NBER and conferenc…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "Hithink-Tech-Org/ThsFund-Skill",
       "url": "https://github.com/Hithink-Tech-Org/ThsFund-Skill",
       "date": "2026-12-13T12:40:00+08:00",
@@ -371,16 +421,6 @@ window.SITE_FEED = {
       "summary": "Docker image with IB Gateway/TWS and IBC",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Senpi-ai/senpi-skills",
-      "url": "https://github.com/Senpi-ai/senpi-skills",
-      "date": "2026-12-13T04:31:20+08:00",
-      "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -436,6 +476,16 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
+      "title": "Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation",
+      "url": "https://arxiv.org/abs/2612.19711v1",
+      "date": "2026-12-12T14:55:08+08:00",
+      "summary": "A limit order book simulator may need to support new order sizes after its no-action dynamics have been calibrated. We introduce Passive-Action Residual Flow Matching (PAR-FM), which generates a stoch",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
+    },
+    {
       "title": "Jane Street 最新技术布局，组建ML Compilers新团队",
       "url": "https://mp.weixin.qq.com/s/MeloZo-dgP0yvUR0H1nbEw",
       "date": "2026-12-12T14:25:05+08:00",
@@ -457,22 +507,22 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
+      "title": "The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact",
+      "url": "https://arxiv.org/abs/2612.19340v1",
+      "date": "2026-12-12T04:07:22+08:00",
+      "summary": "An informed trader earns its information rent only if it understands how its own orders move the price. In Kyle (1985) that impact exists because the market maker reads order flow as a signal. We plac",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
+    },
+    {
       "title": "coding-kitties/investing-algorithm-framework",
       "url": "https://github.com/coding-kitties/investing-algorithm-framework",
       "date": "2026-12-12T03:31:50+08:00",
       "summary": "Framework for quantitative trading. Complete framework for development, backtesting, and deploying automated trading algorithms and trading bots.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "kadoa-org/quant-jobs",
-      "url": "https://github.com/kadoa-org/quant-jobs",
-      "date": "2026-12-12T00:57:34+08:00",
-      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -1464,16 +1514,6 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     },
     {
-      "title": "londonstrategicedge/lse-terminal",
-      "url": "https://github.com/londonstrategicedge/lse-terminal",
-      "date": "2026-11-20T00:59:23+08:00",
-      "summary": "Free, open source trading terminal. Agentic IDE for Python strategies and backtests. LSE market data integrated; connects to other data providers and brokers.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "Trading Before a Committed Rebalance",
       "url": "https://arxiv.org/abs/2611.25762v1",
       "date": "2026-11-19T17:02:34+08:00",
@@ -2413,5 +2453,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "689362e4571db99e073a375c898dc1e9"
+  "signature": "92e501bf33f75e277eb8cd297a58da85"
 };
