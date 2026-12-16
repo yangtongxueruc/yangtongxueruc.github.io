@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-16T11:14:56+08:00",
-  "generated_at_human": "2026-12-16 11:14",
+  "generated_at": "2026-12-16T22:38:12+08:00",
+  "generated_at_human": "2026-12-16 22:38",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 244,
-    "items_added": 0,
+    "items": 245,
+    "items_added": 1,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1150,
+      "ms": 1200,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 236,
+      "ms": 283,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 473,
+      "ms": 681,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 396,
+      "ms": 667,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 247,
+      "ms": 386,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1294,
+      "ms": 1226,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1218,
+      "ms": 1108,
       "http": 200
     }
   ],
@@ -114,7 +114,7 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "Codeforces Round (Div. 2)",
+      "title": "Codeforces Round 1144 (Div. 2)",
       "url": "https://codeforces.com/contest/2300",
       "date": "2026-12-26T22:35:00+08:00",
       "summary": "",
@@ -124,7 +124,7 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "Codeforces Round (Div. 3)",
+      "title": "Codeforces Round 1143 (Div. 3)",
       "url": "https://codeforces.com/contest/2305",
       "date": "2026-12-24T22:35:00+08:00",
       "summary": "",
@@ -144,7 +144,7 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "Codeforces Round (Div. 1)",
+      "title": "Codeforces Round 1142 (Div. 1)",
       "url": "https://codeforces.com/contest/2302",
       "date": "2026-12-22T22:35:00+08:00",
       "summary": "",
@@ -154,7 +154,7 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "Codeforces Round (Div. 2)",
+      "title": "Codeforces Round 1142 (Div. 2)",
       "url": "https://codeforces.com/contest/2303",
       "date": "2026-12-22T22:35:00+08:00",
       "summary": "",
@@ -174,6 +174,86 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-12-16T22:36:45+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "FinHackCN/finhack",
+      "url": "https://github.com/FinHackCN/finhack",
+      "date": "2026-12-16T22:33:31+08:00",
+      "summary": "FinHack®，一个易于拓展的量化金融框架，它在当前版本中集成了数据采集、因子计算、因子挖掘、因子分析、机器学习、策略编写、量化回测、实盘接入等全流程的量化投研工作。",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-16T22:32:30+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "date": "2026-12-16T22:21:21+08:00",
+      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "date": "2026-12-16T22:07:34+08:00",
+      "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "akfamily/akquant",
+      "url": "https://github.com/akfamily/akquant",
+      "date": "2026-12-16T20:27:22+08:00",
+      "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "大模型读了15万篇财经新闻，开盘再买还来得及吗",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247495070&idx=1&sn=be8a1a1becd5d8a7321aaf5fc7543c23&chksm=ce7d8a80f90a0396bcd5faaeb49c67bd518922cc1e88f321f50f444d0ad03154f608e61a8d5a#rd",
+      "date": "2026-12-16T19:53:24+08:00",
+      "summary": "",
+      "source": "wechat-19884288",
+      "source_name": "QuantML · 论文",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
+      "title": "TNT-Likely/PanWatch",
+      "url": "https://github.com/TNT-Likely/PanWatch",
+      "date": "2026-12-16T19:01:48+08:00",
+      "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "Hithink-Tech-Org/ThsFund-Skill",
       "url": "https://github.com/Hithink-Tech-Org/ThsFund-Skill",
       "date": "2026-12-16T11:12:49+08:00",
@@ -188,16 +268,6 @@ window.SITE_FEED = {
       "url": "https://github.com/komako-workshop/digital-oracle",
       "date": "2026-12-16T10:13:57+08:00",
       "summary": "Don't read news. Read market prices. Open-source macro & real-world price atlas + zero-dep MCP server for AI agents — 34 keyless live feeds (Polymarket, Kals…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-16T10:10:13+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -254,16 +324,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "TNT-Likely/PanWatch",
-      "url": "https://github.com/TNT-Likely/PanWatch",
-      "date": "2026-12-16T08:10:49+08:00",
-      "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "ZhuLinsen/alphasift",
       "url": "https://github.com/ZhuLinsen/alphasift",
       "date": "2026-12-16T06:36:41+08:00",
@@ -284,16 +344,6 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "OpenByteInc/QuantDinger",
-      "url": "https://github.com/OpenByteInc/QuantDinger",
-      "date": "2026-12-15T15:07:01+08:00",
-      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "facioquo/stock-indicators-dotnet",
       "url": "https://github.com/facioquo/stock-indicators-dotnet",
       "date": "2026-12-15T15:01:10+08:00",
@@ -310,16 +360,6 @@ window.SITE_FEED = {
       "summary": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "akfamily/akquant",
-      "url": "https://github.com/akfamily/akquant",
-      "date": "2026-12-15T13:52:12+08:00",
-      "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -383,16 +423,6 @@ window.SITE_FEED = {
       "kind": "公众号",
       "manual": true,
       "mid": "2247485484"
-    },
-    {
-      "title": "FinHackCN/finhack",
-      "url": "https://github.com/FinHackCN/finhack",
-      "date": "2026-12-15T09:29:46+08:00",
-      "summary": "FinHack®，一个易于拓展的量化金融框架，它在当前版本中集成了数据采集、因子计算、因子挖掘、因子分析、机器学习、策略编写、量化回测、实盘接入等全流程的量化投研工作。",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "bharinosha/portfolio-analysis",
@@ -466,16 +496,6 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     },
     {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-14T16:59:05+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "date": "2026-12-14T16:28:00+08:00",
@@ -542,16 +562,6 @@ window.SITE_FEED = {
       "summary": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ZhuLinsen/daily_stock_analysis",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "date": "2026-12-13T23:44:59+08:00",
-      "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -2565,5 +2575,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "b51f76aac032459d7c4343d24dec1214"
+  "signature": "f17af45ae5407636711cbdc51474bed2"
 };
