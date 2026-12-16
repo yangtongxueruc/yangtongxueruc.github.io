@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-16T10:10:19+08:00",
-  "generated_at_human": "2026-12-16 10:10",
+  "generated_at": "2026-12-16T11:00:13+08:00",
+  "generated_at_human": "2026-12-16 11:00",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -20,7 +20,7 @@ window.SITE_FEED = {
     "sources_failed": 0,
     "failed_sources": [],
     "items": 244,
-    "items_added": 5,
+    "items_added": 0,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 937,
+      "ms": 1155,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 329,
+      "ms": 138,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 590,
+      "ms": 458,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 575,
+      "ms": 469,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 333,
+      "ms": 339,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 774,
+      "ms": 1034,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1109,
+      "ms": 1117,
       "http": 200
     }
   ],
@@ -174,20 +174,20 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-16T10:10:13+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "title": "komako-workshop/digital-oracle",
+      "url": "https://github.com/komako-workshop/digital-oracle",
+      "date": "2026-12-16T10:13:57+08:00",
+      "summary": "Don't read news. Read market prices. Open-source macro & real-world price atlas + zero-dep MCP server for AI agents — 34 keyless live feeds (Polymarket, Kals…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
     {
-      "title": "komako-workshop/digital-oracle",
-      "url": "https://github.com/komako-workshop/digital-oracle",
-      "date": "2026-12-16T10:06:19+08:00",
-      "summary": "Don't read news. Read market prices. Open-source prediction market & macro forecasting AI agent skill for Claude Code, Cursor & OpenClaw — 24 live zero-API-k…",
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-16T10:10:13+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -2565,5 +2565,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "514071e356fa7bb0362da2c6dad7bdd4"
+  "signature": "a2caed04b578eb9b4b1d65a9df4c70b0"
 };
