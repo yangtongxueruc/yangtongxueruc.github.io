@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-16T11:00:13+08:00",
-  "generated_at_human": "2026-12-16 11:00",
+  "generated_at": "2026-12-16T11:14:56+08:00",
+  "generated_at_human": "2026-12-16 11:14",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1155,
+      "ms": 1150,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 138,
+      "ms": 236,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 458,
+      "ms": 473,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 469,
+      "ms": 396,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 339,
+      "ms": 247,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1034,
+      "ms": 1294,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1117,
+      "ms": 1218,
       "http": 200
     }
   ],
@@ -172,6 +172,16 @@ window.SITE_FEED = {
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
+    },
+    {
+      "title": "Hithink-Tech-Org/ThsFund-Skill",
+      "url": "https://github.com/Hithink-Tech-Org/ThsFund-Skill",
+      "date": "2026-12-16T11:12:49+08:00",
+      "summary": "同花顺爱基金交易Skill",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
     },
     {
       "title": "komako-workshop/digital-oracle",
@@ -554,16 +564,6 @@ window.SITE_FEED = {
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
-    },
-    {
-      "title": "Hithink-Tech-Org/ThsFund-Skill",
-      "url": "https://github.com/Hithink-Tech-Org/ThsFund-Skill",
-      "date": "2026-12-13T12:40:00+08:00",
-      "summary": "同花顺爱基金交易Skill",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "Optiver × Anthropic：如何将 Claude Code 引入交易系统开发？",
@@ -2565,5 +2565,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "a2caed04b578eb9b4b1d65a9df4c70b0"
+  "signature": "b51f76aac032459d7c4343d24dec1214"
 };
