@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T23:52:00+08:00",
-  "generated_at_human": "2026-12-18 23:52",
+  "generated_at": "2026-12-19T03:19:25+08:00",
+  "generated_at_human": "2026-12-19 03:19",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,7 +19,7 @@
     "sources_failed": 0,
     "failed_sources": [],
     "items": 255,
-    "items_added": 2,
+    "items_added": 0,
     "archive_max": 3000
   },
   "sources": [
@@ -31,7 +31,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1163,
+      "ms": 1374,
       "http": 200
     },
     {
@@ -42,7 +42,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 366,
+      "ms": 181,
       "http": 200
     },
     {
@@ -53,7 +53,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 542,
+      "ms": 619,
       "http": 200
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 592,
+      "ms": 467,
       "http": 200
     },
     {
@@ -75,7 +75,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 236,
+      "ms": 280,
       "http": 200
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1141,
+      "ms": 1185,
       "http": 200
     },
     {
@@ -97,7 +97,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1235,
+      "ms": 1402,
       "http": 200
     }
   ],
@@ -193,10 +193,40 @@
       "family": "codeforces"
     },
     {
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "date": "2026-12-19T03:06:34+08:00",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "TNT-Likely/PanWatch",
+      "url": "https://github.com/TNT-Likely/PanWatch",
+      "date": "2026-12-19T03:05:54+08:00",
+      "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-18T23:51:30+08:00",
+      "date": "2026-12-19T03:00:18+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "banbox/banbot",
+      "url": "https://github.com/banbox/banbot",
+      "date": "2026-12-19T02:54:39+08:00",
+      "summary": "a high-performance, easy-to-use, multi-symbol, multi-strategy, multi-period, multi-account event-driven trading bot",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -205,10 +235,50 @@
     {
       "title": "AlphaPilotHQ/apilot",
       "url": "https://github.com/AlphaPilotHQ/apilot",
-      "date": "2026-12-18T23:42:29+08:00",
+      "date": "2026-12-19T02:08:10+08:00",
       "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-12-19T01:22:46+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "kadoa-org/quant-jobs",
+      "url": "https://github.com/kadoa-org/quant-jobs",
+      "date": "2026-12-19T00:59:07+08:00",
+      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-19T00:31:42+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "StockSharp/StockSharp",
+      "url": "https://github.com/StockSharp/StockSharp",
+      "date": "2026-12-19T00:21:39+08:00",
+      "summary": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -253,36 +323,6 @@
       "family": "github"
     },
     {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-18T23:04:39+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "StockSharp/StockSharp",
-      "url": "https://github.com/StockSharp/StockSharp",
-      "date": "2026-12-18T22:46:14+08:00",
-      "summary": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "date": "2026-12-18T22:15:49+08:00",
-      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "date": "2026-12-18T21:57:03+08:00",
@@ -297,16 +337,6 @@
       "url": "https://github.com/ZhuLinsen/alphasift",
       "date": "2026-12-18T18:41:40+08:00",
       "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-18T18:06:40+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -433,16 +463,6 @@
       "family": "github"
     },
     {
-      "title": "kadoa-org/quant-jobs",
-      "url": "https://github.com/kadoa-org/quant-jobs",
-      "date": "2026-12-18T05:30:46+08:00",
-      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "0xArchiveIO/0xarchive-quant",
       "url": "https://github.com/0xArchiveIO/0xarchive-quant",
       "date": "2026-12-18T05:15:14+08:00",
@@ -499,16 +519,6 @@
       "summary": "A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "TNT-Likely/PanWatch",
-      "url": "https://github.com/TNT-Likely/PanWatch",
-      "date": "2026-12-17T23:40:31+08:00",
-      "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -1162,16 +1172,6 @@
       "source_name": "arXiv q-fin",
       "kind": "研究",
       "family": "arxiv-qfin"
-    },
-    {
-      "title": "banbox/banbot",
-      "url": "https://github.com/banbox/banbot",
-      "date": "2026-12-06T22:46:28+08:00",
-      "summary": "a high-performance, easy-to-use, multi-symbol, multi-strategy, multi-period, multi-account event-driven trading bot",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "BijectiveLabs/bitra",
@@ -2675,5 +2675,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "523652e6af6fee7d883b72c108230b7e"
+  "signature": "ee1076980fc2c3a4fe642a3cbb3c85c6"
 }
