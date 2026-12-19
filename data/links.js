@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-19T21:24:20+08:00",
-  "generated_at_human": "2026-12-19 21:24",
+  "generated_at": "2026-12-19T22:43:45+08:00",
+  "generated_at_human": "2026-12-19 22:43",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1031,
+      "ms": 1117,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 190,
+      "ms": 237,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 485,
+      "ms": 409,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 491,
+      "ms": 419,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 221,
+      "ms": 229,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1117,
+      "ms": 1138,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1117,
+      "ms": 1144,
       "http": 200
     }
   ],
@@ -194,9 +194,29 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "date": "2026-12-19T22:27:57+08:00",
+      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-12-19T22:14:20+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "jangviktor-web/NiuCap",
       "url": "https://github.com/jangviktor-web/NiuCap",
-      "date": "2026-12-19T20:49:06+08:00",
+      "date": "2026-12-19T22:04:32+08:00",
       "summary": "牛来选股面板 Niucap（国家队ETF资金监控）：本地自托管的 A 股量化看盘面板，覆盖选股、择时与复盘全流程。内置小白选股、25+ 策略选股、条件选股、实时行情（约3分钟自动刷新）、连板梯队、情绪周期、题材雷达、龙虎榜后验、双源快讯情绪分析、策略回测（T+1 真实约束/夏普/最大回撤/卡玛/网格防过拟合）、虚…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
@@ -228,16 +248,6 @@ window.SITE_FEED = {
       "url": "https://github.com/StockSharp/StockSharp",
       "date": "2026-12-19T20:08:54+08:00",
       "summary": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-19T20:07:19+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -440,16 +450,6 @@ window.SITE_FEED = {
       "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "OpenByteInc/QuantDinger",
-      "url": "https://github.com/OpenByteInc/QuantDinger",
-      "date": "2026-12-18T23:35:20+08:00",
-      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -2686,5 +2686,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "4bd411a301cfa1dd3c67111e42c968f4"
+  "signature": "f2e999d442b9a25c50a856f44a5beb83"
 };
