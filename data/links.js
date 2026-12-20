@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-20T10:00:16+08:00",
-  "generated_at_human": "2026-12-20 10:00",
+  "generated_at": "2026-12-20T15:08:18+08:00",
+  "generated_at_human": "2026-12-20 15:08",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1136,
+      "ms": 908,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 2147,
+      "ms": 210,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 644,
+      "ms": 474,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 578,
+      "ms": 490,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 417,
+      "ms": 286,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1031,
+      "ms": 1002,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1071,
+      "ms": 1057,
       "http": 200
     }
   ],
@@ -194,9 +194,49 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "ArturSepp/QuantInvestStrats",
+      "url": "https://github.com/ArturSepp/QuantInvestStrats",
+      "date": "2026-12-20T14:00:31+08:00",
+      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "shy3130/tick-stock-panel",
+      "url": "https://github.com/shy3130/tick-stock-panel",
+      "date": "2026-12-20T13:40:50+08:00",
+      "summary": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "banbox/banbot",
+      "url": "https://github.com/banbox/banbot",
+      "date": "2026-12-20T13:34:00+08:00",
+      "summary": "a high-performance, easy-to-use, multi-symbol, multi-strategy, multi-period, multi-account event-driven trading bot",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Barca0412/Introduction-to-Quantitative-Finance",
+      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+      "date": "2026-12-20T11:38:50+08:00",
+      "summary": "Open-source quant finance site by Hunan University FinTech Association, Quant Group: FinPaperRadar (daily AI-in-finance papers from arXiv, NBER and conferenc…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "TNT-Likely/PanWatch",
       "url": "https://github.com/TNT-Likely/PanWatch",
-      "date": "2026-12-20T09:53:49+08:00",
+      "date": "2026-12-20T10:35:25+08:00",
       "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
@@ -210,6 +250,36 @@ window.SITE_FEED = {
       "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "BijectiveLabs/bitra",
+      "url": "https://github.com/BijectiveLabs/bitra",
+      "date": "2026-12-20T09:13:14+08:00",
+      "summary": "Autonomous trading agents with deterministic execution. The agents propose, the system decides.",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-20T09:13:11+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "wilsonfreitas/awesome-quant",
+      "url": "https://github.com/wilsonfreitas/awesome-quant",
+      "date": "2026-12-20T09:02:19+08:00",
+      "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -314,16 +384,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "ArturSepp/QuantInvestStrats",
-      "url": "https://github.com/ArturSepp/QuantInvestStrats",
-      "date": "2026-12-20T04:02:10+08:00",
-      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "FinancePy-Org/FinancePy",
       "url": "https://github.com/FinancePy-Org/FinancePy",
       "date": "2026-12-20T02:28:06+08:00",
@@ -344,16 +404,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "shy3130/tick-stock-panel",
-      "url": "https://github.com/shy3130/tick-stock-panel",
-      "date": "2026-12-19T23:44:21+08:00",
-      "summary": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "jangviktor-web/NiuCap",
       "url": "https://github.com/jangviktor-web/NiuCap",
       "date": "2026-12-19T22:04:32+08:00",
@@ -364,30 +414,10 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-19T20:37:34+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "StockSharp/StockSharp",
       "url": "https://github.com/StockSharp/StockSharp",
       "date": "2026-12-19T20:08:54+08:00",
       "summary": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "banbox/banbot",
-      "url": "https://github.com/banbox/banbot",
-      "date": "2026-12-19T19:23:30+08:00",
-      "summary": "a high-performance, easy-to-use, multi-symbol, multi-strategy, multi-period, multi-account event-driven trading bot",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -414,16 +444,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "Barca0412/Introduction-to-Quantitative-Finance",
-      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
-      "date": "2026-12-19T16:00:54+08:00",
-      "summary": "Open-source quant finance site by Hunan University FinTech Association, Quant Group: FinPaperRadar (daily AI-in-finance papers from arXiv, NBER and conferenc…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "AllenPan-Git/SimpleQuant",
       "url": "https://github.com/AllenPan-Git/SimpleQuant",
       "date": "2026-12-19T14:06:50+08:00",
@@ -440,16 +460,6 @@ window.SITE_FEED = {
       "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "wilsonfreitas/awesome-quant",
-      "url": "https://github.com/wilsonfreitas/awesome-quant",
-      "date": "2026-12-19T09:02:07+08:00",
-      "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -1193,16 +1203,6 @@ window.SITE_FEED = {
       "source_name": "arXiv q-fin",
       "kind": "研究",
       "family": "arxiv-qfin"
-    },
-    {
-      "title": "BijectiveLabs/bitra",
-      "url": "https://github.com/BijectiveLabs/bitra",
-      "date": "2026-12-06T14:25:19+08:00",
-      "summary": "Autonomous trading agents with deterministic execution. The agents propose, the system decides.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "NeurIPS 2026：没有未来信息，LLM 如何预测股票收益？",
@@ -2686,5 +2686,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "d94f6511ebbb7a70e97a551599a06c48"
+  "signature": "bf05e0266163d2e7e0ebe357b742fb7e"
 };
