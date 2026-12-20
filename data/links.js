@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-20T09:29:12+08:00",
-  "generated_at_human": "2026-12-20 09:29",
+  "generated_at": "2026-12-20T10:00:16+08:00",
+  "generated_at_human": "2026-12-20 10:00",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 844,
+      "ms": 1136,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 172,
+      "ms": 2147,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 581,
+      "ms": 644,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 557,
+      "ms": 578,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 321,
+      "ms": 417,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 999,
+      "ms": 1031,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 983,
+      "ms": 1071,
       "http": 200
     }
   ],
@@ -194,6 +194,26 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "TNT-Likely/PanWatch",
+      "url": "https://github.com/TNT-Likely/PanWatch",
+      "date": "2026-12-20T09:53:49+08:00",
+      "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-20T09:29:27+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "Lumiwealth/lumibot",
       "url": "https://github.com/Lumiwealth/lumibot",
       "date": "2026-12-20T08:55:07+08:00",
@@ -204,22 +224,22 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "TNT-Likely/PanWatch",
-      "url": "https://github.com/TNT-Likely/PanWatch",
-      "date": "2026-12-20T08:40:21+08:00",
-      "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "0xArchiveIO/0xarchive-quant",
       "url": "https://github.com/0xArchiveIO/0xarchive-quant",
       "date": "2026-12-20T08:36:21+08:00",
       "summary": "Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed …",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "rolling-panda-san/notebooks",
+      "url": "https://github.com/rolling-panda-san/notebooks",
+      "date": "2026-12-20T08:34:10+08:00",
+      "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -260,16 +280,6 @@ window.SITE_FEED = {
       "summary": "Transparent and Efficient Financial Analysis",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-20T06:37:00+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -438,16 +448,6 @@ window.SITE_FEED = {
       "url": "https://github.com/wilsonfreitas/awesome-quant",
       "date": "2026-12-19T09:02:07+08:00",
       "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "rolling-panda-san/notebooks",
-      "url": "https://github.com/rolling-panda-san/notebooks",
-      "date": "2026-12-19T08:34:23+08:00",
-      "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -2686,5 +2686,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "2b75b8d547ef184ef1c3d2c8a1ec8522"
+  "signature": "d94f6511ebbb7a70e97a551599a06c48"
 };
