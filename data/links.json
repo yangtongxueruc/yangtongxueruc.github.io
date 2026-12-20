@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T21:50:10+08:00",
-  "generated_at_human": "2026-12-20 21:50",
+  "generated_at": "2026-12-20T23:20:26+08:00",
+  "generated_at_human": "2026-12-20 23:20",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -31,7 +31,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1173,
+      "ms": 1162,
       "http": 200
     },
     {
@@ -42,7 +42,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 285,
+      "ms": 176,
       "http": 200
     },
     {
@@ -53,7 +53,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 493,
+      "ms": 496,
       "http": 200
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 433,
+      "ms": 472,
       "http": 200
     },
     {
@@ -75,7 +75,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 288,
+      "ms": 217,
       "http": 200
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1194,
+      "ms": 1166,
       "http": 200
     },
     {
@@ -97,7 +97,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1115,
+      "ms": 1195,
       "http": 200
     }
   ],
@@ -183,19 +183,9 @@
       "family": "codeforces"
     },
     {
-      "title": "banbox/banbot",
-      "url": "https://github.com/banbox/banbot",
-      "date": "2026-12-20T21:45:26+08:00",
-      "summary": "a high-performance, easy-to-use, multi-symbol, multi-strategy, multi-period, multi-account event-driven trading bot",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "date": "2026-12-20T21:44:28+08:00",
+      "date": "2026-12-20T23:09:32+08:00",
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
@@ -203,9 +193,49 @@
       "family": "github"
     },
     {
+      "title": "banbox/banbot",
+      "url": "https://github.com/banbox/banbot",
+      "date": "2026-12-20T22:41:24+08:00",
+      "summary": "a high-performance, easy-to-use, multi-symbol, multi-strategy, multi-period, multi-account event-driven trading bot",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "date": "2026-12-20T22:39:46+08:00",
+      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ZhuLinsen/alphasift",
+      "url": "https://github.com/ZhuLinsen/alphasift",
+      "date": "2026-12-20T22:39:34+08:00",
+      "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "TNT-Likely/PanWatch",
+      "url": "https://github.com/TNT-Likely/PanWatch",
+      "date": "2026-12-20T22:26:24+08:00",
+      "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-20T21:03:02+08:00",
+      "date": "2026-12-20T22:00:52+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
@@ -217,16 +247,6 @@
       "url": "https://github.com/BYTEX-TRADE/bytex",
       "date": "2026-12-20T20:56:16+08:00",
       "summary": "Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchanged in backtest, paper and live trading, deterministic, with fixed-p…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "OpenByteInc/QuantDinger",
-      "url": "https://github.com/OpenByteInc/QuantDinger",
-      "date": "2026-12-20T20:54:39+08:00",
-      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -309,16 +329,6 @@
       "summary": "Open-source quant finance site by Hunan University FinTech Association, Quant Group: FinPaperRadar (daily AI-in-finance papers from arXiv, NBER and conferenc…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "TNT-Likely/PanWatch",
-      "url": "https://github.com/TNT-Likely/PanWatch",
-      "date": "2026-12-20T10:35:25+08:00",
-      "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -467,16 +477,6 @@
       "url": "https://github.com/Blave-TW/blave-agent",
       "date": "2026-12-19T10:00:36+08:00",
       "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ZhuLinsen/alphasift",
-      "url": "https://github.com/ZhuLinsen/alphasift",
-      "date": "2026-12-19T06:34:48+08:00",
-      "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -2695,5 +2695,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "b7bde355568261031cd6f9a2764f9be3"
+  "signature": "db4a28d7afadbd402242610a50ee9ca8"
 }
