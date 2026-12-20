@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-21T01:59:04+08:00",
-  "generated_at_human": "2026-12-21 01:59",
+  "generated_at": "2026-12-21T04:11:17+08:00",
+  "generated_at_human": "2026-12-21 04:11",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1647,
+      "ms": 1265,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 201,
+      "ms": 244,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 446,
+      "ms": 571,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 394,
+      "ms": 571,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 224,
+      "ms": 299,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1342,
+      "ms": 1196,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1558,
+      "ms": 1087,
       "http": 200
     }
   ],
@@ -184,19 +184,9 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "Senpi-ai/senpi-skills",
-      "url": "https://github.com/Senpi-ai/senpi-skills",
-      "date": "2026-12-21T01:39:47+08:00",
-      "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "date": "2026-12-21T01:30:46+08:00",
+      "date": "2026-12-21T04:06:14+08:00",
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
@@ -206,8 +196,48 @@ window.SITE_FEED = {
     {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-21T00:46:08+08:00",
+      "date": "2026-12-21T04:02:44+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Senpi-ai/senpi-skills",
+      "url": "https://github.com/Senpi-ai/senpi-skills",
+      "date": "2026-12-21T03:31:24+08:00",
+      "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ArturSepp/QuantInvestStrats",
+      "url": "https://github.com/ArturSepp/QuantInvestStrats",
+      "date": "2026-12-21T03:21:18+08:00",
+      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-21T01:59:27+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "FinHackCN/finhack",
+      "url": "https://github.com/FinHackCN/finhack",
+      "date": "2026-12-21T01:54:54+08:00",
+      "summary": "FinHack®，一个易于拓展的量化金融框架，它在当前版本中集成了数据采集、因子计算、因子挖掘、因子分析、机器学习、策略编写、量化回测、实盘接入等全流程的量化投研工作。",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -348,26 +378,6 @@ window.SITE_FEED = {
       "url": "https://github.com/man-group/ArcticDB",
       "date": "2026-12-20T15:32:18+08:00",
       "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-20T15:11:46+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ArturSepp/QuantInvestStrats",
-      "url": "https://github.com/ArturSepp/QuantInvestStrats",
-      "date": "2026-12-20T14:00:31+08:00",
-      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -590,16 +600,6 @@ window.SITE_FEED = {
       "summary": "🔥 A股 & 美股跨市场盯盘 MCP Server / AI Skill — 支持连板天梯、游资龙虎榜、板块主力资金、期货金价、美股产业映射A股题材与产业链拆解 | Claude Code / Cursor / OpenClaw 炒股复盘插件 (Powered by 马上雷达)",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "FinHackCN/finhack",
-      "url": "https://github.com/FinHackCN/finhack",
-      "date": "2026-12-18T02:04:10+08:00",
-      "summary": "FinHack®，一个易于拓展的量化金融框架，它在当前版本中集成了数据采集、因子计算、因子挖掘、因子分析、机器学习、策略编写、量化回测、实盘接入等全流程的量化投研工作。",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -2696,5 +2696,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "7708824cf13823e570161449ebb4005b"
+  "signature": "34c7a83b164938703377e0807c55d5d1"
 };
