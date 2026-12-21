@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-21T13:55:33+08:00",
-  "generated_at_human": "2026-12-21 13:55",
+  "generated_at": "2026-12-21T15:57:15+08:00",
+  "generated_at_human": "2026-12-21 15:57",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -20,7 +20,7 @@ window.SITE_FEED = {
     "sources_failed": 0,
     "failed_sources": [],
     "items": 261,
-    "items_added": 4,
+    "items_added": 0,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1078,
+      "ms": 975,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 191,
+      "ms": 215,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 521,
+      "ms": 567,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 602,
+      "ms": 558,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 219,
+      "ms": 214,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1127,
+      "ms": 1174,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1270,
+      "ms": 1245,
       "http": 200
     }
   ],
@@ -184,6 +184,76 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "rootSunc/CNEquity",
+      "url": "https://github.com/rootSunc/CNEquity",
+      "date": "2026-12-21T15:45:50+08:00",
+      "summary": "开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-12-21T15:44:41+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "jangviktor-web/NiuCap",
+      "url": "https://github.com/jangviktor-web/NiuCap",
+      "date": "2026-12-21T15:16:55+08:00",
+      "summary": "牛来选股面板 Niucap（国家队ETF资金监控）：本地自托管的 A 股量化看盘面板，覆盖选股、择时与复盘全流程。内置小白选股、25+ 策略选股、条件选股、实时行情（约3分钟自动刷新）、连板梯队、情绪周期、题材雷达、龙虎榜后验、双源快讯情绪分析、策略回测（T+1 真实约束/夏普/最大回撤/卡玛/网格防过拟合）、虚…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "chengzuopeng/stock-sdk",
+      "url": "https://github.com/chengzuopeng/stock-sdk",
+      "date": "2026-12-21T15:08:29+08:00",
+      "summary": "为前端设计的无需 Python、无需后端服务、零依赖的获取股票数据 JavaScript SDK。",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "date": "2026-12-21T15:08:19+08:00",
+      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Barca0412/Introduction-to-Quantitative-Finance",
+      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+      "date": "2026-12-21T14:36:48+08:00",
+      "summary": "Open-source quant finance site by Hunan University FinTech Association, Quant Group: FinPaperRadar (daily AI-in-finance papers from arXiv, NBER and conferenc…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-21T14:30:48+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "ArturSepp/QuantInvestStrats",
       "url": "https://github.com/ArturSepp/QuantInvestStrats",
       "date": "2026-12-21T13:54:22+08:00",
@@ -208,26 +278,6 @@ window.SITE_FEED = {
       "url": "https://github.com/hugo2046/QuantsPlaybook",
       "date": "2026-12-21T13:40:58+08:00",
       "summary": "量化研究-券商金工研报复现",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "OpenByteInc/QuantDinger",
-      "url": "https://github.com/OpenByteInc/QuantDinger",
-      "date": "2026-12-21T13:34:54+08:00",
-      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Barca0412/Introduction-to-Quantitative-Finance",
-      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
-      "date": "2026-12-21T12:56:01+08:00",
-      "summary": "Open-source quant finance site by Hunan University FinTech Association, Quant Group: FinPaperRadar (daily AI-in-finance papers from arXiv, NBER and conferenc…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -294,30 +344,10 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-21T08:47:34+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "rolling-panda-san/notebooks",
       "url": "https://github.com/rolling-panda-san/notebooks",
       "date": "2026-12-21T08:33:36+08:00",
       "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-21T08:06:56+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -490,16 +520,6 @@ window.SITE_FEED = {
       "summary": "A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "jangviktor-web/NiuCap",
-      "url": "https://github.com/jangviktor-web/NiuCap",
-      "date": "2026-12-19T22:04:32+08:00",
-      "summary": "牛来选股面板 Niucap（国家队ETF资金监控）：本地自托管的 A 股量化看盘面板，覆盖选股、择时与复盘全流程。内置小白选股、25+ 策略选股、条件选股、实时行情（约3分钟自动刷新）、连板梯队、情绪周期、题材雷达、龙虎榜后验、双源快讯情绪分析、策略回测（T+1 真实约束/夏普/最大回撤/卡玛/网格防过拟合）、虚…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -803,16 +823,6 @@ window.SITE_FEED = {
       "kind": "公众号",
       "manual": true,
       "mid": "2247485484"
-    },
-    {
-      "title": "rootSunc/CNEquity",
-      "url": "https://github.com/rootSunc/CNEquity",
-      "date": "2026-12-15T06:40:27+08:00",
-      "summary": "开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "londonstrategicedge/lse-terminal",
@@ -1181,16 +1191,6 @@ window.SITE_FEED = {
       "manual": true,
       "mid": "2247494182",
       "family": "wechat-llmquant"
-    },
-    {
-      "title": "chengzuopeng/stock-sdk",
-      "url": "https://github.com/chengzuopeng/stock-sdk",
-      "date": "2026-12-07T17:16:10+08:00",
-      "summary": "为前端设计的无需 Python、无需后端服务、零依赖的获取股票数据 JavaScript SDK。",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "NeurIPS 2026 量化论文汇总：Alpha 挖掘、高频表征与预测市场博弈",
@@ -2736,5 +2736,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "9c12f4c024004c8b9c55c036c506a55d"
+  "signature": "9c173a5add3c0a17a26276e8689ad31a"
 };
