@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-22T02:16:09+08:00",
-  "generated_at_human": "2026-12-22 02:16",
+  "generated_at": "2026-12-22T07:07:53+08:00",
+  "generated_at_human": "2026-12-22 07:07",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 262,
-    "items_added": 0,
+    "items": 263,
+    "items_added": 1,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1069,
+      "ms": 970,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 272,
+      "ms": 160,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 671,
+      "ms": 550,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 633,
+      "ms": 549,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 331,
+      "ms": 301,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1172,
+      "ms": 1089,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1427,
+      "ms": 1119,
       "http": 200
     }
   ],
@@ -184,20 +184,10 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "date": "2026-12-22T02:10:03+08:00",
-      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-22T01:45:36+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "title": "JerBouma/FinanceToolkit",
+      "url": "https://github.com/JerBouma/FinanceToolkit",
+      "date": "2026-12-22T07:04:26+08:00",
+      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -206,8 +196,88 @@ window.SITE_FEED = {
     {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-22T01:45:08+08:00",
+      "date": "2026-12-22T06:45:33+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ZhuLinsen/alphasift",
+      "url": "https://github.com/ZhuLinsen/alphasift",
+      "date": "2026-12-22T06:34:58+08:00",
+      "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "11charts/11charts-app",
+      "url": "https://github.com/11charts/11charts-app",
+      "date": "2026-12-22T06:24:33+08:00",
+      "summary": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "komako-workshop/digital-oracle",
+      "url": "https://github.com/komako-workshop/digital-oracle",
+      "date": "2026-12-22T06:02:35+08:00",
+      "summary": "Don't read news. Read market prices. Open-source macro & real-world price atlas + zero-dep MCP server for AI agents — 34 keyless live feeds (Polymarket, Kals…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "AlphaPilotHQ/apilot",
+      "url": "https://github.com/AlphaPilotHQ/apilot",
+      "date": "2026-12-22T05:58:43+08:00",
+      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-12-22T05:42:19+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "austin-starks/Public-Portfolio-Challenge",
+      "url": "https://github.com/austin-starks/Public-Portfolio-Challenge",
+      "date": "2026-12-22T05:38:28+08:00",
+      "summary": "4 AI agents. One runbook. Real $25K, live and verifiable. Currently +22.85%.",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "0xArchiveIO/0xarchive-quant",
+      "url": "https://github.com/0xArchiveIO/0xarchive-quant",
+      "date": "2026-12-22T05:07:03+08:00",
+      "summary": "Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed …",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "date": "2026-12-22T02:10:03+08:00",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -270,16 +340,6 @@ window.SITE_FEED = {
       "summary": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "0xArchiveIO/0xarchive-quant",
-      "url": "https://github.com/0xArchiveIO/0xarchive-quant",
-      "date": "2026-12-21T23:35:38+08:00",
-      "summary": "Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed …",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -404,16 +464,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "AlphaPilotHQ/apilot",
-      "url": "https://github.com/AlphaPilotHQ/apilot",
-      "date": "2026-12-21T12:13:56+08:00",
-      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "FinHackCN/finhack",
       "url": "https://github.com/FinHackCN/finhack",
       "date": "2026-12-21T09:15:18+08:00",
@@ -458,16 +508,6 @@ window.SITE_FEED = {
       "url": "https://github.com/jundizhou/easy-stock",
       "date": "2026-12-20T23:29:38+08:00",
       "summary": "A股 AI 投研",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ZhuLinsen/alphasift",
-      "url": "https://github.com/ZhuLinsen/alphasift",
-      "date": "2026-12-20T22:39:34+08:00",
-      "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -528,16 +568,6 @@ window.SITE_FEED = {
       "url": "https://github.com/facioquo/stock-indicators-dotnet",
       "date": "2026-12-20T07:08:03+08:00",
       "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "JerBouma/FinanceToolkit",
-      "url": "https://github.com/JerBouma/FinanceToolkit",
-      "date": "2026-12-20T06:45:16+08:00",
-      "summary": "Transparent and Efficient Financial Analysis",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -780,16 +810,6 @@ window.SITE_FEED = {
       "summary": "同花顺爱基金交易Skill",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "komako-workshop/digital-oracle",
-      "url": "https://github.com/komako-workshop/digital-oracle",
-      "date": "2026-12-16T10:13:57+08:00",
-      "summary": "Don't read news. Read market prices. Open-source macro & real-world price atlas + zero-dep MCP server for AI agents — 34 keyless live feeds (Polymarket, Kals…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -1942,16 +1962,6 @@ window.SITE_FEED = {
       "mid": "2247484765"
     },
     {
-      "title": "austin-starks/Public-Portfolio-Challenge",
-      "url": "https://github.com/austin-starks/Public-Portfolio-Challenge",
-      "date": "2026-11-17T06:51:25+08:00",
-      "summary": "4 AI agents. One runbook. Real $25K, live and verifiable. Currently +22.85%.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "OpenAI和Google都在买单：39 人撑起数据独角兽",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247494898&idx=1&sn=143e5a7b771aab3cc191dd5b569710b4&chksm=ce7d8becf90a02fae3f91d1c2ef369331f55d9f2857feb4428d50b841abd06d16e0003c230b0#rd",
       "date": "2026-11-16T16:59:00+08:00",
@@ -2746,5 +2756,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "1d1fad1aaba7805aae2bfe6fb45f1fd0"
+  "signature": "7d5aad90afb02db34499903789d8d949"
 };
