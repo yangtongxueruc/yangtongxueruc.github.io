@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-23T00:15:15+08:00",
-  "generated_at_human": "2026-12-23 00:15",
+  "generated_at": "2026-12-23T03:28:36+08:00",
+  "generated_at_human": "2026-12-23 03:28",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -16,15 +16,9 @@ window.SITE_FEED = {
   },
   "stats": {
     "sources_total": 7,
-    "sources_ok": 6,
-    "sources_failed": 1,
-    "failed_sources": [
-      {
-        "name": "arXiv q-fin",
-        "error": "The read operation timed out",
-        "stale": false
-      }
-    ],
+    "sources_ok": 7,
+    "sources_failed": 0,
+    "failed_sources": [],
     "items": 268,
     "items_added": 0,
     "archive_max": 3000
@@ -38,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1180,
+      "ms": 1017,
       "http": 200
     },
     {
@@ -46,10 +40,11 @@ window.SITE_FEED = {
       "name": "arXiv q-fin",
       "type": "rss",
       "kind": "研究",
-      "ok": false,
-      "count": 0,
-      "error": "The read operation timed out",
-      "ms": 52427
+      "ok": true,
+      "count": 5,
+      "error": null,
+      "ms": 244,
+      "http": 200
     },
     {
       "id": "github-quant",
@@ -59,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 449,
+      "ms": 504,
       "http": 200
     },
     {
@@ -70,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 543,
+      "ms": 551,
       "http": 200
     },
     {
@@ -81,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 306,
+      "ms": 287,
       "http": 200
     },
     {
@@ -92,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1142,
+      "ms": 1083,
       "http": 200
     },
     {
@@ -103,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1123,
+      "ms": 968,
       "http": 200
     }
   ],
@@ -159,20 +154,60 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-23T00:10:56+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
+      "title": "Senpi-ai/senpi-skills",
+      "url": "https://github.com/Senpi-ai/senpi-skills",
+      "date": "2026-12-23T03:26:14+08:00",
+      "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
     {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-22T23:59:16+08:00",
+      "date": "2026-12-23T02:49:36+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ArturSepp/QuantInvestStrats",
+      "url": "https://github.com/ArturSepp/QuantInvestStrats",
+      "date": "2026-12-23T02:34:29+08:00",
+      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "lballabio/QuantLib",
+      "url": "https://github.com/lballabio/QuantLib",
+      "date": "2026-12-23T02:00:56+08:00",
+      "summary": "The QuantLib C++ library",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "qusong0627/QuantMind",
+      "url": "https://github.com/qusong0627/QuantMind",
+      "date": "2026-12-23T00:54:27+08:00",
+      "summary": "QuantMind（量化大脑）开源版是一款面向个人开发者与投研团队的 AI 原生多市场量化交易平台。深度集成微软 Qlib、RD-Agent 因子演化与 QuantBot全能工作台，提供从 300+ 维因子挖掘、13 种机器学习与深度学习模型工场、Qlib 高性能回测、截面批量推理、7x24 实时舆情情绪分析，到…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-12-23T00:24:09+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -189,32 +224,12 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "lballabio/QuantLib",
-      "url": "https://github.com/lballabio/QuantLib",
-      "date": "2026-12-22T23:30:45+08:00",
-      "summary": "The QuantLib C++ library",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Senpi-ai/senpi-skills",
-      "url": "https://github.com/Senpi-ai/senpi-skills",
-      "date": "2026-12-22T23:21:54+08:00",
-      "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "date": "2026-12-22T22:35:52+08:00",
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -293,16 +308,6 @@ window.SITE_FEED = {
       "url": "https://github.com/ZhuLinsen/alphasift",
       "date": "2026-12-22T18:42:02+08:00",
       "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ArturSepp/QuantInvestStrats",
-      "url": "https://github.com/ArturSepp/QuantInvestStrats",
-      "date": "2026-12-22T18:07:02+08:00",
-      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -606,16 +611,6 @@ window.SITE_FEED = {
       "summary": "FinHack®，一个易于拓展的量化金融框架，它在当前版本中集成了数据采集、因子计算、因子挖掘、因子分析、机器学习、策略编写、量化回测、实盘接入等全流程的量化投研工作。",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "qusong0627/QuantMind",
-      "url": "https://github.com/qusong0627/QuantMind",
-      "date": "2026-12-20T20:06:26+08:00",
-      "summary": "QuantMind（量化大脑）开源版是一款面向个人开发者与投研团队的 AI 原生多市场量化交易平台。深度集成微软 Qlib、RD-Agent 因子演化与 QuantBot全能工作台，提供从 300+ 维因子挖掘、13 种机器学习与深度学习模型工场、Qlib 高性能回测、截面批量推理、7x24 实时舆情情绪分析，到…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -2813,5 +2808,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "38e993545c8076d213ee296de548ec81"
+  "signature": "d58ed20c779217deba6b438fcaa9f32f"
 };
