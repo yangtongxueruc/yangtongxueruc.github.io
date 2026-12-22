@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-22T11:59:05+08:00",
-  "generated_at_human": "2026-12-22 11:59",
+  "generated_at": "2026-12-22T16:00:19+08:00",
+  "generated_at_human": "2026-12-22 16:00",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 266,
-    "items_added": 0,
+    "items": 268,
+    "items_added": 2,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1288,
+      "ms": 1202,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 177,
+      "ms": 3094,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 655,
+      "ms": 643,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 630,
+      "ms": 533,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 305,
+      "ms": 212,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1043,
+      "ms": 1415,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 916,
+      "ms": 1190,
       "http": 200
     }
   ],
@@ -184,10 +184,90 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "akfamily/akquant",
+      "url": "https://github.com/akfamily/akquant",
+      "date": "2026-12-22T15:49:47+08:00",
+      "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-12-22T15:48:09+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "kadoa-org/quant-jobs",
+      "url": "https://github.com/kadoa-org/quant-jobs",
+      "date": "2026-12-22T15:45:43+08:00",
+      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "Barca0412/Introduction-to-Quantitative-Finance",
       "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
-      "date": "2026-12-22T11:43:38+08:00",
+      "date": "2026-12-22T15:44:13+08:00",
       "summary": "Open-source quant finance site by Hunan University FinTech Association, Quant Group: FinPaperRadar (daily AI-in-finance papers from arXiv, NBER and conferenc…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "JerBouma/FinanceToolkit",
+      "url": "https://github.com/JerBouma/FinanceToolkit",
+      "date": "2026-12-22T15:31:24+08:00",
+      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "openbot-coder/pytdxdata",
+      "url": "https://github.com/openbot-coder/pytdxdata",
+      "date": "2026-12-22T15:17:23+08:00",
+      "summary": "通达信(TDX)行情数据客户端：动态连接池 + 双层TTL缓存 + 3连接并发分页，纯 asyncio、零运行时依赖；支持 A股/港股/美股/期货/期权",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ling-0729/KHunter",
+      "url": "https://github.com/ling-0729/KHunter",
+      "date": "2026-12-22T14:36:15+08:00",
+      "summary": "KHunter 是一套开箱即用的A股量化交易系统，集数据管理、策略选股、择时交易、风险控制、回测验证于一体，为个人投资者提供从数据到交易的全流程量化解决方案。",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "komako-workshop/digital-oracle",
+      "url": "https://github.com/komako-workshop/digital-oracle",
+      "date": "2026-12-22T14:33:38+08:00",
+      "summary": "Don't read news. Read market prices. Open-source macro & real-world price atlas + zero-dep MCP server for AI agents — 34 keyless live feeds (Polymarket, Kals…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "banbox/banbot",
+      "url": "https://github.com/banbox/banbot",
+      "date": "2026-12-22T14:33:35+08:00",
+      "summary": "a high-performance, easy-to-use, multi-symbol, multi-strategy, multi-period, multi-account event-driven trading bot",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -265,16 +345,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "JerBouma/FinanceToolkit",
-      "url": "https://github.com/JerBouma/FinanceToolkit",
-      "date": "2026-12-22T08:06:20+08:00",
-      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "hazelthepoetry/metaid-file-system",
       "url": "https://github.com/hazelthepoetry/metaid-file-system",
       "date": "2026-12-22T07:18:45+08:00",
@@ -309,26 +379,6 @@ window.SITE_FEED = {
       "url": "https://github.com/facioquo/stock-indicators-dotnet",
       "date": "2026-12-22T06:22:33+08:00",
       "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "komako-workshop/digital-oracle",
-      "url": "https://github.com/komako-workshop/digital-oracle",
-      "date": "2026-12-22T06:02:35+08:00",
-      "summary": "Don't read news. Read market prices. Open-source macro & real-world price atlas + zero-dep MCP server for AI agents — 34 keyless live feeds (Polymarket, Kals…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-22T05:42:19+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -505,16 +555,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "banbox/banbot",
-      "url": "https://github.com/banbox/banbot",
-      "date": "2026-12-21T12:33:14+08:00",
-      "summary": "a high-performance, easy-to-use, multi-symbol, multi-strategy, multi-period, multi-account event-driven trading bot",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "FinHackCN/finhack",
       "url": "https://github.com/FinHackCN/finhack",
       "date": "2026-12-21T09:15:18+08:00",
@@ -656,16 +696,6 @@ window.SITE_FEED = {
       "family": "arxiv-qfin"
     },
     {
-      "title": "kadoa-org/quant-jobs",
-      "url": "https://github.com/kadoa-org/quant-jobs",
-      "date": "2026-12-19T00:59:07+08:00",
-      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
       "url": "https://arxiv.org/abs/2612.31148v1",
       "date": "2026-12-19T00:56:19+08:00",
@@ -704,6 +734,16 @@ window.SITE_FEED = {
       "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
+    },
+    {
+      "title": "Engineered Price Integration and Locally Formed Trading: Evidence from Onchain Perpetuals",
+      "url": "https://arxiv.org/abs/2612.34649v1",
+      "date": "2026-12-18T21:27:12+08:00",
+      "summary": "Onchain perpetuals let currency and gold exposures trade continuously, while the markets that form their reference prices keep session hours. We ask what such a contract trades at when its reference m",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
     },
     {
       "title": "skfolio/skfolio",
@@ -822,16 +862,6 @@ window.SITE_FEED = {
       "summary": "An advanced trading bot written in Python",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "akfamily/akquant",
-      "url": "https://github.com/akfamily/akquant",
-      "date": "2026-12-16T20:27:22+08:00",
-      "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -1099,16 +1129,6 @@ window.SITE_FEED = {
       "source_name": "QuantML · 深度研究",
       "kind": "公众号",
       "family": "wechat-19884288"
-    },
-    {
-      "title": "ling-0729/KHunter",
-      "url": "https://github.com/ling-0729/KHunter",
-      "date": "2026-12-11T09:22:25+08:00",
-      "summary": "KHunter 是一套开箱即用的A股量化交易系统，集数据管理、策略选股、择时交易、风险控制、回测验证于一体，为个人投资者提供从数据到交易的全流程量化解决方案。",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "51bodila/quant-trading-math",
@@ -2788,5 +2808,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "fd28677c28d0e4740ba84e167401d9b0"
+  "signature": "17cba6a2d6d8fba4ab381f8769aa2265"
 };
