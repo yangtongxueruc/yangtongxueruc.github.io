@@ -18,7 +18,7 @@
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 265,
+    "items": 266,
     "items_added": 1,
     "archive_max": 3000
   },
@@ -562,6 +562,17 @@
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
+    },
+    {
+      "title": "Google DeepMind：为什么前沿模型仍难以胜任买方分析师？",
+      "url": "https://mp.weixin.qq.com/s/EGssMQTOWTb-SLqNq5HgMA",
+      "date": "2026-12-20T11:00:00+08:00",
+      "summary": "演讲来源： AI Engineer 演讲嘉宾： Janie Gu，Google DeepMind 产品经理、Kaggle Benchmarks 负责人；Suyeol Yun，LinqAlpha AI 负责人 现有金融大模型评测多采用具有标准",
+      "source": "wechat-manual",
+      "source_name": "狄奥尼索斯之歌",
+      "kind": "公众号",
+      "manual": true,
+      "mid": "2247485487"
     },
     {
       "title": "BijectiveLabs/bitra",
@@ -2776,5 +2787,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "24965423aaaba0baee3a40d928dc0aab"
+  "signature": "cb3585c2b3ee195a7370af2929c56185"
 }
