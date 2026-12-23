@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-23T05:42:25+08:00",
-  "generated_at_human": "2026-12-23 05:42",
+  "generated_at": "2026-12-23T08:34:43+08:00",
+  "generated_at_human": "2026-12-23 08:34",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 270,
-    "items_added": 2,
+    "items": 271,
+    "items_added": 1,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1227,
+      "ms": 911,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 208,
+      "ms": 107,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 555,
+      "ms": 545,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 744,
+      "ms": 476,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 240,
+      "ms": 314,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1104,
+      "ms": 975,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1164,
+      "ms": 997,
       "http": 200
     }
   ],
@@ -154,6 +154,106 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "Optiver｜如何治理 Agent 的数据上下文",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247495104&idx=1&sn=fbddd06628926a336866e0c02126de55&chksm=ce7d8adef90a03c8de4421697c391f806965abfbb7e89ef4fc0248e417818a64d582f03b410e#rd",
+      "date": "2026-12-23T08:00:00+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-23T07:59:14+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hummingbot/hummingbot",
+      "url": "https://github.com/hummingbot/hummingbot",
+      "date": "2026-12-23T07:55:35+08:00",
+      "summary": "Open source software that helps you create and deploy high-frequency crypto trading bots",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "skfolio/skfolio",
+      "url": "https://github.com/skfolio/skfolio",
+      "date": "2026-12-23T07:29:33+08:00",
+      "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Senpi-ai/senpi-skills",
+      "url": "https://github.com/Senpi-ai/senpi-skills",
+      "date": "2026-12-23T07:28:27+08:00",
+      "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "QuantJourneyOrg/quantjourney-bt",
+      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
+      "date": "2026-12-23T07:23:24+08:00",
+      "summary": "QuantJourney Backtester",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "billpwchan/futu_algo",
+      "url": "https://github.com/billpwchan/futu_algo",
+      "date": "2026-12-23T06:55:52+08:00",
+      "summary": "Did your trading beat doing nothing? Drop in a year of trades from Futu, moomoo, IBKR or any broker and see what each one added or cost. 你这一年的买卖，比什么都不动多赚了还是少赚了？",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ArturSepp/QuantInvestStrats",
+      "url": "https://github.com/ArturSepp/QuantInvestStrats",
+      "date": "2026-12-23T06:52:14+08:00",
+      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ZhuLinsen/alphasift",
+      "url": "https://github.com/ZhuLinsen/alphasift",
+      "date": "2026-12-23T06:34:52+08:00",
+      "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "AlphaPilotHQ/apilot",
+      "url": "https://github.com/AlphaPilotHQ/apilot",
+      "date": "2026-12-23T06:02:19+08:00",
+      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "wshobson/maverick-mcp",
       "url": "https://github.com/wshobson/maverick-mcp",
       "date": "2026-12-23T05:35:14+08:00",
@@ -174,30 +274,10 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "AlphaPilotHQ/apilot",
-      "url": "https://github.com/AlphaPilotHQ/apilot",
-      "date": "2026-12-23T05:33:58+08:00",
-      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "11charts/11charts-app",
       "url": "https://github.com/11charts/11charts-app",
       "date": "2026-12-23T05:28:56+08:00",
       "summary": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ArturSepp/QuantInvestStrats",
-      "url": "https://github.com/ArturSepp/QuantInvestStrats",
-      "date": "2026-12-23T05:19:59+08:00",
-      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -210,26 +290,6 @@ window.SITE_FEED = {
       "summary": "Portfolio Optimization in Python",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-23T03:41:38+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Senpi-ai/senpi-skills",
-      "url": "https://github.com/Senpi-ai/senpi-skills",
-      "date": "2026-12-23T03:31:08+08:00",
-      "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -324,30 +384,10 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "hummingbot/hummingbot",
-      "url": "https://github.com/hummingbot/hummingbot",
-      "date": "2026-12-22T19:21:38+08:00",
-      "summary": "Open source software that helps you create and deploy high-frequency crypto trading bots",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "BYTEX-TRADE/bytex",
       "url": "https://github.com/BYTEX-TRADE/bytex",
       "date": "2026-12-22T19:11:44+08:00",
       "summary": "Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchanged in backtest, paper and live trading, deterministic, with fixed-p…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ZhuLinsen/alphasift",
-      "url": "https://github.com/ZhuLinsen/alphasift",
-      "date": "2026-12-22T18:42:02+08:00",
-      "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -786,16 +826,6 @@ window.SITE_FEED = {
       "family": "arxiv-qfin"
     },
     {
-      "title": "skfolio/skfolio",
-      "url": "https://github.com/skfolio/skfolio",
-      "date": "2026-12-18T16:28:14+08:00",
-      "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "varsity-tech-product/quandora-plugins",
       "url": "https://github.com/varsity-tech-product/quandora-plugins",
       "date": "2026-12-18T16:25:03+08:00",
@@ -1049,16 +1079,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "QuantJourneyOrg/quantjourney-bt",
-      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
-      "date": "2026-12-12T18:24:54+08:00",
-      "summary": "QuantJourney Backtester",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "Optiver Al Lab: 神经网络回测与实盘一致性的技术挑战",
       "url": "https://mp.weixin.qq.com/s/aWNBkZvcSjw2MvNpDfLCZg",
       "date": "2026-12-12T17:30:39+08:00",
@@ -1198,16 +1218,6 @@ window.SITE_FEED = {
       "summary": "A data platform for investment research. Ingests financial data sources and computes point-in-time financial metrics for valuation and screening. Delivered a…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "billpwchan/futu_algo",
-      "url": "https://github.com/billpwchan/futu_algo",
-      "date": "2026-12-09T18:25:21+08:00",
-      "summary": "在港股上用真钱之前，先看策略扣完印花税、佣金和滑点还剩多少。See what a strategy keeps on Hong Kong stocks after stamp duty, fees and slippage, beside just holding: TDX formulas, the Hang …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -2828,5 +2838,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "5dbf8689e7048e03838384a0b51ac859"
+  "signature": "2a7257acdc01c88e20878785de40afb8"
 };
