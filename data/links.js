@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-24T10:47:29+08:00",
-  "generated_at_human": "2026-12-24 10:47",
+  "generated_at": "2026-12-24T12:43:22+08:00",
+  "generated_at_human": "2026-12-24 12:43",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -16,10 +16,16 @@ window.SITE_FEED = {
   },
   "stats": {
     "sources_total": 7,
-    "sources_ok": 7,
-    "sources_failed": 0,
-    "failed_sources": [],
-    "items": 274,
+    "sources_ok": 6,
+    "sources_failed": 1,
+    "failed_sources": [
+      {
+        "name": "arXiv q-fin",
+        "error": "The read operation timed out",
+        "stale": false
+      }
+    ],
+    "items": 275,
     "items_added": 0,
     "archive_max": 3000
   },
@@ -32,7 +38,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1127,
+      "ms": 963,
       "http": 200
     },
     {
@@ -40,11 +46,10 @@ window.SITE_FEED = {
       "name": "arXiv q-fin",
       "type": "rss",
       "kind": "研究",
-      "ok": true,
-      "count": 5,
-      "error": null,
-      "ms": 133,
-      "http": 200
+      "ok": false,
+      "count": 0,
+      "error": "The read operation timed out",
+      "ms": 52439
     },
     {
       "id": "github-quant",
@@ -54,7 +59,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 525,
+      "ms": 520,
       "http": 200
     },
     {
@@ -65,7 +70,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 512,
+      "ms": 510,
       "http": 200
     },
     {
@@ -76,7 +81,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 275,
+      "ms": 292,
       "http": 200
     },
     {
@@ -98,7 +103,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1118,
+      "ms": 1140,
       "http": 200
     }
   ],
@@ -154,20 +159,20 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "Blave-TW/blave-agent",
-      "url": "https://github.com/Blave-TW/blave-agent",
-      "date": "2026-12-24T10:17:54+08:00",
-      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
+      "title": "billpwchan/futu_algo",
+      "url": "https://github.com/billpwchan/futu_algo",
+      "date": "2026-12-24T12:42:09+08:00",
+      "summary": "富途 / moomoo 量化与 AI 交易工具：用富途 OpenAPI 回测、模拟盘和自动交易，再看你和你的 AI 赢不赢得过什么都不做。Algo and AI trading on Futu / moomoo OpenAPI: backtest, paper trade, automate, and score…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
     {
-      "title": "shy3130/tick-stock-panel",
-      "url": "https://github.com/shy3130/tick-stock-panel",
-      "date": "2026-12-24T10:08:45+08:00",
-      "summary": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
+      "title": "Blave-TW/blave-agent",
+      "url": "https://github.com/Blave-TW/blave-agent",
+      "date": "2026-12-24T12:31:04+08:00",
+      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -176,10 +181,71 @@ window.SITE_FEED = {
     {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-24T10:06:54+08:00",
+      "date": "2026-12-24T12:01:51+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "jundizhou/easy-stock",
+      "url": "https://github.com/jundizhou/easy-stock",
+      "date": "2026-12-24T11:56:15+08:00",
+      "summary": "A股 AI 投研",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-24T11:45:32+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "facioquo/stock-indicators-dotnet",
+      "url": "https://github.com/facioquo/stock-indicators-dotnet",
+      "date": "2026-12-24T11:43:34+08:00",
+      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "kevinke1203/a-share-mcp",
+      "url": "https://github.com/kevinke1203/a-share-mcp",
+      "date": "2026-12-24T11:37:07+08:00",
+      "summary": "🔥 A股 & 美股跨市场盯盘 MCP Server / AI Skill — 支持连板天梯、游资龙虎榜、板块主力资金、期货金价、美股产业映射A股题材与产业链拆解 | Claude Code / Cursor / OpenClaw 炒股复盘插件 (Powered by 马上雷达)",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Millennium 旗下团队 AI 负责人：当所有投资机构都拥有 AI，竞争优势来自哪里？",
+      "url": "https://mp.weixin.qq.com/s/JNDgEVFBQDnqAo04Hqwx6g",
+      "date": "2026-12-24T11:00:00+08:00",
+      "summary": "发布机构：AI Engineer 演讲嘉宾：Sid Pednekar， Millennium 旗下 Arcsight Capital 数据与 AI 负责人 当投资机构都能够使用相似的 AI 模型与工具，更快的信息处理速度和更低的研究成本，是",
+      "source": "wechat-manual",
+      "source_name": "狄奥尼索斯之歌",
+      "kind": "公众号",
+      "manual": true,
+      "mid": "2247485493"
+    },
+    {
+      "title": "shy3130/tick-stock-panel",
+      "url": "https://github.com/shy3130/tick-stock-panel",
+      "date": "2026-12-24T10:08:45+08:00",
+      "summary": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -254,26 +320,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-24T07:34:18+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "facioquo/stock-indicators-dotnet",
-      "url": "https://github.com/facioquo/stock-indicators-dotnet",
-      "date": "2026-12-24T07:27:56+08:00",
-      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "FinHackCN/finhack",
       "url": "https://github.com/FinHackCN/finhack",
       "date": "2026-12-24T05:14:18+08:00",
@@ -318,16 +364,6 @@ window.SITE_FEED = {
       "url": "https://github.com/TalyxTerminal/TalyxTerminal",
       "date": "2026-12-24T03:26:38+08:00",
       "summary": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "jundizhou/easy-stock",
-      "url": "https://github.com/jundizhou/easy-stock",
-      "date": "2026-12-24T01:48:42+08:00",
-      "summary": "A股 AI 投研",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -468,16 +504,6 @@ window.SITE_FEED = {
       "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
       "date": "2026-12-23T07:23:24+08:00",
       "summary": "QuantJourney Backtester",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "billpwchan/futu_algo",
-      "url": "https://github.com/billpwchan/futu_algo",
-      "date": "2026-12-23T06:55:52+08:00",
-      "summary": "Did your trading beat doing nothing? Drop in a year of trades from Futu, moomoo, IBKR or any broker and see what each one added or cost. 你这一年的买卖，比什么都不动多赚了还是少赚了？",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -892,16 +918,6 @@ window.SITE_FEED = {
       "summary": "同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service pr…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "kevinke1203/a-share-mcp",
-      "url": "https://github.com/kevinke1203/a-share-mcp",
-      "date": "2026-12-18T10:37:30+08:00",
-      "summary": "🔥 A股 & 美股跨市场盯盘 MCP Server / AI Skill — 支持连板天梯、游资龙虎榜、板块主力资金、期货金价、美股产业映射A股题材与产业链拆解 | Claude Code / Cursor / OpenClaw 炒股复盘插件 (Powered by 马上雷达)",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -2868,5 +2884,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "f04ae42e24f3015d36c364ba72cf8a2b"
+  "signature": "f6c985deee63f47e5c81554dd2375f91"
 };
