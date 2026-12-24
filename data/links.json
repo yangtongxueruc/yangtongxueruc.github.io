@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T09:58:47+08:00",
-  "generated_at_human": "2026-12-24 09:58",
+  "generated_at": "2026-12-24T10:47:29+08:00",
+  "generated_at_human": "2026-12-24 10:47",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -31,7 +31,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1369,
+      "ms": 1127,
       "http": 200
     },
     {
@@ -42,7 +42,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 204,
+      "ms": 133,
       "http": 200
     },
     {
@@ -53,7 +53,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 539,
+      "ms": 525,
       "http": 200
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 560,
+      "ms": 512,
       "http": 200
     },
     {
@@ -75,7 +75,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 424,
+      "ms": 275,
       "http": 200
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1024,
+      "ms": 1145,
       "http": 200
     },
     {
@@ -97,7 +97,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1142,
+      "ms": 1118,
       "http": 200
     }
   ],
@@ -153,10 +153,50 @@
       "family": "codeforces"
     },
     {
+      "title": "Blave-TW/blave-agent",
+      "url": "https://github.com/Blave-TW/blave-agent",
+      "date": "2026-12-24T10:17:54+08:00",
+      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "shy3130/tick-stock-panel",
+      "url": "https://github.com/shy3130/tick-stock-panel",
+      "date": "2026-12-24T10:08:45+08:00",
+      "summary": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-24T09:38:16+08:00",
+      "date": "2026-12-24T10:06:54+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "0xArchiveIO/0xarchive-quant",
+      "url": "https://github.com/0xArchiveIO/0xarchive-quant",
+      "date": "2026-12-24T10:05:28+08:00",
+      "summary": "Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed …",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "underloam/xbbg",
+      "url": "https://github.com/underloam/xbbg",
+      "date": "2026-12-24T10:00:09+08:00",
+      "summary": "Intuitive Data Workflows",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -207,16 +247,6 @@
       "url": "https://github.com/AlphaPilotHQ/apilot",
       "date": "2026-12-24T08:33:47+08:00",
       "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Blave-TW/blave-agent",
-      "url": "https://github.com/Blave-TW/blave-agent",
-      "date": "2026-12-24T08:14:54+08:00",
-      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -347,16 +377,6 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "date": "2026-12-23T22:19:52+08:00",
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "shy3130/tick-stock-panel",
-      "url": "https://github.com/shy3130/tick-stock-panel",
-      "date": "2026-12-23T22:05:18+08:00",
-      "summary": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -638,16 +658,6 @@
       "url": "https://github.com/austin-starks/Public-Portfolio-Challenge",
       "date": "2026-12-22T05:38:28+08:00",
       "summary": "4 AI agents. One runbook. Real $25K, live and verifiable. Currently +22.85%.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "0xArchiveIO/0xarchive-quant",
-      "url": "https://github.com/0xArchiveIO/0xarchive-quant",
-      "date": "2026-12-22T05:07:03+08:00",
-      "summary": "Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed …",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -1405,16 +1415,6 @@
       "kind": "公众号",
       "manual": true,
       "mid": "2247485195"
-    },
-    {
-      "title": "underloam/xbbg",
-      "url": "https://github.com/underloam/xbbg",
-      "date": "2026-12-06T02:21:53+08:00",
-      "summary": "Intuitive Data Workflows",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "Codeforces Round 1139 (Div. 2)",
@@ -2867,5 +2867,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "6590edafc7d760279b3b05c64e4a561c"
+  "signature": "f04ae42e24f3015d36c364ba72cf8a2b"
 }
