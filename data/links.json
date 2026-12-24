@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T05:38:39+08:00",
-  "generated_at_human": "2026-12-24 05:38",
+  "generated_at": "2026-12-24T09:58:47+08:00",
+  "generated_at_human": "2026-12-24 09:58",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -31,7 +31,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1507,
+      "ms": 1369,
       "http": 200
     },
     {
@@ -42,7 +42,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 144,
+      "ms": 204,
       "http": 200
     },
     {
@@ -53,7 +53,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 519,
+      "ms": 539,
       "http": 200
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 605,
+      "ms": 560,
       "http": 200
     },
     {
@@ -75,7 +75,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 328,
+      "ms": 424,
       "http": 200
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1102,
+      "ms": 1024,
       "http": 200
     },
     {
@@ -97,7 +97,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1086,
+      "ms": 1142,
       "http": 200
     }
   ],
@@ -155,7 +155,7 @@
     {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-24T05:25:21+08:00",
+      "date": "2026-12-24T09:38:16+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
@@ -163,9 +163,79 @@
       "family": "github"
     },
     {
+      "title": "11charts/11charts-app",
+      "url": "https://github.com/11charts/11charts-app",
+      "date": "2026-12-24T09:12:04+08:00",
+      "summary": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "wilsonfreitas/awesome-quant",
+      "url": "https://github.com/wilsonfreitas/awesome-quant",
+      "date": "2026-12-24T09:02:13+08:00",
+      "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Senpi-ai/senpi-skills",
+      "url": "https://github.com/Senpi-ai/senpi-skills",
+      "date": "2026-12-24T09:01:34+08:00",
+      "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "rolling-panda-san/notebooks",
+      "url": "https://github.com/rolling-panda-san/notebooks",
+      "date": "2026-12-24T08:34:36+08:00",
+      "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "AlphaPilotHQ/apilot",
+      "url": "https://github.com/AlphaPilotHQ/apilot",
+      "date": "2026-12-24T08:33:47+08:00",
+      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Blave-TW/blave-agent",
+      "url": "https://github.com/Blave-TW/blave-agent",
+      "date": "2026-12-24T08:14:54+08:00",
+      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-24T07:34:18+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "facioquo/stock-indicators-dotnet",
       "url": "https://github.com/facioquo/stock-indicators-dotnet",
-      "date": "2026-12-24T05:19:35+08:00",
+      "date": "2026-12-24T07:27:56+08:00",
       "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
@@ -189,16 +259,6 @@
       "summary": "Open source software that helps you create and deploy high-frequency crypto trading bots",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Senpi-ai/senpi-skills",
-      "url": "https://github.com/Senpi-ai/senpi-skills",
-      "date": "2026-12-24T04:44:19+08:00",
-      "summary": "Open-source AI agent skills and 140+ strategy templates for Hyperliquid perps across crypto, stocks, commodities and indices. Simulate them in HyperSim; ever…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -227,16 +287,6 @@
       "url": "https://github.com/TalyxTerminal/TalyxTerminal",
       "date": "2026-12-24T03:26:38+08:00",
       "summary": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-24T02:16:23+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -293,16 +343,6 @@
       "family": "github"
     },
     {
-      "title": "AlphaPilotHQ/apilot",
-      "url": "https://github.com/AlphaPilotHQ/apilot",
-      "date": "2026-12-23T22:26:03+08:00",
-      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "date": "2026-12-23T22:19:52+08:00",
@@ -329,16 +369,6 @@
       "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Blave-TW/blave-agent",
-      "url": "https://github.com/Blave-TW/blave-agent",
-      "date": "2026-12-23T15:50:12+08:00",
-      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -387,26 +417,6 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "date": "2026-12-23T11:35:59+08:00",
       "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "wilsonfreitas/awesome-quant",
-      "url": "https://github.com/wilsonfreitas/awesome-quant",
-      "date": "2026-12-23T09:02:12+08:00",
-      "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "rolling-panda-san/notebooks",
-      "url": "https://github.com/rolling-panda-san/notebooks",
-      "date": "2026-12-23T08:35:30+08:00",
-      "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -467,16 +477,6 @@
       "url": "https://github.com/wshobson/maverick-mcp",
       "date": "2026-12-23T05:35:14+08:00",
       "summary": "Stock market MCP server for Yahoo Finance data, technical analysis, portfolio tracking, and Python backtesting. Runs locally with no API key for core tools.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "11charts/11charts-app",
-      "url": "https://github.com/11charts/11charts-app",
-      "date": "2026-12-23T05:28:56+08:00",
-      "summary": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -2867,5 +2867,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "8a60803e6f0ea9b7d426d2f62bf56822"
+  "signature": "6590edafc7d760279b3b05c64e4a561c"
 }
