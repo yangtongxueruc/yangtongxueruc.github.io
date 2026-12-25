@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-25T11:14:11+08:00",
-  "generated_at_human": "2026-12-25 11:14",
+  "generated_at": "2026-12-25T17:34:33+08:00",
+  "generated_at_human": "2026-12-25 17:34",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 280,
-    "items_added": 0,
+    "items": 282,
+    "items_added": 2,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1151,
+      "ms": 1407,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 20,
+      "ms": 236,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 437,
+      "ms": 515,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 422,
+      "ms": 573,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1228,
+      "ms": 1282,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1268,
+      "ms": 1088,
       "http": 200
     }
   ],
@@ -144,9 +144,59 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "date": "2026-12-25T17:31:51+08:00",
+      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "jianweiweng05/qsx-strategy-score",
+      "url": "https://github.com/jianweiweng05/qsx-strategy-score",
+      "date": "2026-12-25T17:31:06+08:00",
+      "summary": "Free open-source backtest screener. Compare returns and drawdown with buy and hold, check timing evidence, and measure winning-trade concentration from a CSV.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "jundizhou/easy-stock",
+      "url": "https://github.com/jundizhou/easy-stock",
+      "date": "2026-12-25T17:27:06+08:00",
+      "summary": "A股/港股/ETF 本地桌面 AI 投研工作台：买方估值排雷、大V自动复盘、持仓体检调仓、连板题材看盘 | Local AI research workbench for China A-shares, HK stocks & ETFs",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-25T17:10:21+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "AlphaPilotHQ/apilot",
+      "url": "https://github.com/AlphaPilotHQ/apilot",
+      "date": "2026-12-25T16:57:22+08:00",
+      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "hazelthepoetry/metaid-file-system",
       "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-25T10:48:29+08:00",
+      "date": "2026-12-25T16:28:20+08:00",
       "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
@@ -154,12 +204,12 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "AlphaPilotHQ/apilot",
-      "url": "https://github.com/AlphaPilotHQ/apilot",
-      "date": "2026-12-25T10:25:43+08:00",
-      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-12-25T16:17:03+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -180,16 +230,6 @@ window.SITE_FEED = {
       "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-25T10:01:05+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -374,16 +414,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "jundizhou/easy-stock",
-      "url": "https://github.com/jundizhou/easy-stock",
-      "date": "2026-12-24T20:14:44+08:00",
-      "summary": "A股/港股/ETF 本地桌面 AI 投研工作台：买方估值排雷、大V自动复盘、持仓体检调仓、连板题材看盘 | Local AI research workbench for China A-shares, HK stocks & ETFs",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "paperswithbacktest/awesome-systematic-trading",
       "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
       "date": "2026-12-24T18:28:52+08:00",
@@ -442,6 +472,26 @@ window.SITE_FEED = {
       "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
+    },
+    {
+      "title": "How Fair Can Auto-Deleveraging Be Without Increasing Risk?",
+      "url": "https://arxiv.org/abs/2612.40535v1",
+      "date": "2026-12-24T15:58:34+08:00",
+      "summary": "Perpetual futures let traders go long or short on an asset by posting equity against a position. When the price moves faster than an exchange can liquidate losing positions, the exchange forcibly clos",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
+    },
+    {
+      "title": "The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency",
+      "url": "https://arxiv.org/abs/2612.40434v1",
+      "date": "2026-12-24T14:49:26+08:00",
+      "summary": "If prices cannot be fully informative when information is costly, how inefficient must they be? This monograph establishes conditional equilibrium lower bounds across stated classes of economies, cast",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
     },
     {
       "title": "facioquo/stock-indicators-dotnet",
@@ -571,16 +621,6 @@ window.SITE_FEED = {
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-23T15:52:09+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -752,16 +792,6 @@ window.SITE_FEED = {
       "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "OpenByteInc/QuantDinger",
-      "url": "https://github.com/OpenByteInc/QuantDinger",
-      "date": "2026-12-21T22:53:57+08:00",
-      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -1499,16 +1529,6 @@ window.SITE_FEED = {
       "manual": true,
       "mid": "2247495016",
       "family": "wechat-19884288"
-    },
-    {
-      "title": "jianweiweng05/qsx-strategy-score",
-      "url": "https://github.com/jianweiweng05/qsx-strategy-score",
-      "date": "2026-12-04T15:07:24+08:00",
-      "summary": "Free open-source backtest screener. Compare returns and drawdown with buy and hold, check timing evidence, and measure winning-trade concentration from a CSV.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "GIM：如何评估金融 Agent 的预测能力？",
@@ -2929,5 +2949,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "e75b6ea32c7186ff5e5efd4e0e4283c3"
+  "signature": "58cd67e7d1f644f9f4b37bfdb54791eb"
 };
