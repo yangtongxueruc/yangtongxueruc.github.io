@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-25T07:05:53+08:00",
-  "generated_at_human": "2026-12-25 07:05",
+  "generated_at": "2026-12-25T10:47:58+08:00",
+  "generated_at_human": "2026-12-25 10:47",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1376,
+      "ms": 1106,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 111,
+      "ms": 11817,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 407,
+      "ms": 535,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 459,
+      "ms": 527,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 257,
+      "ms": 228,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1213,
+      "ms": 1092,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1183,
+      "ms": 1154,
       "http": 200
     }
   ],
@@ -144,6 +144,86 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "AlphaPilotHQ/apilot",
+      "url": "https://github.com/AlphaPilotHQ/apilot",
+      "date": "2026-12-25T10:25:43+08:00",
+      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "underloam/xbbg",
+      "url": "https://github.com/underloam/xbbg",
+      "date": "2026-12-25T10:17:27+08:00",
+      "summary": "Intuitive Data Workflows",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Blave-TW/blave-agent",
+      "url": "https://github.com/Blave-TW/blave-agent",
+      "date": "2026-12-25T10:03:51+08:00",
+      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-25T10:01:05+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "skfolio/skfolio",
+      "url": "https://github.com/skfolio/skfolio",
+      "date": "2026-12-25T09:51:25+08:00",
+      "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "wshobson/maverick-mcp",
+      "url": "https://github.com/wshobson/maverick-mcp",
+      "date": "2026-12-25T09:05:39+08:00",
+      "summary": "Stock market MCP server with Yahoo Finance data for Claude, Codex, and Cursor. Look up options, earnings, and SEC filings, run stock screens and technical an…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "wilsonfreitas/awesome-quant",
+      "url": "https://github.com/wilsonfreitas/awesome-quant",
+      "date": "2026-12-25T09:02:22+08:00",
+      "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "akfamily/akquant",
+      "url": "https://github.com/akfamily/akquant",
+      "date": "2026-12-25T08:29:23+08:00",
+      "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "ZhuLinsen/alphasift",
       "url": "https://github.com/ZhuLinsen/alphasift",
       "date": "2026-12-25T06:35:20+08:00",
@@ -174,30 +254,10 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-25T05:52:12+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "ArturSepp/QuantInvestStrats",
       "url": "https://github.com/ArturSepp/QuantInvestStrats",
       "date": "2026-12-25T05:50:01+08:00",
       "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "wshobson/maverick-mcp",
-      "url": "https://github.com/wshobson/maverick-mcp",
-      "date": "2026-12-25T03:43:46+08:00",
-      "summary": "Stock market MCP server with Yahoo Finance data for Claude, Codex, and Cursor. Look up options, earnings, and SEC filings, run stock screens and technical an…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -254,16 +314,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "Blave-TW/blave-agent",
-      "url": "https://github.com/Blave-TW/blave-agent",
-      "date": "2026-12-25T01:24:41+08:00",
-      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "date": "2026-12-25T00:55:41+08:00",
@@ -312,16 +362,6 @@ window.SITE_FEED = {
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
-    },
-    {
-      "title": "AlphaPilotHQ/apilot",
-      "url": "https://github.com/AlphaPilotHQ/apilot",
-      "date": "2026-12-24T21:52:43+08:00",
-      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "lballabio/QuantLib",
@@ -433,26 +473,6 @@ window.SITE_FEED = {
       "kind": "公众号",
       "manual": true,
       "mid": "2247485493"
-    },
-    {
-      "title": "underloam/xbbg",
-      "url": "https://github.com/underloam/xbbg",
-      "date": "2026-12-24T10:00:09+08:00",
-      "summary": "Intuitive Data Workflows",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "wilsonfreitas/awesome-quant",
-      "url": "https://github.com/wilsonfreitas/awesome-quant",
-      "date": "2026-12-24T09:02:13+08:00",
-      "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "Senpi-ai/senpi-skills",
@@ -595,16 +615,6 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     },
     {
-      "title": "skfolio/skfolio",
-      "url": "https://github.com/skfolio/skfolio",
-      "date": "2026-12-23T07:29:33+08:00",
-      "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "QuantJourneyOrg/quantjourney-bt",
       "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
       "date": "2026-12-23T07:23:24+08:00",
@@ -673,16 +683,6 @@ window.SITE_FEED = {
       "source_name": "arXiv q-fin",
       "kind": "研究",
       "family": "arxiv-qfin"
-    },
-    {
-      "title": "akfamily/akquant",
-      "url": "https://github.com/akfamily/akquant",
-      "date": "2026-12-22T17:08:36+08:00",
-      "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "openbot-coder/pytdxdata",
@@ -2929,5 +2929,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "30fd965207365348e3e6103ad046d54d"
+  "signature": "d9d9ddab73bd6348d55f947f2f9eab5b"
 };
