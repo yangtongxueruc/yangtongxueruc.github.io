@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-26T11:09:11+08:00",
-  "generated_at_human": "2026-12-26 11:09",
+  "generated_at": "2026-12-26T17:08:33+08:00",
+  "generated_at_human": "2026-12-26 17:08",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1158,
+      "ms": 857,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 98,
+      "ms": 269,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 514,
+      "ms": 660,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 513,
+      "ms": 562,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 276,
+      "ms": 322,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1145,
+      "ms": 1083,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1090,
+      "ms": 1131,
       "http": 200
     }
   ],
@@ -146,10 +146,70 @@ window.SITE_FEED = {
     {
       "title": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "date": "2026-12-26T11:08:11+08:00",
+      "date": "2026-12-26T17:03:25+08:00",
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "open-winmale/wmshare",
+      "url": "https://github.com/open-winmale/wmshare",
+      "date": "2026-12-26T16:57:15+08:00",
+      "summary": "Python 财经数据 SDK（A股/港股/美股）：K线/分时/资金流/财报/估值分位，SDK 目录 3056 指标码（开放平台公开目录 2979），MCP（本地 stdio + 官方远程托管 https://api.winmale.com/v1/mcp）+ Agent Skills，国内优先 WorkBuddy…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Lumiwealth/lumibot",
+      "url": "https://github.com/Lumiwealth/lumibot",
+      "date": "2026-12-26T16:46:26+08:00",
+      "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "billpwchan/futu_algo",
+      "url": "https://github.com/billpwchan/futu_algo",
+      "date": "2026-12-26T16:09:37+08:00",
+      "summary": "富途 / moomoo 量化与 AI 交易工具：用富途 OpenAPI 回测、模拟盘和自动交易，再看你和你的 AI 赢不赢得过什么都不做。Algo and AI trading on Futu / moomoo OpenAPI: backtest, paper trade, automate, and score…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-12-26T15:58:49+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "date": "2026-12-26T15:54:09+08:00",
+      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-26T15:52:41+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -170,16 +230,6 @@ window.SITE_FEED = {
       "summary": "A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-l…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-26T09:52:55+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -314,30 +364,10 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "OpenByteInc/QuantDinger",
-      "url": "https://github.com/OpenByteInc/QuantDinger",
-      "date": "2026-12-25T23:35:24+08:00",
-      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "zzhahn/a_stock_level2_data",
       "url": "https://github.com/zzhahn/a_stock_level2_data",
       "date": "2026-12-25T18:35:59+08:00",
       "summary": "A股level2行情数据接口 level2行情 level2数据 level2接口 level2实时行情 L2实时行情 level2实时 L2实时 实时level2 实时L2 实时行情 level2行情数据 level2数据接口 股票level2 A股level2 L2行情 L2数据 L2接口 逐笔成交 逐笔成交…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "open-winmale/wmshare",
-      "url": "https://github.com/open-winmale/wmshare",
-      "date": "2026-12-25T17:41:32+08:00",
-      "summary": "Python 财经数据 SDK（A股/港股/美股）：K线/分时/资金流/财报/估值分位，SDK 目录 3056 指标码（开放平台公开目录 2979），MCP（本地 stdio + 官方远程托管 https://api.winmale.com/v1/mcp）+ Agent Skills，国内优先 WorkBuddy…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -368,16 +398,6 @@ window.SITE_FEED = {
       "url": "https://github.com/jundizhou/easy-stock",
       "date": "2026-12-25T17:27:06+08:00",
       "summary": "A股/港股/ETF 本地桌面 AI 投研工作台：买方估值排雷、大V自动复盘、持仓体检调仓、连板题材看盘 | Local AI research workbench for China A-shares, HK stocks & ETFs",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-25T16:17:03+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -450,16 +470,6 @@ window.SITE_FEED = {
       "summary": "📚 216 quant books → strategies audited by an anti-overfitting engine. Only survivors get published · 216 libros quant, solo publicamos lo que sobrevive. ⭐ Sh…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "billpwchan/futu_algo",
-      "url": "https://github.com/billpwchan/futu_algo",
-      "date": "2026-12-25T01:45:53+08:00",
-      "summary": "富途 / moomoo 量化与 AI 交易工具：用富途 OpenAPI 回测、模拟盘和自动交易，再看你和你的 AI 赢不赢得过什么都不做。Algo and AI trading on Futu / moomoo OpenAPI: backtest, paper trade, automate, and score…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -639,16 +649,6 @@ window.SITE_FEED = {
       "url": "https://github.com/hummingbot/hummingbot",
       "date": "2026-12-24T04:53:41+08:00",
       "summary": "Open source software that helps you create and deploy high-frequency crypto trading bots",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Lumiwealth/lumibot",
-      "url": "https://github.com/Lumiwealth/lumibot",
-      "date": "2026-12-24T03:47:00+08:00",
-      "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -2959,5 +2959,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "62f2d3bee21cb6026561d147528f8844"
+  "signature": "ea19d99e79c7e9918d68f59833fdba36"
 };
