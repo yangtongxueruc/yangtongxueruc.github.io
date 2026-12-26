@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T17:08:33+08:00",
-  "generated_at_human": "2026-12-26 17:08",
+  "generated_at": "2026-12-26T18:21:11+08:00",
+  "generated_at_human": "2026-12-26 18:21",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -31,7 +31,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 857,
+      "ms": 1338,
       "http": 200
     },
     {
@@ -42,7 +42,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 269,
+      "ms": 258,
       "http": 200
     },
     {
@@ -53,7 +53,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 660,
+      "ms": 479,
       "http": 200
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 562,
+      "ms": 416,
       "http": 200
     },
     {
@@ -75,7 +75,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 322,
+      "ms": 237,
       "http": 200
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1083,
+      "ms": 1213,
       "http": 200
     },
     {
@@ -97,7 +97,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1131,
+      "ms": 1199,
       "http": 200
     }
   ],
@@ -141,6 +141,16 @@
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
+    },
+    {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-26T18:03:22+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
     },
     {
       "title": "ZhuLinsen/daily_stock_analysis",
@@ -197,8 +207,8 @@
       "url": "https://github.com/OpenByteInc/QuantDinger",
       "date": "2026-12-26T15:54:09+08:00",
       "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -277,16 +287,6 @@
       "url": "https://github.com/underloam/xbbg",
       "date": "2026-12-26T06:29:12+08:00",
       "summary": "Intuitive Data Workflows",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-26T05:25:21+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -2958,5 +2958,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "ea19d99e79c7e9918d68f59833fdba36"
+  "signature": "7f1251dc349ed31483072f11ae750979"
 }
