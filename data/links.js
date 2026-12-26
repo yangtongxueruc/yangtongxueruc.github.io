@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-26T18:21:11+08:00",
-  "generated_at_human": "2026-12-26 18:21",
+  "generated_at": "2026-12-26T23:55:57+08:00",
+  "generated_at_human": "2026-12-26 23:55",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1338,
+      "ms": 1128,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 258,
+      "ms": 379,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 479,
+      "ms": 512,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 416,
+      "ms": 520,
       "http": 200
     },
     {
@@ -74,9 +74,9 @@ window.SITE_FEED = {
       "type": "json",
       "kind": "算法竞赛",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null,
-      "ms": 237,
+      "ms": 341,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1213,
+      "ms": 1072,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1199,
+      "ms": 1153,
       "http": 200
     }
   ],
@@ -134,6 +134,56 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "facioquo/stock-indicators-dotnet",
+      "url": "https://github.com/facioquo/stock-indicators-dotnet",
+      "date": "2026-12-26T23:41:39+08:00",
+      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "QuantJourneyOrg/quantjourney-bt",
+      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
+      "date": "2026-12-26T23:17:41+08:00",
+      "summary": "QuantJourney Backtester",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "pengpengyi92/dsh-quant",
+      "url": "https://github.com/pengpengyi92/dsh-quant",
+      "date": "2026-12-26T23:12:31+08:00",
+      "summary": "\"🐳 Dsh-Quant: The Everything-Plugin Ai native Quant OS \"",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-26T23:02:36+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "date": "2026-12-26T22:50:16+08:00",
+      "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "Codeforces Round 1144 (Div. 2)",
       "url": "https://codeforces.com/contest/2300",
       "date": "2026-12-26T22:35:00+08:00",
@@ -144,20 +194,30 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-26T18:03:22+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
+      "title": "jangviktor-web/NiuCap",
+      "url": "https://github.com/jangviktor-web/NiuCap",
+      "date": "2026-12-26T22:33:27+08:00",
+      "summary": "牛来选股面板 Niucap：本地自托管的 A 股量化看盘面板，覆盖选股、择时与复盘全流程。内置小白选股、25+ 策略选股、条件选股、实时行情（约3分钟刷新）、连板梯队、情绪周期、题材雷达、龙虎榜后验、双源快讯分析、策略回测（T+1约束/夏普/回撤/卡玛）、虚拟盘、60+ 技术指标个股分析、市场榜单与宽度、多股对比…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
     {
-      "title": "ZhuLinsen/daily_stock_analysis",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "date": "2026-12-26T17:03:25+08:00",
-      "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-26T22:29:19+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "date": "2026-12-26T20:54:43+08:00",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -208,16 +268,6 @@ window.SITE_FEED = {
       "url": "https://github.com/OpenByteInc/QuantDinger",
       "date": "2026-12-26T15:54:09+08:00",
       "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-26T15:52:41+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -484,16 +534,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "date": "2026-12-25T00:55:41+08:00",
-      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "dcajasn/Riskfolio-Lib",
       "url": "https://github.com/dcajasn/Riskfolio-Lib",
       "date": "2026-12-25T00:48:23+08:00",
@@ -604,16 +644,6 @@ window.SITE_FEED = {
       "family": "arxiv-qfin"
     },
     {
-      "title": "facioquo/stock-indicators-dotnet",
-      "url": "https://github.com/facioquo/stock-indicators-dotnet",
-      "date": "2026-12-24T11:43:34+08:00",
-      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "kevinke1203/a-share-mcp",
       "url": "https://github.com/kevinke1203/a-share-mcp",
       "date": "2026-12-24T11:37:07+08:00",
@@ -685,16 +715,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "jangviktor-web/NiuCap",
-      "url": "https://github.com/jangviktor-web/NiuCap",
-      "date": "2026-12-23T14:49:57+08:00",
-      "summary": "牛来选股面板 Niucap：本地自托管的 A 股量化看盘面板，覆盖选股、择时与复盘全流程。内置小白选股、25+ 策略选股、条件选股、实时行情（约3分钟刷新）、连板梯队、情绪周期、题材雷达、龙虎榜后验、双源快讯分析、策略回测（T+1约束/夏普/回撤/卡玛）、虚拟盘、60+ 技术指标个股分析、市场榜单与宽度、多股对比…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "komako-workshop/digital-oracle",
       "url": "https://github.com/komako-workshop/digital-oracle",
       "date": "2026-12-23T14:36:15+08:00",
@@ -713,16 +733,6 @@ window.SITE_FEED = {
       "source_name": "QuantML · 深度研究",
       "kind": "公众号",
       "family": "wechat-19884288"
-    },
-    {
-      "title": "QuantJourneyOrg/quantjourney-bt",
-      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
-      "date": "2026-12-23T07:23:24+08:00",
-      "summary": "QuantJourney Backtester",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "alpacahq/alpaca-py",
@@ -2257,16 +2267,6 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     },
     {
-      "title": "pengpengyi92/dsh-quant",
-      "url": "https://github.com/pengpengyi92/dsh-quant",
-      "date": "2026-11-14T05:05:59+08:00",
-      "summary": "\"🐳 Dsh-Quant: The Everything-Plugin Ai native Quant OS \"",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "Short Windows, Unmodelled Costs, Unknown Cutoffs: A Pre-Registered Evidence Audit of 91 LLM Trading Papers",
       "url": "https://arxiv.org/abs/2611.18934v1",
       "date": "2026-11-14T04:37:42+08:00",
@@ -2959,5 +2959,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "7f1251dc349ed31483072f11ae750979"
+  "signature": "fabaaf8007baf89d91f8c80a7ab4e4cc"
 };
