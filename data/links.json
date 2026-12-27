@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T22:02:13+08:00",
-  "generated_at_human": "2026-12-27 22:02",
+  "generated_at": "2026-12-27T23:28:15+08:00",
+  "generated_at_human": "2026-12-27 23:28",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -15,15 +15,9 @@
   },
   "stats": {
     "sources_total": 7,
-    "sources_ok": 6,
-    "sources_failed": 1,
-    "failed_sources": [
-      {
-        "name": "arXiv q-fin",
-        "error": "HTTP 429",
-        "stale": false
-      }
-    ],
+    "sources_ok": 7,
+    "sources_failed": 0,
+    "failed_sources": [],
     "items": 283,
     "items_added": 0,
     "archive_max": 3000
@@ -37,7 +31,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1031,
+      "ms": 1025,
       "http": 200
     },
     {
@@ -45,10 +39,11 @@
       "name": "arXiv q-fin",
       "type": "rss",
       "kind": "研究",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429",
-      "ms": 180
+      "ok": true,
+      "count": 5,
+      "error": null,
+      "ms": 272,
+      "http": 200
     },
     {
       "id": "github-quant",
@@ -58,7 +53,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 505,
+      "ms": 549,
       "http": 200
     },
     {
@@ -69,7 +64,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 739,
+      "ms": 918,
       "http": 200
     },
     {
@@ -80,7 +75,7 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 330,
+      "ms": 335,
       "http": 200
     },
     {
@@ -91,7 +86,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1149,
+      "ms": 1014,
       "http": 200
     },
     {
@@ -102,7 +97,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1156,
+      "ms": 1031,
       "http": 200
     }
   ],
@@ -138,6 +133,56 @@
       "family": "codeforces"
     },
     {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-27T23:09:16+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "paperswithbacktest/awesome-systematic-trading",
+      "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
+      "date": "2026-12-27T22:54:00+08:00",
+      "summary": "A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "QuantJourneyOrg/quantjourney-bt",
+      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
+      "date": "2026-12-27T22:51:18+08:00",
+      "summary": "QuantJourney Backtester",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "StockSharp/StockSharp",
+      "url": "https://github.com/StockSharp/StockSharp",
+      "date": "2026-12-27T22:32:11+08:00",
+      "summary": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "billpwchan/futu_algo",
+      "url": "https://github.com/billpwchan/futu_algo",
+      "date": "2026-12-27T22:28:49+08:00",
+      "summary": "富途 / moomoo 量化与 AI 交易工具：用富途 OpenAPI 回测、模拟盘和自动交易，再看你和你的 AI 赢不赢得过什么都不做。Algo and AI trading on Futu / moomoo OpenAPI: backtest, paper trade, automate, and score…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "JerBouma/FinanceToolkit",
       "url": "https://github.com/JerBouma/FinanceToolkit",
       "date": "2026-12-27T21:58:43+08:00",
@@ -148,12 +193,12 @@
       "family": "github"
     },
     {
-      "title": "StockSharp/StockSharp",
-      "url": "https://github.com/StockSharp/StockSharp",
-      "date": "2026-12-27T21:57:17+08:00",
-      "summary": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
+      "title": "jundizhou/easy-stock",
+      "url": "https://github.com/jundizhou/easy-stock",
+      "date": "2026-12-27T21:50:57+08:00",
+      "summary": "A股/港股/ETF 本地桌面 AI 投研工作台：买方估值排雷、大V自动复盘、持仓体检调仓、连板题材看盘 | Local AI research workbench for China A-shares, HK stocks & ETFs",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -172,8 +217,8 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "date": "2026-12-27T21:33:50+08:00",
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -214,16 +259,6 @@
       "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-27T14:55:04+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -328,16 +363,6 @@
       "family": "github"
     },
     {
-      "title": "QuantJourneyOrg/quantjourney-bt",
-      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
-      "date": "2026-12-27T02:24:23+08:00",
-      "summary": "QuantJourney Backtester",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "akfamily/akquant",
       "url": "https://github.com/akfamily/akquant",
       "date": "2026-12-27T00:26:33+08:00",
@@ -384,16 +409,6 @@
       "summary": "Python 财经数据 SDK（A股/港股/美股）：K线/分时/资金流/财报/估值分位，SDK 目录 3056 指标码（开放平台公开目录 2979），MCP（本地 stdio + 官方远程托管 https://api.winmale.com/v1/mcp）+ Agent Skills，国内优先 WorkBuddy…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "billpwchan/futu_algo",
-      "url": "https://github.com/billpwchan/futu_algo",
-      "date": "2026-12-26T16:09:37+08:00",
-      "summary": "富途 / moomoo 量化与 AI 交易工具：用富途 OpenAPI 回测、模拟盘和自动交易，再看你和你的 AI 赢不赢得过什么都不做。Algo and AI trading on Futu / moomoo OpenAPI: backtest, paper trade, automate, and score…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -494,16 +509,6 @@
       "summary": "A股level2行情数据接口 level2行情 level2数据 level2接口 level2实时行情 L2实时行情 level2实时 L2实时 实时level2 实时L2 实时行情 level2行情数据 level2数据接口 股票level2 A股level2 L2行情 L2数据 L2接口 逐笔成交 逐笔成交…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "jundizhou/easy-stock",
-      "url": "https://github.com/jundizhou/easy-stock",
-      "date": "2026-12-25T17:27:06+08:00",
-      "summary": "A股/港股/ETF 本地桌面 AI 投研工作台：买方估值排雷、大V自动复盘、持仓体检调仓、连板题材看盘 | Local AI research workbench for China A-shares, HK stocks & ETFs",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -612,16 +617,6 @@
       "url": "https://github.com/lballabio/QuantLib",
       "date": "2026-12-24T20:40:38+08:00",
       "summary": "The QuantLib C++ library",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "paperswithbacktest/awesome-systematic-trading",
-      "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
-      "date": "2026-12-24T18:28:52+08:00",
-      "summary": "A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -2963,5 +2958,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "41ee5ce85fdb14b26faff80b037bb0b5"
+  "signature": "147f8479a18d693b5975236e04a39446"
 }
