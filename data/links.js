@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-27T23:28:15+08:00",
-  "generated_at_human": "2026-12-27 23:28",
+  "generated_at": "2026-12-28T03:12:59+08:00",
+  "generated_at_human": "2026-12-28 03:12",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 283,
-    "items_added": 0,
+    "items": 285,
+    "items_added": 2,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1025,
+      "ms": 1571,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 272,
+      "ms": 298,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 549,
+      "ms": 396,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 918,
+      "ms": 362,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 335,
+      "ms": 341,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1014,
+      "ms": 1140,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1031,
+      "ms": 1125,
       "http": 200
     }
   ],
@@ -132,6 +132,76 @@ window.SITE_FEED = {
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
+    },
+    {
+      "title": "coding-kitties/investing-algorithm-framework",
+      "url": "https://github.com/coding-kitties/investing-algorithm-framework",
+      "date": "2026-12-28T03:07:48+08:00",
+      "summary": "Framework for quantitative trading. Complete framework for development, backtesting, and deploying automated trading algorithms and trading bots.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "JerBouma/FinanceToolkit",
+      "url": "https://github.com/JerBouma/FinanceToolkit",
+      "date": "2026-12-28T02:43:50+08:00",
+      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "guangxiangdebizi/FinanceMCP",
+      "url": "https://github.com/guangxiangdebizi/FinanceMCP",
+      "date": "2026-12-28T02:34:07+08:00",
+      "summary": "面向 AI Agent 的金融数据与量化研究 MCP 服务器。集成 Binance、Tushare、Gildata（恒生聚源）、Qveris、Twingly 等，支持多数据源自动路由与来源追溯。可查询 A 股、港股、美股和加密资产行情，以及财报、宏观数据和财经新闻。部分公开数据免 Key。内置 610 个指标与因…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "skfolio/skfolio",
+      "url": "https://github.com/skfolio/skfolio",
+      "date": "2026-12-28T02:22:48+08:00",
+      "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "polakowo/vectorbt",
+      "url": "https://github.com/polakowo/vectorbt",
+      "date": "2026-12-28T01:57:32+08:00",
+      "summary": "The research engine that gives you an unfair advantage. Run thousands of trading ideas before others finish one.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-28T00:41:53+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "akfamily/akquant",
+      "url": "https://github.com/akfamily/akquant",
+      "date": "2026-12-27T23:48:49+08:00",
+      "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
     },
     {
       "title": "questdb/questdb",
@@ -184,16 +254,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "JerBouma/FinanceToolkit",
-      "url": "https://github.com/JerBouma/FinanceToolkit",
-      "date": "2026-12-27T21:58:43+08:00",
-      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "jundizhou/easy-stock",
       "url": "https://github.com/jundizhou/easy-stock",
       "date": "2026-12-27T21:50:57+08:00",
@@ -234,16 +294,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "coding-kitties/investing-algorithm-framework",
-      "url": "https://github.com/coding-kitties/investing-algorithm-framework",
-      "date": "2026-12-27T21:10:42+08:00",
-      "summary": "Framework for quantitative trading. Complete framework for development, backtesting, and deploying automated trading algorithms and trading bots.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "OpenByteInc/QuantDinger",
       "url": "https://github.com/OpenByteInc/QuantDinger",
       "date": "2026-12-27T19:15:23+08:00",
@@ -280,16 +330,6 @@ window.SITE_FEED = {
       "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-27T10:55:48+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -364,16 +404,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "akfamily/akquant",
-      "url": "https://github.com/akfamily/akquant",
-      "date": "2026-12-27T00:26:33+08:00",
-      "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "jangviktor-web/NiuCap",
       "url": "https://github.com/jangviktor-web/NiuCap",
       "date": "2026-12-27T00:16:03+08:00",
@@ -418,16 +448,6 @@ window.SITE_FEED = {
       "url": "https://github.com/man-group/ArcticDB",
       "date": "2026-12-26T15:58:49+08:00",
       "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "skfolio/skfolio",
-      "url": "https://github.com/skfolio/skfolio",
-      "date": "2026-12-26T10:31:12+08:00",
-      "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -2959,5 +2979,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "147f8479a18d693b5975236e04a39446"
+  "signature": "b2101d4fbd32592add589652e7db40df"
 };
