@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-28T17:58:46+08:00",
-  "generated_at_human": "2026-12-28 17:58",
+  "generated_at": "2026-12-28T20:32:56+08:00",
+  "generated_at_human": "2026-12-28 20:32",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 286,
-    "items_added": 0,
+    "items": 287,
+    "items_added": 1,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 917,
+      "ms": 949,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 275,
+      "ms": 336,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 517,
+      "ms": 436,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 522,
+      "ms": 423,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 338,
+      "ms": 330,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1007,
+      "ms": 992,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 879,
+      "ms": 1150,
       "http": 200
     }
   ],
@@ -134,10 +134,20 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "JerBouma/FinanceToolkit",
-      "url": "https://github.com/JerBouma/FinanceToolkit",
-      "date": "2026-12-28T17:58:30+08:00",
-      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
+      "title": "pseudo-longinus/quant-buddy-skills",
+      "url": "https://github.com/pseudo-longinus/quant-buddy-skills",
+      "date": "2026-12-28T20:29:56+08:00",
+      "summary": "宽宝 QuantBuddy： 一整套面向Agent Invesment投资研究与决策的底层设施与能力的调用skill， 覆盖A股/港股/美股/期货/宏观/ETF的量化分析与计算。支持行情、估值、财务查询、选股筛选、因子计算、策略回测。A complete infrastructure for Agent base…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "QuantJourneyOrg/quantjourney-bt",
+      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
+      "date": "2026-12-28T20:03:22+08:00",
+      "summary": "QuantJourney Backtester",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -146,8 +156,78 @@ window.SITE_FEED = {
     {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-28T17:55:40+08:00",
+      "date": "2026-12-28T19:57:56+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "date": "2026-12-28T19:57:53+08:00",
+      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "polakowo/vectorbt",
+      "url": "https://github.com/polakowo/vectorbt",
+      "date": "2026-12-28T19:17:03+08:00",
+      "summary": "The research engine that gives you an unfair advantage. Run thousands of trading ideas before others finish one.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "alpacahq/alpaca-py",
+      "url": "https://github.com/alpacahq/alpaca-py",
+      "date": "2026-12-28T19:10:15+08:00",
+      "summary": "The Official Python SDK for Alpaca API",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "fidetolabs/qanat",
+      "url": "https://github.com/fidetolabs/qanat",
+      "date": "2026-12-28T19:07:29+08:00",
+      "summary": "A data platform for investment research. Ingests financial data sources and computes point-in-time financial metrics for valuation and screening. Delivered a…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "jyApiZx/thsapi",
+      "url": "https://github.com/jyApiZx/thsapi",
+      "date": "2026-12-28T19:00:16+08:00",
+      "summary": "同花顺交易接口、通达信交易接口、通达信行情接口（thsapi / tdxapi）。thsapi.dll 直连券商完成登录、查询、下单和撤单，支持所有券商实盘；HqApi.dll 提供通达信 L1 与扩展行情。无需打开客户端。支持 Python、C++、C#、Java。",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "open-winmale/wmshare",
+      "url": "https://github.com/open-winmale/wmshare",
+      "date": "2026-12-28T18:41:12+08:00",
+      "summary": "Python 财经数据 SDK（A股/港股/美股）：K线/分时/资金流/财报/估值分位，SDK 目录 3056 指标码（开放平台公开目录 2979），MCP（本地 stdio + 官方远程托管 https://api.winmale.com/v1/mcp）+ Agent Skills，国内优先 WorkBuddy…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "JerBouma/FinanceToolkit",
+      "url": "https://github.com/JerBouma/FinanceToolkit",
+      "date": "2026-12-28T17:58:30+08:00",
+      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -160,36 +240,6 @@ window.SITE_FEED = {
       "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "alpacahq/alpaca-py",
-      "url": "https://github.com/alpacahq/alpaca-py",
-      "date": "2026-12-28T17:31:53+08:00",
-      "summary": "The Official Python SDK for Alpaca API",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "open-winmale/wmshare",
-      "url": "https://github.com/open-winmale/wmshare",
-      "date": "2026-12-28T17:24:50+08:00",
-      "summary": "Python 财经数据 SDK（A股/港股/美股）：K线/分时/资金流/财报/估值分位，SDK 目录 3056 指标码（开放平台公开目录 2979），MCP（本地 stdio + 官方远程托管 https://api.winmale.com/v1/mcp）+ Agent Skills，国内优先 WorkBuddy…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "OpenByteInc/QuantDinger",
-      "url": "https://github.com/OpenByteInc/QuantDinger",
-      "date": "2026-12-28T17:05:03+08:00",
-      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -344,30 +394,10 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "polakowo/vectorbt",
-      "url": "https://github.com/polakowo/vectorbt",
-      "date": "2026-12-28T01:57:32+08:00",
-      "summary": "The research engine that gives you an unfair advantage. Run thousands of trading ideas before others finish one.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "paperswithbacktest/awesome-systematic-trading",
       "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
       "date": "2026-12-27T22:54:00+08:00",
       "summary": "A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "QuantJourneyOrg/quantjourney-bt",
-      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
-      "date": "2026-12-27T22:51:18+08:00",
-      "summary": "QuantJourney Backtester",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -418,16 +448,6 @@ window.SITE_FEED = {
       "url": "https://github.com/kadoa-org/quant-jobs",
       "date": "2026-12-27T18:50:30+08:00",
       "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "pseudo-longinus/quant-buddy-skills",
-      "url": "https://github.com/pseudo-longinus/quant-buddy-skills",
-      "date": "2026-12-27T10:05:54+08:00",
-      "summary": "宽宝 QuantBuddy： 一整套面向Agent Invesment投资研究与决策的底层设施与能力的调用skill， 覆盖A股/港股/美股/期货/宏观/ETF的量化分析与计算。支持行情、估值、财务查询、选股筛选、因子计算、策略回测。A complete infrastructure for Agent base…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -1411,16 +1431,6 @@ window.SITE_FEED = {
       "kind": "公众号",
       "manual": true,
       "mid": "2247485321"
-    },
-    {
-      "title": "fidetolabs/qanat",
-      "url": "https://github.com/fidetolabs/qanat",
-      "date": "2026-12-10T10:20:27+08:00",
-      "summary": "A data platform for investment research. Ingests financial data sources and computes point-in-time financial metrics for valuation and screening. Delivered a…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "BlackRock | 主动权重强化学习框架",
@@ -2989,5 +2999,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "435456b354008bc3759855d4a75b0e85"
+  "signature": "be40231ebcd3cae9aad0e7cc83ea052c"
 };
