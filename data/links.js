@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-28T20:32:56+08:00",
-  "generated_at_human": "2026-12-28 20:32",
+  "generated_at": "2026-12-29T04:55:20+08:00",
+  "generated_at_human": "2026-12-29 04:55",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -20,7 +20,7 @@ window.SITE_FEED = {
     "sources_failed": 0,
     "failed_sources": [],
     "items": 287,
-    "items_added": 1,
+    "items_added": 0,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 949,
+      "ms": 1270,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 336,
+      "ms": 175,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 436,
+      "ms": 446,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 423,
+      "ms": 431,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 330,
+      "ms": 317,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 992,
+      "ms": 1173,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1150,
+      "ms": 1232,
       "http": 200
     }
   ],
@@ -132,6 +132,96 @@ window.SITE_FEED = {
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
+    },
+    {
+      "title": "JerBouma/FinanceToolkit",
+      "url": "https://github.com/JerBouma/FinanceToolkit",
+      "date": "2026-12-29T04:54:22+08:00",
+      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "0xArchiveIO/0xarchive-quant",
+      "url": "https://github.com/0xArchiveIO/0xarchive-quant",
+      "date": "2026-12-29T04:22:17+08:00",
+      "summary": "Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed …",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-29T03:30:03+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "lballabio/QuantLib",
+      "url": "https://github.com/lballabio/QuantLib",
+      "date": "2026-12-29T03:03:07+08:00",
+      "summary": "The QuantLib C++ library",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Barca0412/Introduction-to-Quantitative-Finance",
+      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+      "date": "2026-12-29T02:21:58+08:00",
+      "summary": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × fin…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "StockSharp/StockSharp",
+      "url": "https://github.com/StockSharp/StockSharp",
+      "date": "2026-12-29T01:57:53+08:00",
+      "summary": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "kadoa-org/quant-jobs",
+      "url": "https://github.com/kadoa-org/quant-jobs",
+      "date": "2026-12-29T01:15:34+08:00",
+      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "date": "2026-12-29T00:35:32+08:00",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "date": "2026-12-29T00:23:13+08:00",
+      "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
     },
     {
       "title": "pseudo-longinus/quant-buddy-skills",
@@ -224,40 +314,10 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "JerBouma/FinanceToolkit",
-      "url": "https://github.com/JerBouma/FinanceToolkit",
-      "date": "2026-12-28T17:58:30+08:00",
-      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "akfamily/akquant",
       "url": "https://github.com/akfamily/akquant",
       "date": "2026-12-28T17:48:19+08:00",
       "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Barca0412/Introduction-to-Quantitative-Finance",
-      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
-      "date": "2026-12-28T17:04:58+08:00",
-      "summary": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × fin…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-28T16:54:06+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -404,52 +464,12 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "StockSharp/StockSharp",
-      "url": "https://github.com/StockSharp/StockSharp",
-      "date": "2026-12-27T22:32:11+08:00",
-      "summary": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "billpwchan/futu_algo",
       "url": "https://github.com/billpwchan/futu_algo",
       "date": "2026-12-27T22:28:49+08:00",
       "summary": "富途 / moomoo 量化与 AI 交易工具：用富途 OpenAPI 回测、模拟盘和自动交易，再看你和你的 AI 赢不赢得过什么都不做。Algo and AI trading on Futu / moomoo OpenAPI: backtest, paper trade, automate, and score…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "date": "2026-12-27T21:50:46+08:00",
-      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ZhuLinsen/daily_stock_analysis",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "date": "2026-12-27T21:33:50+08:00",
-      "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "kadoa-org/quant-jobs",
-      "url": "https://github.com/kadoa-org/quant-jobs",
-      "date": "2026-12-27T18:50:30+08:00",
-      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -468,16 +488,6 @@ window.SITE_FEED = {
       "url": "https://github.com/HMphysics/Strategies-OMA-Quant",
       "date": "2026-12-27T06:08:06+08:00",
       "summary": "📚 216 quant books → strategies audited by an anti-overfitting engine. Only survivors get published · 216 libros quant, solo publicamos lo que sobrevive. ⭐ Sh…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "0xArchiveIO/0xarchive-quant",
-      "url": "https://github.com/0xArchiveIO/0xarchive-quant",
-      "date": "2026-12-27T03:03:58+08:00",
-      "summary": "Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed …",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -682,16 +692,6 @@ window.SITE_FEED = {
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
-    },
-    {
-      "title": "lballabio/QuantLib",
-      "url": "https://github.com/lballabio/QuantLib",
-      "date": "2026-12-24T20:40:38+08:00",
-      "summary": "The QuantLib C++ library",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "How Fair Can Auto-Deleveraging Be Without Increasing Risk?",
@@ -2999,5 +2999,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "be40231ebcd3cae9aad0e7cc83ea052c"
+  "signature": "aa0f2e194be5c9424658921bd9bd5434"
 };
