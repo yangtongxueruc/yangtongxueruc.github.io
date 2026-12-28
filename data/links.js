@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-29T04:55:20+08:00",
-  "generated_at_human": "2026-12-29 04:55",
+  "generated_at": "2026-12-29T07:02:35+08:00",
+  "generated_at_human": "2026-12-29 07:02",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1270,
+      "ms": 1226,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 175,
+      "ms": 5347,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 446,
+      "ms": 478,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 431,
+      "ms": 499,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 317,
+      "ms": 286,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1173,
+      "ms": 1067,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1232,
+      "ms": 1075,
       "http": 200
     }
   ],
@@ -136,8 +136,38 @@ window.SITE_FEED = {
     {
       "title": "JerBouma/FinanceToolkit",
       "url": "https://github.com/JerBouma/FinanceToolkit",
-      "date": "2026-12-29T04:54:22+08:00",
+      "date": "2026-12-29T06:37:08+08:00",
       "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "TNT-Likely/PanWatch",
+      "url": "https://github.com/TNT-Likely/PanWatch",
+      "date": "2026-12-29T05:01:18+08:00",
+      "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "lballabio/QuantLib",
+      "url": "https://github.com/lballabio/QuantLib",
+      "date": "2026-12-29T04:57:28+08:00",
+      "summary": "The QuantLib C++ library",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "coding-kitties/investing-algorithm-framework",
+      "url": "https://github.com/coding-kitties/investing-algorithm-framework",
+      "date": "2026-12-29T04:23:46+08:00",
+      "summary": "Framework for quantitative trading. Complete framework for development, backtesting, and deploying automated trading algorithms and trading bots.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -160,16 +190,6 @@ window.SITE_FEED = {
       "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "lballabio/QuantLib",
-      "url": "https://github.com/lballabio/QuantLib",
-      "date": "2026-12-29T03:03:07+08:00",
-      "summary": "The QuantLib C++ library",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -438,16 +458,6 @@ window.SITE_FEED = {
       "url": "https://github.com/guangxiangdebizi/FinanceMCP",
       "date": "2026-12-28T04:37:20+08:00",
       "summary": "面向 AI Agent 的金融数据与量化研究 MCP 服务器。集成 Binance、Tushare、Gildata（恒生聚源）、Qveris、Twingly 等，支持多数据源自动路由与来源追溯。可查询 A 股、港股、美股和加密资产行情，以及财报、宏观数据和财经新闻。部分公开数据免 Key。内置 610 个指标与因…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "coding-kitties/investing-algorithm-framework",
-      "url": "https://github.com/coding-kitties/investing-algorithm-framework",
-      "date": "2026-12-28T03:29:27+08:00",
-      "summary": "Framework for quantitative trading. Complete framework for development, backtesting, and deploying automated trading algorithms and trading bots.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -910,16 +920,6 @@ window.SITE_FEED = {
       "url": "https://github.com/austin-starks/Public-Portfolio-Challenge",
       "date": "2026-12-22T05:38:28+08:00",
       "summary": "4 AI agents. One runbook. Real $25K, live and verifiable. Currently +22.85%.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "TNT-Likely/PanWatch",
-      "url": "https://github.com/TNT-Likely/PanWatch",
-      "date": "2026-12-21T23:29:19+08:00",
-      "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -2999,5 +2999,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "aa0f2e194be5c9424658921bd9bd5434"
+  "signature": "23ec13e9ddb11f06d31e62aa4f5fabc0"
 };
