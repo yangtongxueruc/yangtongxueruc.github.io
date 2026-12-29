@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T22:00:19+08:00",
-  "generated_at_human": "2026-12-29 22:00",
+  "generated_at": "2026-12-30T04:52:23+08:00",
+  "generated_at_human": "2026-12-30 04:52",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -18,8 +18,8 @@
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 294,
-    "items_added": 0,
+    "items": 295,
+    "items_added": 1,
     "archive_max": 3000
   },
   "sources": [
@@ -31,7 +31,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1026,
+      "ms": 1157,
       "http": 200
     },
     {
@@ -42,7 +42,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 383,
+      "ms": 287,
       "http": 200
     },
     {
@@ -53,7 +53,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 607,
+      "ms": 707,
       "http": 200
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 619,
+      "ms": 630,
       "http": 200
     },
     {
@@ -75,7 +75,7 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 302,
+      "ms": 402,
       "http": 200
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1125,
+      "ms": 1142,
       "http": 200
     },
     {
@@ -97,13 +97,23 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1136,
+      "ms": 1088,
       "http": 200
     }
   ],
   "items": [
     {
-      "title": "Codeforces Round (Div. 2)",
+      "title": "Educational Codeforces Round 198 (Rated for Div. 2)",
+      "url": "https://codeforces.com/contest/2308",
+      "date": "2027-01-12T22:35:00+08:00",
+      "summary": "",
+      "source": "codeforces",
+      "source_name": "Codeforces",
+      "kind": "算法竞赛",
+      "family": "codeforces"
+    },
+    {
+      "title": "Codeforces Round 1145 (Div. 2)",
       "url": "https://codeforces.com/contest/2307",
       "date": "2027-01-07T22:35:00+08:00",
       "summary": "",
@@ -123,6 +133,96 @@
       "family": "codeforces"
     },
     {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-30T04:47:02+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-30T03:29:56+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "jesse-ai/jesse",
+      "url": "https://github.com/jesse-ai/jesse",
+      "date": "2026-12-30T02:56:57+08:00",
+      "summary": "An advanced trading bot written in Python",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Lumiwealth/lumibot",
+      "url": "https://github.com/Lumiwealth/lumibot",
+      "date": "2026-12-30T02:53:10+08:00",
+      "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Barca0412/Introduction-to-Quantitative-Finance",
+      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+      "date": "2026-12-30T02:30:12+08:00",
+      "summary": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × fin…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "banbox/banbot",
+      "url": "https://github.com/banbox/banbot",
+      "date": "2026-12-30T02:09:45+08:00",
+      "summary": "a high-performance, easy-to-use, multi-symbol, multi-strategy, multi-period, multi-account event-driven trading bot",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "kadoa-org/quant-jobs",
+      "url": "https://github.com/kadoa-org/quant-jobs",
+      "date": "2026-12-30T00:48:57+08:00",
+      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "qusong0627/QuantMind",
+      "url": "https://github.com/qusong0627/QuantMind",
+      "date": "2026-12-30T00:39:36+08:00",
+      "summary": "QuantMind（量化大脑）开源版是一款面向个人开发者与投研团队的 AI 原生多市场量化交易平台。深度集成微软 Qlib、RD-Agent 因子演化与 QuantBot全能工作台，提供从 300+ 维因子挖掘、13 种机器学习与深度学习模型工场、Qlib 高性能回测、截面批量推理、7x24 实时舆情情绪分析，到…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "AllenPan-Git/SimpleQuant",
+      "url": "https://github.com/AllenPan-Git/SimpleQuant",
+      "date": "2026-12-29T23:20:51+08:00",
+      "summary": "低代码的 A 股量化回测工具 · Low-code quant backtesting for China A-shares",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "Good Bye 2026",
       "url": "https://codeforces.com/contest/2301",
       "date": "2026-12-29T22:35:00+08:00",
@@ -133,30 +233,10 @@
       "family": "codeforces"
     },
     {
-      "title": "Barca0412/Introduction-to-Quantitative-Finance",
-      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
-      "date": "2026-12-29T21:59:23+08:00",
-      "summary": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × fin…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "JerBouma/FinanceToolkit",
       "url": "https://github.com/JerBouma/FinanceToolkit",
       "date": "2026-12-29T21:57:41+08:00",
       "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-29T21:42:54+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -304,32 +384,12 @@
       "mid": "2247485556"
     },
     {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-29T10:38:37+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "open-winmale/wmshare",
       "url": "https://github.com/open-winmale/wmshare",
       "date": "2026-12-29T09:51:19+08:00",
       "summary": "Python 财经数据 SDK（A股/港股/美股）：K线/分时/资金流/财报/估值分位，SDK 目录 3056 指标码（开放平台公开目录 2979），MCP（本地 stdio + 官方远程托管 https://api.winmale.com/v1/mcp）+ Agent Skills，国内优先 WorkBuddy…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Lumiwealth/lumibot",
-      "url": "https://github.com/Lumiwealth/lumibot",
-      "date": "2026-12-29T09:14:26+08:00",
-      "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -380,16 +440,6 @@
       "summary": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "kadoa-org/quant-jobs",
-      "url": "https://github.com/kadoa-org/quant-jobs",
-      "date": "2026-12-29T01:15:34+08:00",
-      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -685,16 +735,6 @@
       "family": "github"
     },
     {
-      "title": "qusong0627/QuantMind",
-      "url": "https://github.com/qusong0627/QuantMind",
-      "date": "2026-12-26T00:58:07+08:00",
-      "summary": "QuantMind（量化大脑）开源版是一款面向个人开发者与投研团队的 AI 原生多市场量化交易平台。深度集成微软 Qlib、RD-Agent 因子演化与 QuantBot全能工作台，提供从 300+ 维因子挖掘、13 种机器学习与深度学习模型工场、Qlib 高性能回测、截面批量推理、7x24 实时舆情情绪分析，到…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "zzhahn/a_stock_level2_data",
       "url": "https://github.com/zzhahn/a_stock_level2_data",
       "date": "2026-12-25T18:35:59+08:00",
@@ -870,16 +910,6 @@
       "url": "https://github.com/LuxAlgo/PineTS",
       "date": "2026-12-23T23:22:15+08:00",
       "summary": "Run Pine Script® anywhere. PineTS is LuxAlgo's open-source Pine Script® runtime for Node.js and the browser.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "banbox/banbot",
-      "url": "https://github.com/banbox/banbot",
-      "date": "2026-12-23T22:57:18+08:00",
-      "summary": "a high-performance, easy-to-use, multi-symbol, multi-strategy, multi-period, multi-account event-driven trading bot",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -1078,16 +1108,6 @@
       "family": "github"
     },
     {
-      "title": "AllenPan-Git/SimpleQuant",
-      "url": "https://github.com/AllenPan-Git/SimpleQuant",
-      "date": "2026-12-19T14:06:50+08:00",
-      "summary": "低代码的 A 股量化回测工具 · Low-code quant backtesting for China A-shares",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors",
       "url": "https://arxiv.org/abs/2612.31948v1",
       "date": "2026-12-19T12:57:09+08:00",
@@ -1202,16 +1222,6 @@
       "url": "https://github.com/akfamily/akhub",
       "date": "2026-12-17T18:45:08+08:00",
       "summary": "AKHub：金融与经济数据工具、数据源、量化投研框架和学习资源合集 | A curated hub of financial data tools, data sources, quant research frameworks and learning resources",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "jesse-ai/jesse",
-      "url": "https://github.com/jesse-ai/jesse",
-      "date": "2026-12-17T03:56:33+08:00",
-      "summary": "An advanced trading bot written in Python",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -3070,5 +3080,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "87d053b0b75299bf75d23b309264a280"
+  "signature": "6ecefbe3af286b300e2dbb64214aa28b"
 }
