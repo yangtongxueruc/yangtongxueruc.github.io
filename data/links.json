@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T07:02:35+08:00",
-  "generated_at_human": "2026-12-29 07:02",
+  "generated_at": "2026-12-29T11:31:55+08:00",
+  "generated_at_human": "2026-12-29 11:31",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -18,8 +18,8 @@
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 287,
-    "items_added": 0,
+    "items": 289,
+    "items_added": 1,
     "archive_max": 3000
   },
   "sources": [
@@ -31,7 +31,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1226,
+      "ms": 1027,
       "http": 200
     },
     {
@@ -42,7 +42,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 5347,
+      "ms": 199,
       "http": 200
     },
     {
@@ -53,7 +53,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 478,
+      "ms": 452,
       "http": 200
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 499,
+      "ms": 500,
       "http": 200
     },
     {
@@ -75,7 +75,7 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 286,
+      "ms": 183,
       "http": 200
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1067,
+      "ms": 1166,
       "http": 200
     },
     {
@@ -97,7 +97,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1075,
+      "ms": 1086,
       "http": 200
     }
   ],
@@ -131,6 +131,97 @@
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
+    },
+    {
+      "title": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "date": "2026-12-29T11:29:37+08:00",
+      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Barca0412/Introduction-to-Quantitative-Finance",
+      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+      "date": "2026-12-29T11:19:10+08:00",
+      "summary": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × fin…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "jundizhou/easy-stock",
+      "url": "https://github.com/jundizhou/easy-stock",
+      "date": "2026-12-29T11:13:04+08:00",
+      "summary": "A股AI 投研量化",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "date": "2026-12-29T11:01:11+08:00",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "HRT 开源 Chronon：量化研究集群的性能分析与优化",
+      "url": "https://mp.weixin.qq.com/s/dZ8RyedBdAtkE_SAlASFpg",
+      "date": "2026-12-29T11:00:00+08:00",
+      "summary": "来源：Hudson River Trading（HRT）技术博客 The HRT Beat 作者：Pablo Galindo Salgado Hudson River Trading（HRT）近日开源了高性能采样式性能分析工具 Chrono",
+      "source": "wechat-manual",
+      "source_name": "狄奥尼索斯之歌",
+      "kind": "公众号",
+      "manual": true,
+      "mid": "2247485556"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-29T10:38:37+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "open-winmale/wmshare",
+      "url": "https://github.com/open-winmale/wmshare",
+      "date": "2026-12-29T09:51:19+08:00",
+      "summary": "Python 财经数据 SDK（A股/港股/美股）：K线/分时/资金流/财报/估值分位，SDK 目录 3056 指标码（开放平台公开目录 2979），MCP（本地 stdio + 官方远程托管 https://api.winmale.com/v1/mcp）+ Agent Skills，国内优先 WorkBuddy…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Lumiwealth/lumibot",
+      "url": "https://github.com/Lumiwealth/lumibot",
+      "date": "2026-12-29T09:14:26+08:00",
+      "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Blave-TW/blave-agent",
+      "url": "https://github.com/Blave-TW/blave-agent",
+      "date": "2026-12-29T08:33:47+08:00",
+      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
     },
     {
       "title": "JerBouma/FinanceToolkit",
@@ -183,26 +274,6 @@
       "family": "github"
     },
     {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-29T03:30:03+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Barca0412/Introduction-to-Quantitative-Finance",
-      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
-      "date": "2026-12-29T02:21:58+08:00",
-      "summary": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × fin…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "StockSharp/StockSharp",
       "url": "https://github.com/StockSharp/StockSharp",
       "date": "2026-12-29T01:57:53+08:00",
@@ -219,16 +290,6 @@
       "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "date": "2026-12-29T00:35:32+08:00",
-      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -267,16 +328,6 @@
       "url": "https://github.com/questdb/questdb",
       "date": "2026-12-28T19:57:56+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "OpenByteInc/QuantDinger",
-      "url": "https://github.com/OpenByteInc/QuantDinger",
-      "date": "2026-12-28T19:57:53+08:00",
-      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -323,30 +374,10 @@
       "family": "github"
     },
     {
-      "title": "open-winmale/wmshare",
-      "url": "https://github.com/open-winmale/wmshare",
-      "date": "2026-12-28T18:41:12+08:00",
-      "summary": "Python 财经数据 SDK（A股/港股/美股）：K线/分时/资金流/财报/估值分位，SDK 目录 3056 指标码（开放平台公开目录 2979），MCP（本地 stdio + 官方远程托管 https://api.winmale.com/v1/mcp）+ Agent Skills，国内优先 WorkBuddy…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "akfamily/akquant",
       "url": "https://github.com/akfamily/akquant",
       "date": "2026-12-28T17:48:19+08:00",
       "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "jundizhou/easy-stock",
-      "url": "https://github.com/jundizhou/easy-stock",
-      "date": "2026-12-28T16:51:55+08:00",
-      "summary": "A股AI 投研量化",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -417,16 +448,6 @@
       "url": "https://github.com/TA-Lib/ta-lib-python",
       "date": "2026-12-28T07:25:44+08:00",
       "summary": "Python wrapper for TA-Lib (http://ta-lib.org/).",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Lumiwealth/lumibot",
-      "url": "https://github.com/Lumiwealth/lumibot",
-      "date": "2026-12-28T06:50:51+08:00",
-      "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -603,14 +624,14 @@
       "family": "github"
     },
     {
-      "title": "Blave-TW/blave-agent",
-      "url": "https://github.com/Blave-TW/blave-agent",
-      "date": "2026-12-25T10:03:51+08:00",
-      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
+      "title": "State-Conditional Trading Behavior Across Onchain Execution Identities",
+      "url": "https://arxiv.org/abs/2612.41768v1",
+      "date": "2026-12-25T12:55:26+08:00",
+      "summary": "Uniswap v3 swaps are signed by addresses whose trades can be followed over time. If addresses respond differently to market conditions, modeling this should improve order-flow forecasts. Two models gi",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
     },
     {
       "title": "wshobson/maverick-mcp",
@@ -2998,5 +3019,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "23ec13e9ddb11f06d31e62aa4f5fabc0"
+  "signature": "06de119047e9c2c044ab1266e3e361d9"
 }
