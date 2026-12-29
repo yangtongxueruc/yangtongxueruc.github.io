@@ -19,7 +19,7 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 289,
+    "items": 290,
     "items_added": 1,
     "archive_max": 3000
   },
@@ -503,6 +503,17 @@ window.SITE_FEED = {
       "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
+    },
+    {
+      "title": "Bridgewater：AI 分析师如何保守秘密",
+      "url": "https://mp.weixin.qq.com/s/D0omoUPUvOGSOJEwrUncDw",
+      "date": "2026-12-27T11:00:00+08:00",
+      "summary": "分享来源：AI Engineer 分享者：Aaron Linsky，Bridgewater 产品工程负责人；Nikhil Benesch，turbopuffer CTO 当 AI Agent 成为金融机构的分析师，它不仅需要找到有价值的信息",
+      "source": "wechat-manual",
+      "source_name": "狄奥尼索斯之歌",
+      "kind": "公众号",
+      "manual": true,
+      "mid": "2247485557"
     },
     {
       "title": "jianweiweng05/qsx-strategy-score",
@@ -3020,5 +3031,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "06de119047e9c2c044ab1266e3e361d9"
+  "signature": "81f85a86e1264d93339a04adfb80e587"
 };
