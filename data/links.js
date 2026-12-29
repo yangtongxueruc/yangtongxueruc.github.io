@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-29T12:59:19+08:00",
-  "generated_at_human": "2026-12-29 12:59",
+  "generated_at": "2026-12-29T20:49:44+08:00",
+  "generated_at_human": "2026-12-29 20:49",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 291,
-    "items_added": 1,
+    "items": 294,
+    "items_added": 3,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1354,
+      "ms": 1142,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 226,
+      "ms": 262,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 435,
+      "ms": 551,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 458,
+      "ms": 563,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 243,
+      "ms": 269,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1151,
+      "ms": 1030,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1182,
+      "ms": 1034,
       "http": 200
     }
   ],
@@ -134,6 +134,96 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "jundizhou/easy-stock",
+      "url": "https://github.com/jundizhou/easy-stock",
+      "date": "2026-12-29T20:49:25+08:00",
+      "summary": "A股AI 投研量化",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-29T20:49:14+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ArturSepp/QuantInvestStrats",
+      "url": "https://github.com/ArturSepp/QuantInvestStrats",
+      "date": "2026-12-29T20:34:41+08:00",
+      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Barca0412/Introduction-to-Quantitative-Finance",
+      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+      "date": "2026-12-29T20:11:21+08:00",
+      "summary": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × fin…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2026-12-29T19:54:52+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "TNT-Likely/PanWatch",
+      "url": "https://github.com/TNT-Likely/PanWatch",
+      "date": "2026-12-29T19:42:06+08:00",
+      "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "HMphysics/Strategies-OMA-Quant",
+      "url": "https://github.com/HMphysics/Strategies-OMA-Quant",
+      "date": "2026-12-29T19:19:58+08:00",
+      "summary": "📚 216 quant books → strategies audited by an anti-overfitting engine. Only survivors get published · 216 libros quant, solo publicamos lo que sobrevive. ⭐ Sh…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "AlphaPilotHQ/apilot",
+      "url": "https://github.com/AlphaPilotHQ/apilot",
+      "date": "2026-12-29T19:07:56+08:00",
+      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "2026 是否重演 2000 年？五位量化管理人解析 AI 泡沫与趋势策略",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247495123&idx=1&sn=7f5ff1b4c67c3159e2c73fde98dd6980&chksm=ce7d8acdf90a03dbed97010d2ea9496e0e326f21316e973034a0a5a0d883402060a23162dcc4#rd",
+      "date": "2026-12-29T15:30:00+08:00",
+      "summary": "",
+      "source": "wechat-quantml-deep",
+      "source_name": "QuantML · 深度研究",
+      "kind": "公众号",
+      "family": "wechat-19884288"
+    },
+    {
       "title": "OpenByteInc/QuantDinger",
       "url": "https://github.com/OpenByteInc/QuantDinger",
       "date": "2026-12-29T12:42:41+08:00",
@@ -150,26 +240,6 @@ window.SITE_FEED = {
       "summary": "A 股超短线游资心法 Skill：情绪周期、龙头战法、复盘模板，适配 Claude Code / Hermes / OpenClaw（学习用，不构成投资建议） ｜ 微信 AIPMAndy · 官网 https://metaver.vip/",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Barca0412/Introduction-to-Quantitative-Finance",
-      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
-      "date": "2026-12-29T11:19:10+08:00",
-      "summary": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × fin…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "jundizhou/easy-stock",
-      "url": "https://github.com/jundizhou/easy-stock",
-      "date": "2026-12-29T11:13:04+08:00",
-      "summary": "A股AI 投研量化",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -241,16 +311,6 @@ window.SITE_FEED = {
       "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "TNT-Likely/PanWatch",
-      "url": "https://github.com/TNT-Likely/PanWatch",
-      "date": "2026-12-29T05:01:18+08:00",
-      "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -329,16 +389,6 @@ window.SITE_FEED = {
       "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
       "date": "2026-12-28T20:03:22+08:00",
       "summary": "QuantJourney Backtester",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-28T19:57:56+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -515,6 +565,26 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
+      "title": "How Much Does the Fill Model Matter? Fill Realism, Volume Matching and Placebo Tests in Market-Making Simulations on Binance Perpetuals",
+      "url": "https://arxiv.org/abs/2612.43433v1",
+      "date": "2026-12-27T18:29:34+08:00",
+      "summary": "Backtests of passive market making depend on their fill model and on the baseline they are compared with. Using Tardis five-level order-book snapshots and trades for Binance perpetual futures, we show",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
+    },
+    {
+      "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+      "url": "https://arxiv.org/abs/2612.43316v1",
+      "date": "2026-12-27T15:19:10+08:00",
+      "summary": "LLM agents are moving from summarising markets to acting in them, so a manipulated or stale-data trading agent can create irreversible financial positions. We propose WATCHER, a seven-layer control ar",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
+    },
+    {
       "title": "Bridgewater：AI 分析师如何保守秘密",
       "url": "https://mp.weixin.qq.com/s/D0omoUPUvOGSOJEwrUncDw",
       "date": "2026-12-27T11:00:00+08:00",
@@ -530,26 +600,6 @@ window.SITE_FEED = {
       "url": "https://github.com/jianweiweng05/qsx-strategy-score",
       "date": "2026-12-27T09:38:03+08:00",
       "summary": "Free open-source backtest screener. Compare returns and drawdown with buy and hold, check timing evidence, and measure winning-trade concentration from a CSV.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "HMphysics/Strategies-OMA-Quant",
-      "url": "https://github.com/HMphysics/Strategies-OMA-Quant",
-      "date": "2026-12-27T06:08:06+08:00",
-      "summary": "📚 216 quant books → strategies audited by an anti-overfitting engine. Only survivors get published · 216 libros quant, solo publicamos lo que sobrevive. ⭐ Sh…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ArturSepp/QuantInvestStrats",
-      "url": "https://github.com/ArturSepp/QuantInvestStrats",
-      "date": "2026-12-27T02:38:26+08:00",
-      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -586,32 +636,12 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-26T15:58:49+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "simonlin1212/a-stock-data",
       "url": "https://github.com/simonlin1212/a-stock-data",
       "date": "2026-12-26T10:26:50+08:00",
       "summary": "A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-l…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "AlphaPilotHQ/apilot",
-      "url": "https://github.com/AlphaPilotHQ/apilot",
-      "date": "2026-12-26T09:27:54+08:00",
-      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -3041,5 +3071,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "79af8f1c7b7a4c483e00aaec68cbe3b9"
+  "signature": "a8f69f927038770bce3e924e9ba4d8d0"
 };
