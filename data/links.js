@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-29T11:31:55+08:00",
-  "generated_at_human": "2026-12-29 11:31",
+  "generated_at": "2026-12-29T12:59:19+08:00",
+  "generated_at_human": "2026-12-29 12:59",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,7 +19,7 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 290,
+    "items": 291,
     "items_added": 1,
     "archive_max": 3000
   },
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1027,
+      "ms": 1354,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 199,
+      "ms": 226,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 452,
+      "ms": 435,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 500,
+      "ms": 458,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 183,
+      "ms": 243,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1166,
+      "ms": 1151,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1086,
+      "ms": 1182,
       "http": 200
     }
   ],
@@ -136,10 +136,20 @@ window.SITE_FEED = {
     {
       "title": "OpenByteInc/QuantDinger",
       "url": "https://github.com/OpenByteInc/QuantDinger",
-      "date": "2026-12-29T11:29:37+08:00",
+      "date": "2026-12-29T12:42:41+08:00",
       "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "AIPMAndy/youzi-trading-skill",
+      "url": "https://github.com/AIPMAndy/youzi-trading-skill",
+      "date": "2026-12-29T12:19:37+08:00",
+      "summary": "A 股超短线游资心法 Skill：情绪周期、龙头战法、复盘模板，适配 Claude Code / Hermes / OpenClaw（学习用，不构成投资建议） ｜ 微信 AIPMAndy · 官网 https://metaver.vip/",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -3031,5 +3041,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "81f85a86e1264d93339a04adfb80e587"
+  "signature": "79af8f1c7b7a4c483e00aaec68cbe3b9"
 };
