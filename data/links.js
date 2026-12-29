@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-29T20:49:44+08:00",
-  "generated_at_human": "2026-12-29 20:49",
+  "generated_at": "2026-12-29T22:00:19+08:00",
+  "generated_at_human": "2026-12-29 22:00",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -20,7 +20,7 @@ window.SITE_FEED = {
     "sources_failed": 0,
     "failed_sources": [],
     "items": 294,
-    "items_added": 3,
+    "items_added": 0,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1142,
+      "ms": 1026,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 262,
+      "ms": 383,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 551,
+      "ms": 607,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 563,
+      "ms": 619,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 269,
+      "ms": 302,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1030,
+      "ms": 1125,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1034,
+      "ms": 1136,
       "http": 200
     }
   ],
@@ -134,10 +134,20 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "jundizhou/easy-stock",
-      "url": "https://github.com/jundizhou/easy-stock",
-      "date": "2026-12-29T20:49:25+08:00",
-      "summary": "A股AI 投研量化",
+      "title": "Barca0412/Introduction-to-Quantitative-Finance",
+      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+      "date": "2026-12-29T21:59:23+08:00",
+      "summary": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × fin…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "JerBouma/FinanceToolkit",
+      "url": "https://github.com/JerBouma/FinanceToolkit",
+      "date": "2026-12-29T21:57:41+08:00",
+      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -146,10 +156,50 @@ window.SITE_FEED = {
     {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-29T20:49:14+08:00",
+      "date": "2026-12-29T21:42:54+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Fincept-Corporation/FinceptTerminal",
+      "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+      "date": "2026-12-29T21:35:20+08:00",
+      "summary": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive ex…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "chengzuopeng/stock-sdk",
+      "url": "https://github.com/chengzuopeng/stock-sdk",
+      "date": "2026-12-29T21:30:37+08:00",
+      "summary": "为前端设计的无需 Python、无需后端服务、零依赖的获取股票数据 JavaScript SDK。",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "jundizhou/easy-stock",
+      "url": "https://github.com/jundizhou/easy-stock",
+      "date": "2026-12-29T21:09:13+08:00",
+      "summary": "A股AI 投研量化",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Bozkurt2002/hedge",
+      "url": "https://github.com/Bozkurt2002/hedge",
+      "date": "2026-12-29T20:46:44+08:00",
+      "summary": "Hedge; file integrity and backup tool for Windows desktop; scheduled snapshot verification, hash-based corruption detection, restore points.",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -158,16 +208,6 @@ window.SITE_FEED = {
       "url": "https://github.com/ArturSepp/QuantInvestStrats",
       "date": "2026-12-29T20:34:41+08:00",
       "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Barca0412/Introduction-to-Quantitative-Finance",
-      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
-      "date": "2026-12-29T20:11:21+08:00",
-      "summary": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × fin…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -301,16 +341,6 @@ window.SITE_FEED = {
       "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "JerBouma/FinanceToolkit",
-      "url": "https://github.com/JerBouma/FinanceToolkit",
-      "date": "2026-12-29T06:37:08+08:00",
-      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -746,16 +776,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "Bozkurt2002/hedge",
-      "url": "https://github.com/Bozkurt2002/hedge",
-      "date": "2026-12-24T23:32:22+08:00",
-      "summary": "Hedge; file integrity and backup tool for Windows desktop; scheduled snapshot verification, hash-based corruption detection, restore points.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "stefan-jansen/machine-learning-for-trading",
       "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
       "date": "2026-12-24T22:54:24+08:00",
@@ -1008,16 +1028,6 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     },
     {
-      "title": "chengzuopeng/stock-sdk",
-      "url": "https://github.com/chengzuopeng/stock-sdk",
-      "date": "2026-12-21T15:08:29+08:00",
-      "summary": "为前端设计的无需 Python、无需后端服务、零依赖的获取股票数据 JavaScript SDK。",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "hugo2046/QuantsPlaybook",
       "url": "https://github.com/hugo2046/QuantsPlaybook",
       "date": "2026-12-21T13:40:58+08:00",
@@ -1193,16 +1203,6 @@ window.SITE_FEED = {
       "url": "https://github.com/akfamily/akhub",
       "date": "2026-12-17T18:45:08+08:00",
       "summary": "AKHub：金融与经济数据工具、数据源、量化投研框架和学习资源合集 | A curated hub of financial data tools, data sources, quant research frameworks and learning resources",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Fincept-Corporation/FinceptTerminal",
-      "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
-      "date": "2026-12-17T16:20:46+08:00",
-      "summary": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive ex…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -3071,5 +3071,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "a8f69f927038770bce3e924e9ba4d8d0"
+  "signature": "87d053b0b75299bf75d23b309264a280"
 };
