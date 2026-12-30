@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-30T09:57:34+08:00",
-  "generated_at_human": "2026-12-30 09:57",
+  "generated_at": "2026-12-30T10:17:38+08:00",
+  "generated_at_human": "2026-12-30 10:17",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1428,
+      "ms": 1471,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 297,
+      "ms": 117,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 484,
+      "ms": 426,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 428,
+      "ms": 452,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 295,
+      "ms": 217,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1160,
+      "ms": 1171,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1125,
+      "ms": 1147,
       "http": 200
     }
   ],
@@ -134,6 +134,26 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "QuantJourneyOrg/quantjourney-bt",
+      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
+      "date": "2026-12-30T10:16:47+08:00",
+      "summary": "QuantJourney Backtester",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-30T10:08:09+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "Barca0412/Introduction-to-Quantitative-Finance",
       "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
       "date": "2026-12-30T09:57:24+08:00",
@@ -160,26 +180,6 @@ window.SITE_FEED = {
       "summary": "A股AI 投研量化",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "QuantJourneyOrg/quantjourney-bt",
-      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
-      "date": "2026-12-30T09:43:28+08:00",
-      "summary": "QuantJourney Backtester",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-30T09:16:11+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -3081,5 +3081,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "1f2381198a6379d31177ec5f1effaa5c"
+  "signature": "df9ab5d7ce52e841c158c745783c5f2f"
 };
