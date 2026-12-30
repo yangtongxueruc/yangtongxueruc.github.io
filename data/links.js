@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-30T17:56:48+08:00",
-  "generated_at_human": "2026-12-30 17:56",
+  "generated_at": "2026-12-31T06:34:32+08:00",
+  "generated_at_human": "2026-12-31 06:34",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1032,
+      "ms": 1567,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 150,
+      "ms": 282,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 478,
+      "ms": 574,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 461,
+      "ms": 536,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 332,
+      "ms": 311,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1010,
+      "ms": 1079,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1076,
+      "ms": 1324,
       "http": 200
     }
   ],
@@ -132,6 +132,96 @@ window.SITE_FEED = {
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
+    },
+    {
+      "title": "facioquo/stock-indicators-dotnet",
+      "url": "https://github.com/facioquo/stock-indicators-dotnet",
+      "date": "2026-12-31T06:27:34+08:00",
+      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "stefan-jansen/machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "date": "2026-12-31T06:12:37+08:00",
+      "summary": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-31T06:09:15+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ArturSepp/QuantInvestStrats",
+      "url": "https://github.com/ArturSepp/QuantInvestStrats",
+      "date": "2026-12-31T06:00:28+08:00",
+      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Lumiwealth/lumibot",
+      "url": "https://github.com/Lumiwealth/lumibot",
+      "date": "2026-12-31T05:48:36+08:00",
+      "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-31T03:56:37+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "qusong0627/QuantMind",
+      "url": "https://github.com/qusong0627/QuantMind",
+      "date": "2026-12-31T03:09:25+08:00",
+      "summary": "开源企业级 AI 量化投研与模拟交易平台，支持 Qlib/Pandas 双引擎、自动因子挖掘、13 种模型、QuantBot 与 MCP。 | Open-source, enterprise-grade, self-hosted AI quantitative research and paper trading…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "akfamily/akquant",
+      "url": "https://github.com/akfamily/akquant",
+      "date": "2026-12-31T01:20:50+08:00",
+      "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "zzhahn/a_stock_level2_data",
+      "url": "https://github.com/zzhahn/a_stock_level2_data",
+      "date": "2026-12-30T21:39:01+08:00",
+      "summary": "A股level2行情数据接口 level2行情 level2数据 level2接口 level2实时行情 L2实时行情 level2实时 L2实时 实时level2 实时L2 实时行情 level2行情数据 level2数据接口 股票level2 A股level2 L2行情 L2数据 L2接口 逐笔成交 逐笔成交…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
     },
     {
       "title": "kadoa-org/quant-jobs",
@@ -204,30 +294,10 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "Lumiwealth/lumibot",
-      "url": "https://github.com/Lumiwealth/lumibot",
-      "date": "2026-12-30T16:13:15+08:00",
-      "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "jundizhou/easy-stock",
       "url": "https://github.com/jundizhou/easy-stock",
       "date": "2026-12-30T16:07:14+08:00",
       "summary": "A股AI 投研量化",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-30T10:08:09+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -240,16 +310,6 @@ window.SITE_FEED = {
       "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-30T07:58:01+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -304,16 +364,6 @@ window.SITE_FEED = {
       "family": "arxiv-qfin"
     },
     {
-      "title": "qusong0627/QuantMind",
-      "url": "https://github.com/qusong0627/QuantMind",
-      "date": "2026-12-30T00:39:36+08:00",
-      "summary": "QuantMind（量化大脑）开源版是一款面向个人开发者与投研团队的 AI 原生多市场量化交易平台。深度集成微软 Qlib、RD-Agent 因子演化与 QuantBot全能工作台，提供从 300+ 维因子挖掘、13 种机器学习与深度学习模型工场、Qlib 高性能回测、截面批量推理、7x24 实时舆情情绪分析，到…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "AllenPan-Git/SimpleQuant",
       "url": "https://github.com/AllenPan-Git/SimpleQuant",
       "date": "2026-12-29T23:20:51+08:00",
@@ -358,16 +408,6 @@ window.SITE_FEED = {
       "url": "https://github.com/chengzuopeng/stock-sdk",
       "date": "2026-12-29T21:30:37+08:00",
       "summary": "为前端设计的无需 Python、无需后端服务、零依赖的获取股票数据 JavaScript SDK。",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ArturSepp/QuantInvestStrats",
-      "url": "https://github.com/ArturSepp/QuantInvestStrats",
-      "date": "2026-12-29T20:34:41+08:00",
-      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -575,16 +615,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "akfamily/akquant",
-      "url": "https://github.com/akfamily/akquant",
-      "date": "2026-12-28T17:48:19+08:00",
-      "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "rolling-panda-san/notebooks",
       "url": "https://github.com/rolling-panda-san/notebooks",
       "date": "2026-12-28T08:34:25+08:00",
@@ -599,16 +629,6 @@ window.SITE_FEED = {
       "url": "https://github.com/rootSunc/CNEquity",
       "date": "2026-12-28T08:33:27+08:00",
       "summary": "开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "facioquo/stock-indicators-dotnet",
-      "url": "https://github.com/facioquo/stock-indicators-dotnet",
-      "date": "2026-12-28T08:10:31+08:00",
-      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -776,16 +796,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "zzhahn/a_stock_level2_data",
-      "url": "https://github.com/zzhahn/a_stock_level2_data",
-      "date": "2026-12-25T18:35:59+08:00",
-      "summary": "A股level2行情数据接口 level2行情 level2数据 level2接口 level2实时行情 L2实时行情 level2实时 L2实时 实时level2 实时L2 实时行情 level2行情数据 level2数据接口 股票level2 A股level2 L2行情 L2数据 L2接口 逐笔成交 逐笔成交…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "State-Conditional Trading Behavior Across Onchain Execution Identities",
       "url": "https://arxiv.org/abs/2612.41768v1",
       "date": "2026-12-25T12:55:26+08:00",
@@ -830,16 +840,6 @@ window.SITE_FEED = {
       "url": "https://github.com/dcajasn/Riskfolio-Lib",
       "date": "2026-12-25T00:48:23+08:00",
       "summary": "Portfolio Optimization in Python",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "stefan-jansen/machine-learning-for-trading",
-      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-      "date": "2026-12-24T22:54:24+08:00",
-      "summary": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -3101,5 +3101,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "21e99054edc140a856410471a209a5cd"
+  "signature": "00b1da0884b9868a6fdd20f43b5902ce"
 };
