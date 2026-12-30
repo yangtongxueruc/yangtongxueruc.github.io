@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-30T17:35:50+08:00",
-  "generated_at_human": "2026-12-30 17:35",
+  "generated_at": "2026-12-30T17:56:48+08:00",
+  "generated_at_human": "2026-12-30 17:56",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -20,7 +20,7 @@ window.SITE_FEED = {
     "sources_failed": 0,
     "failed_sources": [],
     "items": 297,
-    "items_added": 2,
+    "items_added": 0,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1301,
+      "ms": 1032,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 199,
+      "ms": 150,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 402,
+      "ms": 478,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 428,
+      "ms": 461,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 234,
+      "ms": 332,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1390,
+      "ms": 1010,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1285,
+      "ms": 1076,
       "http": 200
     }
   ],
@@ -132,6 +132,16 @@ window.SITE_FEED = {
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
+    },
+    {
+      "title": "kadoa-org/quant-jobs",
+      "url": "https://github.com/kadoa-org/quant-jobs",
+      "date": "2026-12-30T17:47:00+08:00",
+      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
     },
     {
       "title": "Barca0412/Introduction-to-Quantitative-Finance",
@@ -292,16 +302,6 @@ window.SITE_FEED = {
       "source_name": "arXiv q-fin",
       "kind": "研究",
       "family": "arxiv-qfin"
-    },
-    {
-      "title": "kadoa-org/quant-jobs",
-      "url": "https://github.com/kadoa-org/quant-jobs",
-      "date": "2026-12-30T00:48:57+08:00",
-      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "qusong0627/QuantMind",
@@ -3101,5 +3101,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "b01c7a43dda49675e39ace8c3321f86c"
+  "signature": "21e99054edc140a856410471a209a5cd"
 };
