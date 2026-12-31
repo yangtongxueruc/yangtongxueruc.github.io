@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T23:47:37+08:00",
-  "generated_at_human": "2026-12-31 23:47",
+  "generated_at": "2027-01-01T05:35:36+08:00",
+  "generated_at_human": "2027-01-01 05:35",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -31,7 +31,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1202,
+      "ms": 1338,
       "http": 200
     },
     {
@@ -42,7 +42,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 90,
+      "ms": 252,
       "http": 200
     },
     {
@@ -53,7 +53,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 417,
+      "ms": 502,
       "http": 200
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 616,
+      "ms": 450,
       "http": 200
     },
     {
@@ -75,7 +75,7 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 247,
+      "ms": 322,
       "http": 200
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1113,
+      "ms": 1211,
       "http": 200
     },
     {
@@ -97,7 +97,7 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1134,
+      "ms": 1079,
       "http": 200
     }
   ],
@@ -133,10 +133,50 @@
       "family": "codeforces"
     },
     {
+      "title": "FinancePy-Org/FinancePy",
+      "url": "https://github.com/FinancePy-Org/FinancePy",
+      "date": "2027-01-01T04:57:32+08:00",
+      "summary": "A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "finmath/finmath-lib",
       "url": "https://github.com/finmath/finmath-lib",
-      "date": "2026-12-31T23:46:06+08:00",
+      "date": "2027-01-01T04:09:51+08:00",
       "summary": "Mathematical Finance Library: Algorithms and methodologies related to mathematical finance.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "guangxiangdebizi/FinanceMCP",
+      "url": "https://github.com/guangxiangdebizi/FinanceMCP",
+      "date": "2027-01-01T02:12:35+08:00",
+      "summary": "面向 AI Agent 的金融数据与量化研究 MCP 服务器。集成 Binance、Tushare、Gildata（恒生聚源）、Qveris、Twingly 等，支持多数据源自动路由与来源追溯。可查询 A 股、港股、美股和加密资产行情，以及财报、宏观数据和财经新闻。部分公开数据免 Key。内置 610 个指标与因…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "facioquo/stock-indicators-dotnet",
+      "url": "https://github.com/facioquo/stock-indicators-dotnet",
+      "date": "2027-01-01T02:05:23+08:00",
+      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "simonlin1212/TradingAgents-astock",
+      "url": "https://github.com/simonlin1212/TradingAgents-astock",
+      "date": "2027-01-01T01:01:56+08:00",
+      "summary": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear deb…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -145,10 +185,40 @@
     {
       "title": "qusong0627/QuantMind",
       "url": "https://github.com/qusong0627/QuantMind",
-      "date": "2026-12-31T23:44:21+08:00",
+      "date": "2027-01-01T00:40:26+08:00",
       "summary": "开源企业级 AI 量化投研与模拟交易平台，支持 Qlib/Pandas 双引擎、自动因子挖掘、13 种模型、QuantBot 与 MCP。 | Open-source, enterprise-grade, self-hosted AI quantitative research and paper trading…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "kadoa-org/quant-jobs",
+      "url": "https://github.com/kadoa-org/quant-jobs",
+      "date": "2027-01-01T00:02:11+08:00",
+      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "rootSunc/CNEquity",
+      "url": "https://github.com/rootSunc/CNEquity",
+      "date": "2026-12-31T23:56:33+08:00",
+      "summary": "开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2026-12-31T23:48:49+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -177,16 +247,6 @@
       "url": "https://github.com/ArturSepp/QuantInvestStrats",
       "date": "2026-12-31T22:58:49+08:00",
       "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "FinancePy-Org/FinancePy",
-      "url": "https://github.com/FinancePy-Org/FinancePy",
-      "date": "2026-12-31T22:29:57+08:00",
-      "summary": "A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -313,30 +373,10 @@
       "family": "github"
     },
     {
-      "title": "facioquo/stock-indicators-dotnet",
-      "url": "https://github.com/facioquo/stock-indicators-dotnet",
-      "date": "2026-12-31T06:43:22+08:00",
-      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "ZhuLinsen/alphasift",
       "url": "https://github.com/ZhuLinsen/alphasift",
       "date": "2026-12-31T06:34:44+08:00",
       "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2026-12-31T03:56:37+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -357,16 +397,6 @@
       "url": "https://github.com/zzhahn/a_stock_level2_data",
       "date": "2026-12-30T21:39:01+08:00",
       "summary": "A股level2行情数据接口 level2行情 level2数据 level2接口 level2实时行情 L2实时行情 level2实时 L2实时 实时level2 实时L2 实时行情 level2行情数据 level2数据接口 股票level2 A股level2 L2行情 L2数据 L2接口 逐笔成交 逐笔成交…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "kadoa-org/quant-jobs",
-      "url": "https://github.com/kadoa-org/quant-jobs",
-      "date": "2026-12-30T17:47:00+08:00",
-      "summary": "The most comprehensive quant job board. Includes data on jobs, firms, technologies, strategies, and much more.",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -674,16 +704,6 @@
       "family": "github"
     },
     {
-      "title": "rootSunc/CNEquity",
-      "url": "https://github.com/rootSunc/CNEquity",
-      "date": "2026-12-28T08:33:27+08:00",
-      "summary": "开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "Jane Street 如何构建另类数据体系",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247495118&idx=1&sn=b460f97745f22c31cd582ea8f004553d&chksm=ce7d8ad0f90a03c68d029283562f8d2ebf0431e6ccfc58b2275084fc51277e6b8f92e7ff8091#rd",
       "date": "2026-12-28T08:00:00+08:00",
@@ -708,16 +728,6 @@
       "url": "https://github.com/skfolio/skfolio",
       "date": "2026-12-28T06:49:23+08:00",
       "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "guangxiangdebizi/FinanceMCP",
-      "url": "https://github.com/guangxiangdebizi/FinanceMCP",
-      "date": "2026-12-28T04:37:20+08:00",
-      "summary": "面向 AI Agent 的金融数据与量化研究 MCP 服务器。集成 Binance、Tushare、Gildata（恒生聚源）、Qveris、Twingly 等，支持多数据源自动路由与来源追溯。可查询 A 股、港股、美股和加密资产行情，以及财报、宏观数据和财经新闻。部分公开数据免 Key。内置 610 个指标与因…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -1134,16 +1144,6 @@
       "summary": "Autonomous trading agents with deterministic execution. The agents propose, the system decides.",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "simonlin1212/TradingAgents-astock",
-      "url": "https://github.com/simonlin1212/TradingAgents-astock",
-      "date": "2026-12-19T16:32:29+08:00",
-      "summary": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear deb…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -3100,5 +3100,5 @@
       "family": "wechat-19884288"
     }
   ],
-  "signature": "2c0073c8013dcf9e48080cd6b729946c"
+  "signature": "497e5dc6a1b8e10fec3588851b87b239"
 }
