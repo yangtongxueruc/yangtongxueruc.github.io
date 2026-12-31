@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-31T14:53:32+08:00",
-  "generated_at_human": "2026-12-31 14:53",
+  "generated_at": "2026-12-31T15:27:55+08:00",
+  "generated_at_human": "2026-12-31 15:27",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1253,
+      "ms": 1310,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 180,
+      "ms": 127,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 398,
+      "ms": 503,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 437,
+      "ms": 403,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1236,
+      "ms": 1202,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1152,
+      "ms": 1265,
       "http": 200
     }
   ],
@@ -134,6 +134,46 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-31T15:24:04+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "BYTEX-TRADE/bytex",
+      "url": "https://github.com/BYTEX-TRADE/bytex",
+      "date": "2026-12-31T15:14:30+08:00",
+      "summary": "Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchanged in backtest, paper and live trading, deterministic, with fixed-p…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ArturSepp/QuantInvestStrats",
+      "url": "https://github.com/ArturSepp/QuantInvestStrats",
+      "date": "2026-12-31T15:13:00+08:00",
+      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "open-winmale/wmshare",
+      "url": "https://github.com/open-winmale/wmshare",
+      "date": "2026-12-31T15:07:58+08:00",
+      "summary": "Python 财经数据 SDK（A股/港股/美股）：K线/分时/资金流/财报/估值分位，SDK 目录 3056 指标码（开放平台公开目录 2979），MCP（本地 stdio + 官方远程托管 https://api.winmale.com/v1/mcp）+ Agent Skills，国内优先 WorkBuddy…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "qusong0627/QuantMind",
       "url": "https://github.com/qusong0627/QuantMind",
       "date": "2026-12-31T14:46:47+08:00",
@@ -144,30 +184,10 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "open-winmale/wmshare",
-      "url": "https://github.com/open-winmale/wmshare",
-      "date": "2026-12-31T14:43:39+08:00",
-      "summary": "Python 财经数据 SDK（A股/港股/美股）：K线/分时/资金流/财报/估值分位，SDK 目录 3056 指标码（开放平台公开目录 2979），MCP（本地 stdio + 官方远程托管 https://api.winmale.com/v1/mcp）+ Agent Skills，国内优先 WorkBuddy…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "Lumiwealth/lumibot",
       "url": "https://github.com/Lumiwealth/lumibot",
       "date": "2026-12-31T14:31:43+08:00",
       "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-31T14:11:25+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -190,16 +210,6 @@ window.SITE_FEED = {
       "summary": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ArturSepp/QuantInvestStrats",
-      "url": "https://github.com/ArturSepp/QuantInvestStrats",
-      "date": "2026-12-31T12:00:48+08:00",
-      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -985,16 +995,6 @@ window.SITE_FEED = {
       "source_name": "Codeforces",
       "kind": "算法竞赛",
       "family": "codeforces"
-    },
-    {
-      "title": "BYTEX-TRADE/bytex",
-      "url": "https://github.com/BYTEX-TRADE/bytex",
-      "date": "2026-12-22T19:11:44+08:00",
-      "summary": "Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchanged in backtest, paper and live trading, deterministic, with fixed-p…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "Engineered Price Integration and Locally Formed Trading: Evidence from Onchain Perpetuals",
@@ -3101,5 +3101,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "52a8fbc01ffbfc8e5583f4e5fd3151d0"
+  "signature": "1c1c052c7d5f76534de02d28ca7f8201"
 };
