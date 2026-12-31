@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2026-12-31T07:48:33+08:00",
-  "generated_at_human": "2026-12-31 07:48",
+  "generated_at": "2026-12-31T08:08:46+08:00",
+  "generated_at_human": "2026-12-31 08:08",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1088,
+      "ms": 916,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 85,
+      "ms": 142,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 474,
+      "ms": 581,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 487,
+      "ms": 539,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 876,
+      "ms": 318,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1112,
+      "ms": 1165,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1322,
+      "ms": 1084,
       "http": 200
     }
   ],
@@ -134,22 +134,22 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
-      "title": "HMphysics/Strategies-OMA-Quant",
-      "url": "https://github.com/HMphysics/Strategies-OMA-Quant",
-      "date": "2026-12-31T07:44:14+08:00",
-      "summary": "📚 216 quant books → strategies audited by an anti-overfitting engine. Only survivors get published · 216 libros quant, solo publicamos lo que sobrevive. ⭐ Sh…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
+      "title": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "date": "2026-12-31T08:01:08+08:00",
+      "summary": "QuestDB is a high performance, open-source, time-series database",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
     {
-      "title": "questdb/questdb",
-      "url": "https://github.com/questdb/questdb",
-      "date": "2026-12-31T07:12:10+08:00",
-      "summary": "QuestDB is a high performance, open-source, time-series database",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
+      "title": "HMphysics/Strategies-OMA-Quant",
+      "url": "https://github.com/HMphysics/Strategies-OMA-Quant",
+      "date": "2026-12-31T07:49:24+08:00",
+      "summary": "📚 216 quant books → strategies audited by an anti-overfitting engine. Only survivors get published · 216 libros quant, solo publicamos lo que sobrevive. ⭐ Sh…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -3101,5 +3101,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "a5843f2109f156166b517ba55771c6a5"
+  "signature": "11898de3c57cd07f1a79a30933dfc651"
 };
