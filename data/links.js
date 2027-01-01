@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2027-01-01T05:58:30+08:00",
-  "generated_at_human": "2027-01-01 05:58",
+  "generated_at": "2027-01-01T10:13:25+08:00",
+  "generated_at_human": "2027-01-01 10:13",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 297,
-    "items_added": 0,
+    "items": 298,
+    "items_added": 1,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1136,
+      "ms": 1300,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 148,
+      "ms": 359,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 406,
+      "ms": 420,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 437,
+      "ms": 416,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 313,
+      "ms": 240,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 906,
+      "ms": 1205,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 992,
+      "ms": 1113,
       "http": 200
     }
   ],
@@ -134,12 +134,62 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "date": "2027-01-01T09:52:10+08:00",
+      "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "skfolio/skfolio",
+      "url": "https://github.com/skfolio/skfolio",
+      "date": "2027-01-01T09:07:51+08:00",
+      "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "wilsonfreitas/awesome-quant",
+      "url": "https://github.com/wilsonfreitas/awesome-quant",
+      "date": "2027-01-01T09:02:26+08:00",
+      "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "finmath/finmath-lib",
       "url": "https://github.com/finmath/finmath-lib",
-      "date": "2027-01-01T05:56:02+08:00",
+      "date": "2027-01-01T08:47:26+08:00",
       "summary": "Mathematical Finance Library: Algorithms and methodologies related to mathematical finance.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "rolling-panda-san/notebooks",
+      "url": "https://github.com/rolling-panda-san/notebooks",
+      "date": "2027-01-01T08:34:49+08:00",
+      "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ZhuLinsen/alphasift",
+      "url": "https://github.com/ZhuLinsen/alphasift",
+      "date": "2027-01-01T06:34:29+08:00",
+      "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -364,20 +414,20 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
+      "title": "The Cost of Waiting When Mean Reversion Fails to Pay What Investors Capture after Execution and Costs",
+      "url": "https://arxiv.org/abs/2612.49486v1",
+      "date": "2026-12-31T07:31:38+08:00",
+      "summary": "A pairs trade buys one of two similar assets when it appears undervalued and sells the other. It earns a profit if the gap between their prices closes, a movement known as mean reversion. This paper e",
+      "source": "arxiv-qfin",
+      "source_name": "arXiv q-fin",
+      "kind": "研究",
+      "family": "arxiv-qfin"
+    },
+    {
       "title": "0xArchiveIO/0xarchive-quant",
       "url": "https://github.com/0xArchiveIO/0xarchive-quant",
       "date": "2026-12-31T06:44:03+08:00",
       "summary": "Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed …",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ZhuLinsen/alphasift",
-      "url": "https://github.com/ZhuLinsen/alphasift",
-      "date": "2026-12-31T06:34:44+08:00",
-      "summary": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -438,16 +488,6 @@ window.SITE_FEED = {
       "url": "https://github.com/jundizhou/easy-stock",
       "date": "2026-12-30T16:07:14+08:00",
       "summary": "A股AI 投研量化",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "wilsonfreitas/awesome-quant",
-      "url": "https://github.com/wilsonfreitas/awesome-quant",
-      "date": "2026-12-30T09:02:42+08:00",
-      "summary": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -635,16 +675,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "ZhuLinsen/daily_stock_analysis",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "date": "2026-12-29T00:23:13+08:00",
-      "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision das…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "pseudo-longinus/quant-buddy-skills",
       "url": "https://github.com/pseudo-longinus/quant-buddy-skills",
       "date": "2026-12-28T20:29:56+08:00",
@@ -695,16 +725,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "rolling-panda-san/notebooks",
-      "url": "https://github.com/rolling-panda-san/notebooks",
-      "date": "2026-12-28T08:34:25+08:00",
-      "summary": "Analysis on systematic trading strategies (e.g., trend-following, carry and mean-reversion). The result is regularly updated.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "Jane Street 如何构建另类数据体系",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MzAwNzM0NQ==&mid=2247495118&idx=1&sn=b460f97745f22c31cd582ea8f004553d&chksm=ce7d8ad0f90a03c68d029283562f8d2ebf0431e6ccfc58b2275084fc51277e6b8f92e7ff8091#rd",
       "date": "2026-12-28T08:00:00+08:00",
@@ -719,16 +739,6 @@ window.SITE_FEED = {
       "url": "https://github.com/TA-Lib/ta-lib-python",
       "date": "2026-12-28T07:25:44+08:00",
       "summary": "Python wrapper for TA-Lib (http://ta-lib.org/).",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "skfolio/skfolio",
-      "url": "https://github.com/skfolio/skfolio",
-      "date": "2026-12-28T06:49:23+08:00",
-      "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -3101,5 +3111,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "fc21b65df836008e242d25c5ef2b69d6"
+  "signature": "50a67691ccda3720e0bd0114b0b6f6f1"
 };
