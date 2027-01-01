@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2027-01-01T19:28:22+08:00",
-  "generated_at_human": "2027-01-01 19:28",
+  "generated_at": "2027-01-02T02:34:58+08:00",
+  "generated_at_human": "2027-01-02 02:34",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 302,
-    "items_added": 0,
+    "items": 303,
+    "items_added": 1,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1755,
+      "ms": 1556,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 309,
+      "ms": 364,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 502,
+      "ms": 535,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 604,
+      "ms": 500,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 285,
+      "ms": 604,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 957,
+      "ms": 1070,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1021,
+      "ms": 1317,
       "http": 200
     }
   ],
@@ -134,10 +134,40 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "xxvw/ICT_Library_MQ5",
+      "url": "https://github.com/xxvw/ICT_Library_MQ5",
+      "date": "2027-01-02T02:34:51+08:00",
+      "summary": "ICT Concept OSS Library for MQ5/MT5",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
-      "date": "2027-01-01T19:25:50+08:00",
+      "date": "2027-01-02T02:25:18+08:00",
       "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "date": "2027-01-02T02:15:19+08:00",
+      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "FinancePy-Org/FinancePy",
+      "url": "https://github.com/FinancePy-Org/FinancePy",
+      "date": "2027-01-02T02:05:33+08:00",
+      "summary": "A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -146,7 +176,7 @@ window.SITE_FEED = {
     {
       "title": "JerBouma/FinanceToolkit",
       "url": "https://github.com/JerBouma/FinanceToolkit",
-      "date": "2027-01-01T19:20:55+08:00",
+      "date": "2027-01-02T01:21:17+08:00",
       "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
@@ -156,7 +186,7 @@ window.SITE_FEED = {
     {
       "title": "TNT-Likely/PanWatch",
       "url": "https://github.com/TNT-Likely/PanWatch",
-      "date": "2027-01-01T19:20:35+08:00",
+      "date": "2027-01-02T00:17:02+08:00",
       "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
@@ -166,10 +196,30 @@ window.SITE_FEED = {
     {
       "title": "ArturSepp/QuantInvestStrats",
       "url": "https://github.com/ArturSepp/QuantInvestStrats",
-      "date": "2027-01-01T18:49:58+08:00",
+      "date": "2027-01-01T23:52:23+08:00",
       "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "AlphaPilotHQ/apilot",
+      "url": "https://github.com/AlphaPilotHQ/apilot",
+      "date": "2027-01-01T23:29:28+08:00",
+      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Blave-TW/blave-agent",
+      "url": "https://github.com/Blave-TW/blave-agent",
+      "date": "2027-01-01T23:17:26+08:00",
+      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -230,16 +280,6 @@ window.SITE_FEED = {
       "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "AlphaPilotHQ/apilot",
-      "url": "https://github.com/AlphaPilotHQ/apilot",
-      "date": "2027-01-01T16:22:08+08:00",
-      "summary": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -318,16 +358,6 @@ window.SITE_FEED = {
       "url": "https://github.com/Lumiwealth/lumibot",
       "date": "2027-01-01T05:13:34+08:00",
       "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "FinancePy-Org/FinancePy",
-      "url": "https://github.com/FinancePy-Org/FinancePy",
-      "date": "2027-01-01T04:57:32+08:00",
-      "summary": "A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives.",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -438,16 +468,6 @@ window.SITE_FEED = {
       "url": "https://github.com/BYTEX-TRADE/bytex",
       "date": "2026-12-31T15:14:30+08:00",
       "summary": "Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchanged in backtest, paper and live trading, deterministic, with fixed-p…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "OpenByteInc/QuantDinger",
-      "url": "https://github.com/OpenByteInc/QuantDinger",
-      "date": "2026-12-31T12:30:43+08:00",
-      "summary": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-a…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -683,16 +703,6 @@ window.SITE_FEED = {
       "kind": "公众号",
       "manual": true,
       "mid": "2247485556"
-    },
-    {
-      "title": "Blave-TW/blave-agent",
-      "url": "https://github.com/Blave-TW/blave-agent",
-      "date": "2026-12-29T08:33:47+08:00",
-      "summary": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a …",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
     },
     {
       "title": "lballabio/QuantLib",
@@ -3151,5 +3161,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "47ce10212e134b0a122c5eca6a1c977d"
+  "signature": "b0bc034512166174722385b4e8b22c4e"
 };
