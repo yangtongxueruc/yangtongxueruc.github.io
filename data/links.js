@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2027-01-02T08:16:28+08:00",
-  "generated_at_human": "2027-01-02 08:16",
+  "generated_at": "2027-01-02T09:20:39+08:00",
+  "generated_at_human": "2027-01-02 09:20",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1208,
+      "ms": 1397,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 266,
+      "ms": 207,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 463,
+      "ms": 393,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 444,
+      "ms": 387,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 312,
+      "ms": 210,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1095,
+      "ms": 1202,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1047,
+      "ms": 1113,
       "http": 200
     }
   ],
@@ -134,12 +134,52 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "Lumiwealth/lumibot",
+      "url": "https://github.com/Lumiwealth/lumibot",
+      "date": "2027-01-02T09:12:20+08:00",
+      "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "TNT-Likely/PanWatch",
       "url": "https://github.com/TNT-Likely/PanWatch",
-      "date": "2027-01-02T08:04:11+08:00",
+      "date": "2027-01-02T09:09:16+08:00",
       "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "QuantJourneyOrg/quantjourney-bt",
+      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
+      "date": "2027-01-02T08:47:35+08:00",
+      "summary": "QuantJourney Backtester",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2027-01-02T08:18:46+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "ArturSepp/QuantInvestStrats",
+      "url": "https://github.com/ArturSepp/QuantInvestStrats",
+      "date": "2027-01-02T08:17:23+08:00",
+      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -194,16 +234,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "Lumiwealth/lumibot",
-      "url": "https://github.com/Lumiwealth/lumibot",
-      "date": "2027-01-02T05:02:23+08:00",
-      "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "date": "2027-01-02T03:41:47+08:00",
@@ -218,16 +248,6 @@ window.SITE_FEED = {
       "url": "https://github.com/xxvw/ICT_Library_MQ5",
       "date": "2027-01-02T02:58:26+08:00",
       "summary": "ICT Concept OSS Library for MQ5/MT5",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2027-01-02T02:36:16+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -260,16 +280,6 @@ window.SITE_FEED = {
       "summary": "AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "ArturSepp/QuantInvestStrats",
-      "url": "https://github.com/ArturSepp/QuantInvestStrats",
-      "date": "2027-01-01T23:52:23+08:00",
-      "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -548,16 +558,6 @@ window.SITE_FEED = {
       "url": "https://github.com/man-group/ArcticDB",
       "date": "2026-12-30T17:21:59+08:00",
       "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "QuantJourneyOrg/quantjourney-bt",
-      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
-      "date": "2026-12-30T16:30:16+08:00",
-      "summary": "QuantJourney Backtester",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -3161,5 +3161,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "a4e8266e170e83c129f7b019fb81533d"
+  "signature": "ce695313abb8674f5824d2b6b8f32353"
 };
