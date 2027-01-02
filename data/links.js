@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2027-01-02T17:21:30+08:00",
-  "generated_at_human": "2027-01-02 17:21",
+  "generated_at": "2027-01-02T22:51:41+08:00",
+  "generated_at_human": "2027-01-02 22:51",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,7 +19,7 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 304,
+    "items": 305,
     "items_added": 1,
     "archive_max": 3000
   },
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 1182,
+      "ms": 884,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 271,
+      "ms": 295,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 785,
+      "ms": 606,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 572,
+      "ms": 558,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 297,
+      "ms": 321,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1007,
+      "ms": 1028,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 960,
+      "ms": 1041,
       "http": 200
     }
   ],
@@ -134,12 +134,92 @@ window.SITE_FEED = {
       "family": "codeforces"
     },
     {
+      "title": "QuantJourneyOrg/quantjourney-bt",
+      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
+      "date": "2027-01-02T22:47:59+08:00",
+      "summary": "QuantJourney Backtester",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "JerBouma/FinanceToolkit",
+      "url": "https://github.com/JerBouma/FinanceToolkit",
+      "date": "2027-01-02T22:37:05+08:00",
+      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "varsity-tech-product/quandora-plugins",
+      "url": "https://github.com/varsity-tech-product/quandora-plugins",
+      "date": "2027-01-02T22:23:40+08:00",
+      "summary": "Quandora plugin for AI agents: research global asset Factors, Strategies and Portfolios, run backtests, manage Simulations and analyze Live trading over MCP.…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "Barca0412/Introduction-to-Quantitative-Finance",
+      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+      "date": "2027-01-02T22:12:36+08:00",
+      "summary": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × fin…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2027-01-02T17:11:56+08:00",
+      "date": "2027-01-02T22:12:18+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "jyApiZx/thsapi",
+      "url": "https://github.com/jyApiZx/thsapi",
+      "date": "2027-01-02T21:36:35+08:00",
+      "summary": "同花顺交易接口与通达信行情接口（thsapi / tdxapi）。一个 DLL 接入 A 股交易，无需专门开通 QMT，也不用启动同花顺客户端。股票交易接口 thsapi.dll 直连券商，支持实盘和模拟盘。股票行情数据接口 HqApi.dll 可独立接入，支持五档、分时和 K 线。已有通达信 L2 权限可查逐笔…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "date": "2027-01-02T21:16:41+08:00",
+      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "qusong0627/QuantMind",
+      "url": "https://github.com/qusong0627/QuantMind",
+      "date": "2027-01-02T21:01:00+08:00",
+      "summary": "开源企业级 AI 量化投研与模拟交易平台，支持 Qlib/Pandas 双引擎、自动因子挖掘、13 种模型、QuantBot 与 MCP。 | Open-source, enterprise-grade, self-hosted AI quantitative research and paper trading…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "insogao/a-stock-quark",
+      "url": "https://github.com/insogao/a-stock-quark",
+      "date": "2027-01-02T20:46:06+08:00",
+      "summary": "免费 A股 历史行情数据集：全市场 1分钟线、日线（含退市）、复权因子、指数、财报与每日 PE/PB；Level-2 十档盘口与逐笔 tick；1400 万条财经新闻语料；3500 篇量化策略论文库（中文目录）。Parquet 离线下载，每日更新，免积分、无需 API Key | Free China A-sha…",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -164,16 +244,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "JerBouma/FinanceToolkit",
-      "url": "https://github.com/JerBouma/FinanceToolkit",
-      "date": "2027-01-02T15:23:30+08:00",
-      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "hazelthepoetry/metaid-file-system",
       "url": "https://github.com/hazelthepoetry/metaid-file-system",
       "date": "2027-01-02T15:16:57+08:00",
@@ -188,16 +258,6 @@ window.SITE_FEED = {
       "url": "https://github.com/skfolio/skfolio",
       "date": "2027-01-02T15:00:53+08:00",
       "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "Barca0412/Introduction-to-Quantitative-Finance",
-      "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
-      "date": "2027-01-02T14:35:08+08:00",
-      "summary": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × fin…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -248,16 +308,6 @@ window.SITE_FEED = {
       "url": "https://github.com/Lumiwealth/lumibot",
       "date": "2027-01-02T09:12:20+08:00",
       "summary": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto …",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "QuantJourneyOrg/quantjourney-bt",
-      "url": "https://github.com/QuantJourneyOrg/quantjourney-bt",
-      "date": "2027-01-02T08:47:35+08:00",
-      "summary": "QuantJourney Backtester",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -364,16 +414,6 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "varsity-tech-product/quandora-plugins",
-      "url": "https://github.com/varsity-tech-product/quandora-plugins",
-      "date": "2027-01-01T17:03:24+08:00",
-      "summary": "Quandora plugin for AI agents: research global asset Factors, Strategies and Portfolios, run backtests, manage Simulations and analyze Live trading over MCP.…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "open-winmale/wmshare",
       "url": "https://github.com/open-winmale/wmshare",
       "date": "2027-01-01T16:56:17+08:00",
@@ -440,16 +480,6 @@ window.SITE_FEED = {
       "summary": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear deb…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "qusong0627/QuantMind",
-      "url": "https://github.com/qusong0627/QuantMind",
-      "date": "2027-01-01T00:40:26+08:00",
-      "summary": "开源企业级 AI 量化投研与模拟交易平台，支持 Qlib/Pandas 双引擎、自动因子挖掘、13 种模型、QuantBot 与 MCP。 | Open-source, enterprise-grade, self-hosted AI quantitative research and paper trading…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -570,16 +600,6 @@ window.SITE_FEED = {
       "summary": "A股level2行情数据接口 level2行情 level2数据 level2接口 level2实时行情 L2实时行情 level2实时 L2实时 实时level2 实时L2 实时行情 level2行情数据 level2数据接口 股票level2 A股level2 L2行情 L2数据 L2接口 逐笔成交 逐笔成交…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "man-group/ArcticDB",
-      "url": "https://github.com/man-group/ArcticDB",
-      "date": "2026-12-30T17:21:59+08:00",
-      "summary": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -769,16 +789,6 @@ window.SITE_FEED = {
       "url": "https://github.com/fidetolabs/qanat",
       "date": "2026-12-28T19:07:29+08:00",
       "summary": "A data platform for investment research. Ingests financial data sources and computes point-in-time financial metrics for valuation and screening. Delivered a…",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "jyApiZx/thsapi",
-      "url": "https://github.com/jyApiZx/thsapi",
-      "date": "2026-12-28T19:00:16+08:00",
-      "summary": "同花顺交易接口、通达信交易接口、通达信行情接口（thsapi / tdxapi）。thsapi.dll 直连券商完成登录、查询、下单和撤单，支持所有券商实盘；HqApi.dll 提供通达信 L1 与扩展行情。无需打开客户端。支持 Python、C++、C#、Java。",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
       "kind": "开源",
@@ -3171,5 +3181,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "92e7d0223d6d8f880d3d305bf61b329c"
+  "signature": "6161dafccd298d2dd98264f5c6c75b00"
 };
