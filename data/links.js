@@ -1,7 +1,7 @@
 /* 自动生成，请勿手改。源文件 data/links.json */
 window.SITE_FEED = {
-  "generated_at": "2027-01-02T15:15:19+08:00",
-  "generated_at_human": "2027-01-02 15:15",
+  "generated_at": "2027-01-02T17:21:30+08:00",
+  "generated_at_human": "2027-01-02 17:21",
   "next_run_hint": "每 6 小时（GitHub Actions 定时任务）",
   "families": {
     "wechat-llmquant": "wechat-llmquant",
@@ -19,8 +19,8 @@ window.SITE_FEED = {
     "sources_ok": 7,
     "sources_failed": 0,
     "failed_sources": [],
-    "items": 303,
-    "items_added": 0,
+    "items": 304,
+    "items_added": 1,
     "archive_max": 3000
   },
   "sources": [
@@ -32,7 +32,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 857,
+      "ms": 1182,
       "http": 200
     },
     {
@@ -43,7 +43,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 287,
+      "ms": 271,
       "http": 200
     },
     {
@@ -54,7 +54,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 5,
       "error": null,
-      "ms": 486,
+      "ms": 785,
       "http": 200
     },
     {
@@ -65,7 +65,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 4,
       "error": null,
-      "ms": 473,
+      "ms": 572,
       "http": 200
     },
     {
@@ -76,7 +76,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 3,
       "error": null,
-      "ms": 318,
+      "ms": 297,
       "http": 200
     },
     {
@@ -87,7 +87,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1073,
+      "ms": 1007,
       "http": 200
     },
     {
@@ -98,7 +98,7 @@ window.SITE_FEED = {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 948,
+      "ms": 960,
       "http": 200
     }
   ],
@@ -136,18 +136,8 @@ window.SITE_FEED = {
     {
       "title": "questdb/questdb",
       "url": "https://github.com/questdb/questdb",
-      "date": "2027-01-02T15:08:54+08:00",
+      "date": "2027-01-02T17:11:56+08:00",
       "summary": "QuestDB is a high performance, open-source, time-series database",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "facioquo/stock-indicators-dotnet",
-      "url": "https://github.com/facioquo/stock-indicators-dotnet",
-      "date": "2027-01-02T15:07:49+08:00",
-      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -156,10 +146,50 @@ window.SITE_FEED = {
     {
       "title": "TNT-Likely/PanWatch",
       "url": "https://github.com/TNT-Likely/PanWatch",
-      "date": "2027-01-02T15:07:42+08:00",
+      "date": "2027-01-02T17:05:35+08:00",
       "summary": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港…",
       "source": "github-quant-new",
       "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "facioquo/stock-indicators-dotnet",
+      "url": "https://github.com/facioquo/stock-indicators-dotnet",
+      "date": "2027-01-02T16:56:20+08:00",
+      "summary": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical …",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "JerBouma/FinanceToolkit",
+      "url": "https://github.com/JerBouma/FinanceToolkit",
+      "date": "2027-01-02T15:23:30+08:00",
+      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "hazelthepoetry/metaid-file-system",
+      "url": "https://github.com/hazelthepoetry/metaid-file-system",
+      "date": "2027-01-02T15:16:57+08:00",
+      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "skfolio/skfolio",
+      "url": "https://github.com/skfolio/skfolio",
+      "date": "2027-01-02T15:00:53+08:00",
+      "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
+      "source": "github-quant",
+      "source_name": "GitHub 量化开源",
       "kind": "开源",
       "family": "github"
     },
@@ -170,6 +200,16 @@ window.SITE_FEED = {
       "summary": "AI+金融开放平台：Agent 时代的金融数据基础设施。每天更新全球 AI × 金融论文与要闻，收录研报与复现代码、融资、监管和量化教程，Claude、ChatGPT 可直接查询。The financial data infrastructure for the agent era: daily AI × fin…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
+      "kind": "开源",
+      "family": "github"
+    },
+    {
+      "title": "eliasswu/AlphaPurify",
+      "url": "https://github.com/eliasswu/AlphaPurify",
+      "date": "2027-01-02T14:29:36+08:00",
+      "summary": "Extremely fast quantitative factor cleaning and backtesting library, based on Polars",
+      "source": "github-quant-new",
+      "source_name": "GitHub 新项目",
       "kind": "开源",
       "family": "github"
     },
@@ -224,30 +264,10 @@ window.SITE_FEED = {
       "family": "github"
     },
     {
-      "title": "hazelthepoetry/metaid-file-system",
-      "url": "https://github.com/hazelthepoetry/metaid-file-system",
-      "date": "2027-01-02T08:18:46+08:00",
-      "summary": "MetaID File: On-Chain Storage and Indexing with Metalet Wallet Integration",
-      "source": "github-quant-new",
-      "source_name": "GitHub 新项目",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
       "title": "ArturSepp/QuantInvestStrats",
       "url": "https://github.com/ArturSepp/QuantInvestStrats",
       "date": "2027-01-02T08:17:23+08:00",
       "summary": "Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting in Python",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "skfolio/skfolio",
-      "url": "https://github.com/skfolio/skfolio",
-      "date": "2027-01-02T07:46:34+08:00",
-      "summary": "Python library for portfolio optimization and risk models, built on scikit-learn",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -278,16 +298,6 @@ window.SITE_FEED = {
       "url": "https://github.com/finmath/finmath-lib",
       "date": "2027-01-02T06:21:01+08:00",
       "summary": "Mathematical Finance Library: Algorithms and methodologies related to mathematical finance.",
-      "source": "github-quant",
-      "source_name": "GitHub 量化开源",
-      "kind": "开源",
-      "family": "github"
-    },
-    {
-      "title": "JerBouma/FinanceToolkit",
-      "url": "https://github.com/JerBouma/FinanceToolkit",
-      "date": "2027-01-02T06:18:07+08:00",
-      "summary": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bon…",
       "source": "github-quant",
       "source_name": "GitHub 量化开源",
       "kind": "开源",
@@ -3161,5 +3171,5 @@ window.SITE_FEED = {
       "family": "wechat-19884288"
     }
   ],
-  "signature": "6686009735e3d99636766ce7bddc0724"
+  "signature": "92e7d0223d6d8f880d3d305bf61b329c"
 };
